@@ -38,7 +38,7 @@ public class ProfitReportService implements IReportGenerator {
         Set<String> bookingIds = new HashSet<>(); selected.forEach(b -> bookingIds.add(b.getId()));
         BigDecimal collected = BigDecimal.ZERO, refunded = BigDecimal.ZERO;
         for (PaymentTransaction tx : paymentQuery.getTransactions(new PaymentQueryCriteria(new ArrayList<>(bookingIds)))) {
-            if (tx == null || !tx.isSuccessful()) continue;
+            if (tx == null || !tx.IsSuccess()) continue;
             if (tx.getType() == PaymentType.REFUND) refunded = refunded.add(tx.getAmount());
             else if (tx.getType() == PaymentType.DEPOSIT || tx.getType() == PaymentType.ADDITIONAL) collected = collected.add(tx.getAmount());
         }

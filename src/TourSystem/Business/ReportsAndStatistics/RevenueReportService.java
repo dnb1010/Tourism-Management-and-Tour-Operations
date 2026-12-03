@@ -36,7 +36,7 @@ public class RevenueReportService implements IReportGenerator {
         }
         List<PaymentTransaction> transactions = paymentQuery.getTransactions(new PaymentQueryCriteria(new ArrayList<>(bookingIds)));
         for (PaymentTransaction tx : transactions) {
-            if (tx == null || !tx.isSuccessful()) continue;
+            if (tx == null || !tx.IsSuccess()) continue;
             String bookingId = tx.getBookingId();
             Booking booking = bookings.stream().filter(b -> b.getId().equals(bookingId)).findFirst().orElse(null);
             if (booking == null) continue;

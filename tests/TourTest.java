@@ -1,6 +1,7 @@
 
 
 import java.math.BigDecimal;
+import org.junit.jupiter.api.Test;
 
 import TourSystem.Domain.ModuleA.ItineraryDay;
 import TourSystem.Domain.ModuleA.Tour;
@@ -10,7 +11,12 @@ import TourSystem.Exceptions.ValidationException;
 public final class TourTest {
     private static int passed;
 
-    private TourTest() {}
+    TourTest() {}
+
+    @Test
+    void allTourAssertionsPass() {
+        main(new String[0]);
+    }
 
     public static void main(String[] args) {
         constructor_invalidDuration_throws();

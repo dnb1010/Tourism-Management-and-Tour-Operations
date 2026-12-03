@@ -18,19 +18,18 @@ import TourSystem.Exceptions.BusinessRuleException;
 import TourSystem.Exceptions.ValidationException;
 
 public final class BookingTest {
-    private BookingTest() {}
+    BookingTest() {}
 
     private static Booking newBooking() {
-        return new Booking("CUS01", "DP01", 1440);
+        return new Booking("CUS01", "DP01", 30);
     }
 
     private static BookingPassenger adult(String name) {
-        // Không bắt đầu bằng số 0. Nếu đây là trường String,
-        // thay bằng "123456789".
+        // Mã định danh được lưu dưới dạng chuỗi để giữ nguyên định dạng.
         return new BookingPassenger(
             name,
-            LocalDate.of(2006, 10, 10),
-            123456789,
+            LocalDate.of(2006, 10, 10).atStartOfDay(),
+            "123456789",
             PassengerType.ADULT,
             null
         );
@@ -41,53 +40,53 @@ public final class BookingTest {
         Booking b = newBooking();
         assertEquals(BookingStatus.PENDING, b.getStatus());
         assertTrue(b.getBookingCode().startsWith("BK"));
-        assertEquals(0, b.getPassengerCount());
+        assertEquals(0, b.getPassengers().size());
     }
 
     @Test
     void addPassenger_increasesCount() {
         Booking b = newBooking();
-        b.addPassenger(adult("An"));
-        b.addPassenger(adult("Bình"));
-        assertEquals(2, b.getPassengerCount());
+        b.AddPassenger(adult("An"));
+        b.AddPassenger(adult("Bình"));
+        assertEquals(2, b.getPassengers().size());
     }
 
     @Test
     void addPassenger_null_throwsValidation() {
         assertThrows(
             ValidationException.class,
-            () -> newBooking().addPassenger(null)
+            () -> newBooking().AddPassenger(null)
         );
     }
 
     @Test
     void addPassenger_toCancelledBooking_throws() {
         Booking b = newBooking();
-        b.cancel("Đổi kế hoạch");
+        b.Cancel("Đổi kế hoạch");
         assertThrows(
             BusinessRuleException.class,
-            () -> b.addPassenger(adult("An"))
+            () -> b.AddPassenger(adult("An"))
         );
     }
 
     @Test
     void addPassenger_afterFinalized_throws() {
         Booking b = newBooking();
-        b.addPassenger(adult("An"));
-        b.confirm();
-        b.finalizePassengerList();
+        b.AddPassenger(adult("An"));
+        b.Confirm();
+        b.FinalizePassengerList();
 
         assertThrows(
             BusinessRuleException.class,
-            () -> b.addPassenger(adult("Bình"))
+            () -> b.AddPassenger(adult("Bình"))
         );
     }
 
     @Test
     void confirm_pendingWithPassenger_becomesConfirmed() {
         Booking b = newBooking();
-        b.addPassenger(adult("An"));
-        b.confirm();
+        b.AddPassenger(adult("An"));
+        b.Confirm();
 
         assertEquals(BookingStatus.CONFIRMED, b.getStatus());
         assertNotNull(b.getConfirmedAt());
@@ -95,22 +94,22 @@ public final class BookingTest {
 
     @Test
     void confirm_withoutPassenger_throws() {
-        assertThrows(BusinessRuleException.class, () -> newBooking().confirm());
+        assertThrows(BusinessRuleException.class, () -> newBooking().Confirm());
     }
 
     @Test
     void confirm_twice_throws() {
         Booking b = newBooking();
-        b.addPassenger(adult("An"));
-        b.confirm();
+        b.AddPassenger(adult("An"));
+        b.Confirm();
 
-        assertThrows(BusinessRuleException.class, b::confirm);
+        assertThrows(BusinessRuleException.class, b::Confirm);
     }
 
     @Test
     void cancel_pending_setsCancelledAndReason() {
         Booking b = newBooking();
-        b.cancel("Khách đổi ý");
+        b.Cancel("Khách đổi ý");
 
         assertEquals(BookingStatus.CANCELLED, b.getStatus());
         assertEquals("Khách đổi ý", b.getCancelReason());
@@ -119,9 +118,9 @@ public final class BookingTest {
     @Test
     void cancel_confirmed_isAllowed() {
         Booking b = newBooking();
-        b.addPassenger(adult("An"));
-        b.confirm();
-        b.cancel("Bận việc");
+        b.AddPassenger(adult("An"));
+        b.Confirm();
+        b.Cancel("Bận việc");
 
         assertEquals(BookingStatus.CANCELLED, b.getStatus());
     }
@@ -129,11 +128,11 @@ public final class BookingTest {
     @Test
     void cancel_twice_throws() {
         Booking b = newBooking();
-        b.cancel("Lần một");
+        b.Cancel("Lần một");
 
         assertThrows(
             BusinessRuleException.class,
-            () -> b.cancel("Lần hai")
+            () -> b.Cancel("Lần hai")
         );
     }
 
@@ -141,14 +140,14 @@ public final class BookingTest {
     void cancel_blankReason_throwsValidation() {
         assertThrows(
             ValidationException.class,
-            () -> newBooking().cancel("  ")
+            () -> newBooking().Cancel("  ")
         );
     }
 
     @Test
     void applyPricing_computesDeposit() {
         Booking b = newBooking();
-        b.applyPricing(new BigDecimal("10000000"), 0.3);
+        b.ApplyPricing(new BigDecimal("10000000"), 0.3);
 
         assertEquals(
             0,
@@ -164,7 +163,7 @@ public final class BookingTest {
     void isHoldingSeats_pendingAfterExpiry_false() {
         Booking b = newBooking();
 
-        assertTrue(b.isHoldingSeats(LocalDateTime.now()));
-        assertFalse(b.isHoldingSeats(LocalDateTime.now().plusMinutes(31)));
+        assertTrue(b.IsHoldingSeats(LocalDateTime.now()));
+        assertFalse(b.IsHoldingSeats(LocalDateTime.now().plusMinutes(31)));
     }
 }

@@ -24,7 +24,7 @@ public class BookingStatisticsService implements IReportGenerator {
         List<Booking> valid = distinct.values().stream()
                 .filter(b -> (criteria.getFromDate() == null || !b.getCreatedAt().toLocalDate().isBefore(criteria.getFromDate()))
                         && (criteria.getToDate() == null || !b.getCreatedAt().toLocalDate().isAfter(criteria.getToDate())))
-                .filter(b -> b.getStatus() != BookingStatus.PENDING || b.isHoldingSeats()).toList();
+                .filter(b -> b.getStatus() != BookingStatus.PENDING || b.IsHoldingSeats()).toList();
         Map<BookingStatus, int[]> counts = new EnumMap<>(BookingStatus.class);
         for (BookingStatus status : BookingStatus.values()) counts.put(status, new int[2]);
         int passengers = 0;
