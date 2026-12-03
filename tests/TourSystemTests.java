@@ -1,5 +1,6 @@
 import java.time.LocalDateTime;
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
 import TourSystem.Domain.Common.BaseEntity;
 import TourSystem.Domain.Common.PasswordHasher;
@@ -25,7 +26,12 @@ import TourSystem.Exceptions.ValidationException;
 public final class TourSystemTests {
     private static int passed;
 
-    private TourSystemTests() {}
+    TourSystemTests() {}
+
+    @Test
+    void allSharedModuleAssertionsPass() throws Exception {
+        main(new String[0]);
+    }
 
     public static void main(String[] args) throws Exception {
         testBaseEntity();

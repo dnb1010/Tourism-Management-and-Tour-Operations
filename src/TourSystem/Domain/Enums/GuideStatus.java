@@ -2,6 +2,6 @@ package TourSystem.Domain.Enums;
 
 public enum GuideStatus {
     ACTIVE,
-    REPLACED,
-    CANCELLED
+    ON_LEAVE,
+    INACTIVE
 }
