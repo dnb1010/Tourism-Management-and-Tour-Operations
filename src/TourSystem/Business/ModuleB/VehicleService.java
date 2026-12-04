@@ -3,7 +3,7 @@ package TourSystem.Business.ModuleB;
 import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Domain.Enums.VehicleType;
-import TourSystem.Domain.TourOperations.Vehicle;
+import TourSystem.Domain.ModuleB.Vehicle;
 import java.util.List;
 
 public class VehicleService {

@@ -14,6 +14,11 @@ public class AppConfig {
     public static class RefundTier {
         private int minDaysBefore;
         private int refundPercent;
+        public RefundTier() { }
+        public RefundTier(int minDaysBefore, int refundPercent) {
+            this.minDaysBefore = minDaysBefore;
+            this.refundPercent = refundPercent;
+        }
         public int getMinDaysBefore() { return minDaysBefore; }
         public int getRefundPercent() { return refundPercent; }
     }
@@ -49,8 +54,8 @@ public class AppConfig {
         if (dataDirectory == null || dataDirectory.isBlank()) {
             throw new IllegalStateException("dataDirectory không được để trống");
         }
-        if (!Double.isFinite(depositRate) || depositRate < 0 || depositRate > 1) {
-            throw new IllegalStateException("depositRate phải nằm trong khoảng 0 đến 1");
+        if (!Double.isFinite(depositRate) || depositRate <= 0 || depositRate > 1) {
+            throw new IllegalStateException("depositRate phải nằm trong khoảng (0, 1]");
         }
         if (seatHoldMinutes <= 0) throw new IllegalStateException("seatHoldMinutes phải lớn hơn 0");
         if (guidePerPassengers <= 0) throw new IllegalStateException("guidePerPassengers phải lớn hơn 0");

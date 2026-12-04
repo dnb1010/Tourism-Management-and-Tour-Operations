@@ -3,7 +3,7 @@ package TourSystem.Business.ModuleB;
 import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Domain.Enums.ActiveStatus;
-import TourSystem.Domain.TourOperations.Partner;
+import TourSystem.Domain.ModuleB.Partner;
 import java.util.List;
 
 public class PartnerService {
@@ -21,7 +21,7 @@ public class PartnerService {
         return partnerRepo.Find(p -> q.isEmpty() || p.getName().toLowerCase().contains(q)
                 || p.getContactPerson().toLowerCase().contains(q) || p.getPhone().toLowerCase().contains(q));
     }
-    public void linkService(String partnerId, TourSystem.Domain.TourOperations.TravelService service) {
+    public void linkService(String partnerId, TourSystem.Domain.ModuleB.TravelService service) {
         authorization.ensurePermission("PARTNER_MANAGE");
         Partner partner = partnerRepo.GetById(partnerId);
         if (partner.getStatus() != ActiveStatus.ACTIVE) throw new IllegalStateException("Đối tác đang ngừng hoạt động");

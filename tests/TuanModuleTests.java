@@ -1,11 +1,11 @@
 import TourSystem.Business.Contracts.*;
-import TourSystem.Business.TourOperations.*;
-import TourSystem.Business.ReportsAndStatistics.*;
+import TourSystem.Business.ModuleB.*;
+import TourSystem.Business.ModuleD.*;
 import TourSystem.Data.InMemoryRepository;
 import TourSystem.Domain.Enums.*;
 import TourSystem.Domain.ModuleA.*;
-import TourSystem.Domain.TourOperations.*;
-import TourSystem.Domain.ReportsAndStatistics.*;
+import TourSystem.Domain.ModuleB.*;
+import TourSystem.Domain.ModuleD.*;
 import TourSystem.Exceptions.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -22,7 +22,6 @@ public final class TuanModuleTests {
     private static final LocalDate END = START.plusDays(2);
     TuanModuleTests() { }
 
-    @org.junit.jupiter.api.Test
     void allTourOperationsAndReportAssertionsPass() {
         passed = 0;
         main(new String[0]);
@@ -511,7 +510,7 @@ public final class TuanModuleTests {
         if (status == TransactionStatus.SUCCESS) {
             transaction.MarkSuccess("TEST-" + UUID.randomUUID());
         } else if (status == TransactionStatus.FAILED) {
-            transaction.MarkFaied("Simulated failed transaction");
+            transaction.MarkFailed("Simulated failed transaction");
         }
         return transaction;
     }

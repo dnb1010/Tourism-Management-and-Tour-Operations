@@ -4,7 +4,7 @@ import TourSystem.Business.Contracts.IServiceCostQueryService;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Data.IRepository;
 import TourSystem.Domain.Enums.CostType;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.ArrayList;

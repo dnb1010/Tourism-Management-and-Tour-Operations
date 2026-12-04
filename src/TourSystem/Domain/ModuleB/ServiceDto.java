@@ -1,4 +1,4 @@
-package TourSystem.Domain.TourOperations;
+package TourSystem.Domain.ModuleB;
 
 import TourSystem.Domain.Enums.VehicleType;
 import java.math.BigDecimal;

@@ -4,8 +4,8 @@ import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Domain.Enums.IncidentSeverity;
 import TourSystem.Domain.Enums.IncidentStatus;
-import TourSystem.Domain.TourOperations.TourDeparture;
-import TourSystem.Domain.TourOperations.TourIncident;
+import TourSystem.Domain.ModuleB.TourDeparture;
+import TourSystem.Domain.ModuleB.TourIncident;
 import java.util.List;
 
 public class IncidentService {

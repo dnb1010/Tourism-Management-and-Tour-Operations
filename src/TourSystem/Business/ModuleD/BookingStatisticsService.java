@@ -5,7 +5,7 @@ import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Business.Contracts.IBookingQueryService;
 import TourSystem.Domain.Enums.BookingStatus;
 import TourSystem.Domain.ModuleA.Booking;
-import TourSystem.Domain.ReportsAndStatistics.*;
+import TourSystem.Domain.ModuleD.*;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.*;

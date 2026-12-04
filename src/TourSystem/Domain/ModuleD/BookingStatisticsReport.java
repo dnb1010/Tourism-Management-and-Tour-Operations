@@ -1,4 +1,4 @@
-package TourSystem.Domain.ReportsAndStatistics;
+package TourSystem.Domain.ModuleD;
 
 import TourSystem.Domain.Enums.BookingStatus;
 import java.math.BigDecimal;

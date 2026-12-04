@@ -1,6 +1,6 @@
 package TourSystem.Business.ModuleB;
 
-import TourSystem.Domain.TourOperations.TourDeparture;
+import TourSystem.Domain.ModuleB.TourDeparture;
 import java.time.LocalDate;
 
 public interface IDepartureService {

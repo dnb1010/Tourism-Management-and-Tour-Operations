@@ -4,7 +4,7 @@ import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Data.IRepository;
 import TourSystem.Domain.Enums.AssignmentStatus;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import TourSystem.Exceptions.ScheduleConflictException;
 import java.time.LocalDate;
 import java.util.List;

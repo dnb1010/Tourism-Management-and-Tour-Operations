@@ -1,7 +1,6 @@
 
 
 import java.math.BigDecimal;
-import org.junit.jupiter.api.Test;
 
 import TourSystem.Domain.ModuleA.ItineraryDay;
 import TourSystem.Domain.ModuleA.Tour;
@@ -13,7 +12,6 @@ public final class TourTest {
 
     TourTest() {}
 
-    @Test
     void allTourAssertionsPass() {
         main(new String[0]);
     }

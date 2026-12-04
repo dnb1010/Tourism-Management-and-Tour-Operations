@@ -3,8 +3,8 @@ package TourSystem.Business.ModuleB;
 import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Domain.Enums.DepartureStatus;
-import TourSystem.Domain.TourOperations.TourDeparture;
-import TourSystem.Domain.TourOperations.TourProgressLog;
+import TourSystem.Domain.ModuleB.TourDeparture;
+import TourSystem.Domain.ModuleB.TourProgressLog;
 import java.util.List;
 
 public class TourProgressService {

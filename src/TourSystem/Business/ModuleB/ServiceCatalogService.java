@@ -2,7 +2,7 @@ package TourSystem.Business.ModuleB;
 
 import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
