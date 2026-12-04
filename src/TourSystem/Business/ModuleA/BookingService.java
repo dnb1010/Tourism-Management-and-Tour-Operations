@@ -14,9 +14,10 @@ import TourSystem.Domain.Enums.BookingStatus;
 import TourSystem.Domain.ModuleA.Booking;
 import TourSystem.Domain.ModuleA.BookingPassenger;
 import TourSystem.Domain.ModuleA.Tour;
-import TourSystem.Exception.BusinessRuleException;
-import TourSystem.Exception.InsufficientCapacityException;
-import TourSystem.Exception.ValidationException;
+import TourSystem.Exceptions.AuthorizationException;
+import TourSystem.Exceptions.BusinessRuleException;
+import TourSystem.Exceptions.InsufficientCapacityException;
+import TourSystem.Exceptions.ValidationException;
 
 public class BookingService implements IBookingService {
     private final IRepository<Booking> bookingRepo;
@@ -37,13 +38,13 @@ public class BookingService implements IBookingService {
     public BookingService(IRepository<Booking> bookingRepo, IRepository<Tour> tourRepo,
                           IDepartureQueryService departureQuery, IPaymentQueryService paymentQuery,
                           IPricingStrategy pricing, AppConfig config, Clock clock) {
-        this.bookingRepo = bookingRepo;
-        this.tourRepo = tourRepo;
-        this.departureQuery = departureQuery;
-        this.paymentQuery = paymentQuery;
-        this.pricing = pricing;
-        this.config = config;
-        this.clock = clock;
+        this.bookingRepo = java.util.Objects.requireNonNull(bookingRepo, "bookingRepo");
+        this.tourRepo = java.util.Objects.requireNonNull(tourRepo, "tourRepo");
+        this.departureQuery = java.util.Objects.requireNonNull(departureQuery, "departureQuery");
+        this.paymentQuery = java.util.Objects.requireNonNull(paymentQuery, "paymentQuery");
+        this.pricing = java.util.Objects.requireNonNull(pricing, "pricing");
+        this.config = java.util.Objects.requireNonNull(config, "config");
+        this.clock = java.util.Objects.requireNonNull(clock, "clock");
     }
 
     private LocalDateTime now() { return LocalDateTime.now(clock); }
@@ -51,22 +52,22 @@ public class BookingService implements IBookingService {
     /** BR01, BR18: kiểm tra chuyến, tour, số chỗ; tạo booking PENDING và giữ chỗ tạm thời. */
     @Override
     public Booking CreateBooking(String customerId, String departureId, List<BookingPassenger> passengers) {
-        Validators.requireText(customerId, "Mã khách hàng");
-        Validators.requireText(departureId, "Mã lịch khởi hành");
+        customerId = Validators.requireText(customerId, "Mã khách hàng");
+        departureId = Validators.requireText(departureId, "Mã lịch khởi hành");
         if (passengers == null || passengers.isEmpty())
             throw new ValidationException("Booking phải có ít nhất một hành khách");
 
-        releaseExpiredHolds();   // giải phóng chỗ của booking quá hạn trước khi đếm chỗ trống
+        ReleaseExpiredHolds();   // giải phóng chỗ của booking quá hạn trước khi đếm chỗ trống
 
-        String tourId = departureQuery.GetDeparture(departureId).getTourId();
-        if (!departureQuery.IsOpenForBooking(departureId))
+        String tourId = departureQuery.getDeparture(departureId).getTourId();
+        if (!departureQuery.isOpenForBooking(departureId))
             throw new BusinessRuleException("Lịch khởi hành không còn nhận booking");
 
         Tour tour = tourRepo.GetById(tourId);
         if (!tour.IsBookable())
             throw new BusinessRuleException("Tour đã ngừng kinh doanh");
 
-        validateSeatAvailability(departureId, passengers.size());
+        ValidateSeatAvailability(departureId, passengers.size());
 
         Booking booking = new Booking(customerId, departureId, config.getSeatHoldMinutes());
         for (BookingPassenger p : passengers) booking.AddPassenger(p);
@@ -80,11 +81,12 @@ public class BookingService implements IBookingService {
     /** BR02: chỉ xác nhận khi tiền đặt cọc thành công đã đủ. */
     @Override
     public Booking ConfirmBooking(String bookingId) {
-        releaseExpiredHolds();
+        bookingId = Validators.requireText(bookingId, "Mã booking");
+        ReleaseExpiredHolds();
         Booking booking = bookingRepo.GetById(bookingId);
-        BigDecimal paid = paymentQuery.GetPaidAmount(bookingId);
+        BigDecimal paid = paymentQuery.getPaidAmount(bookingId);
         if (paid.compareTo(booking.getDepositRequired()) < 0)
-            throw new BusinessRuleException("Chưa đặt cọc đủ: cần " + booking.GetDepositRequired()
+            throw new BusinessRuleException("Chưa đặt cọc đủ: cần " + booking.getDepositRequired()
                     + ", đã thu " + paid);
         booking.Confirm();
         bookingRepo.Update(booking);
@@ -94,6 +96,7 @@ public class BookingService implements IBookingService {
     /** BR03: chốt danh sách khách (chỉ khi booking đã CONFIRMED). */
     @Override
     public Booking FinalizePassengerList(String bookingId) {
+        bookingId = Validators.requireText(bookingId, "Mã booking");
         Booking booking = bookingRepo.GetById(bookingId);
         booking.FinalizePassengerList();
         bookingRepo.Update(booking);
@@ -103,8 +106,10 @@ public class BookingService implements IBookingService {
     /** Gọi khi chuyến hoàn thành: chuyển các booking CONFIRMED sang COMPLETED. */
     @Override
     public int CompleteBookingsByDeparture(String departureId) {
+        departureId = Validators.requireText(departureId, "Mã lịch khởi hành");
+        String normalizedDepartureId = departureId;
         int count = 0;
-        List<Booking> confirmed = bookingRepo.Find(x -> x.getDepartureId().equals(departureId)
+        List<Booking> confirmed = bookingRepo.Find(x -> x.getDepartureId().equals(normalizedDepartureId)
                 && x.getStatus() == BookingStatus.CONFIRMED);
         for (Booking b : confirmed) {
             b.complete();
@@ -129,16 +134,51 @@ public class BookingService implements IBookingService {
 
     @Override
     public Booking GetBooking(String bookingId) {
-        return bookingRepo.GetById(bookingId);
+        return bookingRepo.GetById(Validators.requireText(bookingId, "Mã booking"));
     }
 
     @Override
     public List<Booking> GetBookingsByCustomer(String customerId) {
-        return bookingRepo.Find(b -> b.getCustomerId().equals(customerId));
+        customerId = Validators.requireText(customerId, "Mã khách hàng");
+        String normalizedCustomerId = customerId;
+        return bookingRepo.Find(b -> b.getCustomerId().equals(normalizedCustomerId));
+    }
+
+    @Override
+    public List<Booking> GetBookingsByDeparture(String departureId) {
+        String normalizedDepartureId = Validators.requireText(departureId, "Mã lịch khởi hành");
+        return bookingRepo.Find(booking -> booking.getDepartureId().equals(normalizedDepartureId));
+    }
+
+    @Override
+    public Booking CancelBooking(String bookingId, String customerId, String reason) {
+        bookingId = Validators.requireText(bookingId, "Mã booking");
+        customerId = Validators.requireText(customerId, "Mã khách hàng");
+        Booking booking = bookingRepo.GetById(bookingId);
+        if (!booking.getCustomerId().equals(customerId))
+            throw new AuthorizationException("Khách hàng không được phép hủy booking này");
+        booking.Cancel(reason);
+        bookingRepo.Update(booking);
+        return booking;
+    }
+
+    @Override
+    public int CancelBookingsByDeparture(String departureId, String reason) {
+        departureId = Validators.requireText(departureId, "Mã lịch khởi hành");
+        reason = Validators.requireText(reason, "Lý do hủy");
+        String normalizedDepartureId = departureId;
+        int count = 0;
+        for (Booking booking : bookingRepo.Find(b -> b.getDepartureId().equals(normalizedDepartureId)
+                && (b.getStatus() == BookingStatus.PENDING || b.getStatus() == BookingStatus.CONFIRMED))) {
+            booking.Cancel(reason);
+            bookingRepo.Update(booking);
+            count++;
+        }
+        return count;
     }
 
     private void ValidateSeatAvailability(String departureId, int needed) {
-        int available = departureQuery.GetAvailableSeats(departureId);
+        int available = departureQuery.getAvailableSeats(departureId);
         if (needed > available)
             throw new InsufficientCapacityException("Chỉ còn " + available + " chỗ, cần " + needed);
     }
