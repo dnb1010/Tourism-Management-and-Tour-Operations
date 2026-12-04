@@ -6,7 +6,7 @@ import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Domain.Enums.PlanStatus;
 import TourSystem.Domain.Enums.RequirementType;
 import TourSystem.Domain.Enums.ReservationStatus;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import TourSystem.Data.IRepository;
 import java.util.ArrayList;
 import java.util.List;

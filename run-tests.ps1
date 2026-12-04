@@ -12,13 +12,23 @@ try {
             ForEach-Object { $_.FullName }
     )
 
-    & javac -encoding UTF-8 -d $buildDir @sourceFiles
-    if ($LASTEXITCODE -ne 0) {
-        exit $LASTEXITCODE
+    $gsonJar = Join-Path $projectRoot 'lib/gson-2.10.1.jar'
+    if (-not (Test-Path -LiteralPath $gsonJar)) {
+        throw "Required dependency was not found: $gsonJar"
     }
 
-    & java -ea -cp $buildDir TourSystemTests
-    exit $LASTEXITCODE
+    & javac -encoding UTF-8 -cp $gsonJar -d $buildDir @sourceFiles
+    if ($LASTEXITCODE -ne 0) {
+        throw 'Java compilation failed.'
+    }
+
+    $classpath = "$buildDir;$gsonJar"
+    foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests')) {
+        & java -ea -cp $classpath $testClass
+        if ($LASTEXITCODE -ne 0) {
+            throw "Test suite failed: $testClass"
+        }
+    }
 }
 finally {
     if (Test-Path -LiteralPath $buildDir) {

@@ -3,7 +3,7 @@ package TourSystem.Business.ModuleB;
 import TourSystem.Data.IRepository;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Domain.Enums.GuideStatus;
-import TourSystem.Domain.TourOperations.TourGuide;
+import TourSystem.Domain.ModuleB.TourGuide;
 import java.util.List;
 
 public class GuideService {

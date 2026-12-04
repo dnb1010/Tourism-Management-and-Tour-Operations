@@ -1,4 +1,4 @@
-package TourSystem.Domain.TourOperations;
+package TourSystem.Domain.ModuleB;
 import TourSystem.Domain.Enums.DepartureStatus;
 import java.util.EnumSet;
 public final class ScheduledState implements IDepartureState {

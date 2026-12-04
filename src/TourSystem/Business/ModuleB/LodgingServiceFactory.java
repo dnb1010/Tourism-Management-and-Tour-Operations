@@ -1,5 +1,5 @@
 package TourSystem.Business.ModuleB;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 public final class LodgingServiceFactory extends TravelServiceFactory {
     @Override public TravelService createService(ServiceDto d) {
         if (d == null || d.getKind() != ServiceDto.Kind.LODGING) throw new IllegalArgumentException("ServiceDto không phải dịch vụ lưu trú");

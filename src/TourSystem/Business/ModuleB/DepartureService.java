@@ -5,7 +5,7 @@ import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Data.IRepository;
 import TourSystem.Domain.Enums.DepartureStatus;
-import TourSystem.Domain.TourOperations.TourDeparture;
+import TourSystem.Domain.ModuleB.TourDeparture;
 import TourSystem.Exceptions.InsufficientCapacityException;
 import java.time.LocalDate;
 

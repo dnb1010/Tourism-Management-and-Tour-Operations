@@ -1,4 +1,4 @@
-package TourSystem.Domain.TourOperations;
+package TourSystem.Domain.ModuleB;
 
 import java.math.BigDecimal;
 

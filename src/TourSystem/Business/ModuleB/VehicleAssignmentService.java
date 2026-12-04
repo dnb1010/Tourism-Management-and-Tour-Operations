@@ -4,7 +4,7 @@ import TourSystem.Business.Contracts.IBookingQueryService;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Data.IRepository;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import TourSystem.Exceptions.InsufficientCapacityException;
 import TourSystem.Exceptions.ScheduleConflictException;
 import java.time.LocalDate;

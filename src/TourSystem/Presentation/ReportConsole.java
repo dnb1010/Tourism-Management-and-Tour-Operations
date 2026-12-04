@@ -3,7 +3,7 @@ package TourSystem.Presentation;
 import TourSystem.Business.ModuleD.BookingStatisticsService;
 import TourSystem.Business.ModuleD.ProfitReportService;
 import TourSystem.Business.ModuleD.RevenueReportService;
-import TourSystem.Domain.ReportsAndStatistics.*;
+import TourSystem.Domain.ModuleD.*;
 
 public class ReportConsole {
     private final RevenueReportService revenueService;

@@ -1,15 +1,13 @@
 package TourSystem.Business.ModuleD;
 
 import TourSystem.Business.Contracts.*;
-import TourSystem.Domain.Enums.BookingStatus;
 import TourSystem.Domain.Enums.CostType;
 import TourSystem.Domain.Enums.PaymentType;
 import TourSystem.Domain.ModuleA.Booking;
 import TourSystem.Domain.ModuleA.PaymentTransaction;
-import TourSystem.Domain.TourOperations.ServiceCostEntry;
-import TourSystem.Domain.ReportsAndStatistics.*;
+import TourSystem.Domain.ModuleB.ServiceCostEntry;
+import TourSystem.Domain.ModuleD.*;
 import java.math.BigDecimal;
-import java.time.LocalDate;
 import java.util.*;
 
 public class ProfitReportService implements IReportGenerator {
@@ -61,7 +59,7 @@ public class ProfitReportService implements IReportGenerator {
                 };
                 if (include) byType.merge(type, entry.getAmount(), BigDecimal::add);
             }
-            totalServiceCost = totalServiceCost.add(TourSystem.Domain.TourOperations.ServiceReservation.calculateTotalCost(reservationEntries));
+            totalServiceCost = totalServiceCost.add(TourSystem.Domain.ModuleB.ServiceReservation.calculateTotalCost(reservationEntries));
         }
         BigDecimal netRevenue = collected.subtract(refunded);
         return new ProfitReport(criteria, criteria.getDepartureId(), byType, totalServiceCost, netRevenue);

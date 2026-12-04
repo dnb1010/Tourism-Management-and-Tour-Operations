@@ -4,7 +4,7 @@ import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Data.IRepository;
 import TourSystem.Domain.Enums.DepartureStatus;
-import TourSystem.Domain.TourOperations.TourDeparture;
+import TourSystem.Domain.ModuleB.TourDeparture;
 import java.time.LocalDate;
 
 public class DepartureWorkflowService {

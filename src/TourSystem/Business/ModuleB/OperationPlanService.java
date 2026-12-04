@@ -6,7 +6,7 @@ import TourSystem.Domain.ModuleA.BookingPassenger;
 import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Data.IRepository;
 import TourSystem.Domain.Enums.RequirementType;
-import TourSystem.Domain.TourOperations.*;
+import TourSystem.Domain.ModuleB.*;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
