@@ -32,6 +32,7 @@ public class AppConfig {
     private int resetCodeLength = 6;
     private int resetCodeMinutes = 10;
     private int maxResetAttempts = 5;
+    private String outboxPath = "./outbox";
     private List<RefundTier> refundTiers = new ArrayList<>();
 
     public static AppConfig load(String path) {
@@ -63,6 +64,9 @@ public class AppConfig {
         if (resetCodeLength <= 0) throw new IllegalStateException("resetCodeLength phải lớn hơn 0");
         if (resetCodeMinutes <= 0) throw new IllegalStateException("resetCodeMinutes phải lớn hơn 0");
         if (maxResetAttempts <= 0) throw new IllegalStateException("maxResetAttempts phải lớn hơn 0");
+        if (outboxPath == null || outboxPath.isBlank()) {
+            throw new IllegalStateException("outboxPath không được để trống");
+        }
         if (refundTiers == null) throw new IllegalStateException("refundTiers không được null");
         for (int i = 0; i < refundTiers.size(); i++) {
             RefundTier tier = refundTiers.get(i);
@@ -84,6 +88,7 @@ public class AppConfig {
     public int getResetCodeLength() { return resetCodeLength; }
     public int getResetCodeMinutes() { return resetCodeMinutes; }
     public int getMaxResetAttempts() { return maxResetAttempts; }
+    public String getOutboxPath() { return outboxPath; }
     public List<RefundTier> getRefundTiers() {
         return Collections.unmodifiableList(new ArrayList<>(refundTiers));
     }
