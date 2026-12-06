@@ -280,7 +280,6 @@ public class PaymentService implements IPaymentService, IPaymentQueryService {
             if (failure != null) ex.addSuppressed(failure);
             throw ex;
         }
-        if (failure != null) throw failure;
         return refunded;
     }
 

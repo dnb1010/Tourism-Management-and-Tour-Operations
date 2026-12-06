@@ -2,6 +2,8 @@ $ErrorActionPreference = 'Stop'
 
 $projectRoot = $PSScriptRoot
 $buildDir = Join-Path ([IO.Path]::GetTempPath()) ('tour-system-tests-' + [guid]::NewGuid().ToString('N'))
+$previousConsoleOutputEncoding = [Console]::OutputEncoding
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 
 try {
     New-Item -ItemType Directory -Path $buildDir | Out-Null
@@ -23,8 +25,8 @@ try {
     }
 
     $classpath = "$buildDir;$gsonJar"
-    foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests')) {
-        & java -ea -cp $classpath $testClass
+    foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'ModuleAServiceTests', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests', 'ModuleCTests')) {
+        & java '-Dfile.encoding=UTF-8' -ea -cp $classpath $testClass
         if ($LASTEXITCODE -ne 0) {
             throw "Test suite failed: $testClass"
         }
@@ -34,4 +36,5 @@ finally {
     if (Test-Path -LiteralPath $buildDir) {
         Remove-Item -LiteralPath $buildDir -Recurse -Force
     }
+    [Console]::OutputEncoding = $previousConsoleOutputEncoding
 }
