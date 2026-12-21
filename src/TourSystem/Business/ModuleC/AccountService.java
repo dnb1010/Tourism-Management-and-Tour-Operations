@@ -71,6 +71,23 @@ public class AccountService {
         return account;
     }
 
+    /** Updates only the assigned role and linked person profile, preserving the account email. */
+    public UserAccount assignRole(String accountId, String roleId, String personId) {
+        String id = Validators.requireText(accountId, "Mã tài khoản");
+        String normalizedRoleId = Validators.requireText(roleId, "Vai trò");
+        UserAccount account = accountRepo.GetById(id.trim());
+        account.UpdateInfo(account.getEmail(), normalizedRoleId, blankToNull(personId));
+        accountRepo.Update(account);
+        return account;
+    }
+
+    /** Returns a stored account for authentication/session revalidation. */
+    public UserAccount getAccountById(String accountId) {
+        if (accountId == null || accountId.isBlank())
+            throw new ValidationException("Mã tài khoản không được rỗng");
+        return accountRepo.GetById(accountId.trim());
+    }
+
     public void lockAccount(String accountId){
         if (accountId == null) throw new ValidationException("Mã tài khoản không được rỗng");
         UserAccount account = accountRepo.GetById(accountId);

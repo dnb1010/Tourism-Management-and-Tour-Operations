@@ -51,7 +51,7 @@ public class BookingService implements IBookingService {
 
     /** BR01, BR18: kiểm tra chuyến, tour, số chỗ; tạo booking PENDING và giữ chỗ tạm thời. */
     @Override
-    public Booking CreateBooking(String customerId, String departureId, List<BookingPassenger> passengers) {
+    public synchronized Booking CreateBooking(String customerId, String departureId, List<BookingPassenger> passengers) {
         customerId = Validators.requireText(customerId, "Mã khách hàng");
         departureId = Validators.requireText(departureId, "Mã lịch khởi hành");
         if (passengers == null || passengers.isEmpty())
@@ -80,7 +80,7 @@ public class BookingService implements IBookingService {
 
     /** BR02: chỉ xác nhận khi tiền đặt cọc thành công đã đủ. */
     @Override
-    public Booking ConfirmBooking(String bookingId) {
+    public synchronized Booking ConfirmBooking(String bookingId) {
         bookingId = Validators.requireText(bookingId, "Mã booking");
         ReleaseExpiredHolds();
         Booking booking = bookingRepo.GetById(bookingId);
@@ -121,7 +121,7 @@ public class BookingService implements IBookingService {
 
     /** BR18: hủy các booking PENDING quá hạn giữ chỗ. Trả về số booking đã hủy. */
     @Override
-    public int ReleaseExpiredHolds() {
+    public synchronized int ReleaseExpiredHolds() {
         LocalDateTime current = now();
         int count = 0;
         for (Booking b : bookingRepo.Find(x -> x.IsHoldingExpired(current))) {
@@ -151,7 +151,7 @@ public class BookingService implements IBookingService {
     }
 
     @Override
-    public Booking CancelBooking(String bookingId, String customerId, String reason) {
+    public synchronized Booking CancelBooking(String bookingId, String customerId, String reason) {
         bookingId = Validators.requireText(bookingId, "Mã booking");
         customerId = Validators.requireText(customerId, "Mã khách hàng");
         Booking booking = bookingRepo.GetById(bookingId);

@@ -19,14 +19,14 @@ try {
         throw "Required dependency was not found: $gsonJar"
     }
 
-    & javac -encoding UTF-8 -cp $gsonJar -d $buildDir @sourceFiles
+    & javac --add-modules jdk.httpserver -encoding UTF-8 -cp $gsonJar -d $buildDir @sourceFiles
     if ($LASTEXITCODE -ne 0) {
         throw 'Java compilation failed.'
     }
 
     $classpath = "$buildDir;$gsonJar"
     foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'ModuleAServiceTests', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests', 'ModuleCTests')) {
-        & java '-Dfile.encoding=UTF-8' -ea -cp $classpath $testClass
+        & java --add-modules jdk.httpserver '-Dfile.encoding=UTF-8' -ea -cp $classpath $testClass
         if ($LASTEXITCODE -ne 0) {
             throw "Test suite failed: $testClass"
         }
