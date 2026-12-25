@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>TourFlow — Quản lý du lịch</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="auth-screen" id="authScreen" hidden>
+    <section class="auth-card">
+      <a class="brand auth-brand" href="#" aria-label="TourFlow">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span><strong>TourFlow</strong><small>QUẢN LÝ DU LỊCH</small></span>
+      </a>
+      <div class="auth-heading"><p class="auth-kicker" id="authKicker">KHÔNG GIAN LÀM VIỆC</p><h1 id="authTitle">Chào mừng trở lại</h1><p id="authDescription">Đăng nhập để tiếp tục quản lý hành trình của bạn.</p></div>
+      <div class="auth-message" id="authMessage" role="alert" hidden></div>
+      <form id="loginForm" class="auth-form">
+        <label>Tên đăng nhập<input name="username" required autocomplete="username" placeholder="Nhập tên đăng nhập"></label>
+        <label>Mật khẩu<input name="password" type="password" required autocomplete="current-password" placeholder="Nhập mật khẩu"></label>
+        <button class="button button-primary auth-submit" type="submit">Đăng nhập</button>
+        <p class="auth-switch">Chưa có tài khoản khách hàng? <button type="button" data-auth-view="register">Đăng ký</button></p>
+      </form>
+      <form id="registerForm" class="auth-form" hidden>
+        <div class="auth-fields-two"><label>Họ và tên<input name="fullName" required autocomplete="name"></label><label>Số điện thoại<input name="phone" required autocomplete="tel"></label></div>
+        <div class="auth-fields-two"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Ngày sinh<input name="dateOfBirth" type="date"></label></div>
+        <label>Tên đăng nhập<input name="username" required minlength="3" autocomplete="username"></label>
+        <label>Mật khẩu<input name="password" type="password" required autocomplete="new-password"></label>
+        <label>Địa chỉ<input name="address" autocomplete="street-address"></label>
+        <button class="button button-primary auth-submit" type="submit">Tạo tài khoản</button>
+        <p class="auth-switch">Đã có tài khoản? <button type="button" data-auth-view="login">Đăng nhập</button></p>
+      </form>
+      <form id="setupForm" class="auth-form" hidden>
+        <label>Tên quản trị viên<input name="username" required minlength="3" autocomplete="username"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Mật khẩu<input name="password" type="password" required autocomplete="new-password"></label>
+        <p class="auth-hint" id="setupHint">Mật khẩu cần đáp ứng chính sách bảo mật của hệ thống.</p>
+        <button class="button button-primary auth-submit" type="submit">Tạo quản trị viên</button>
+      </form>
+      <p class="auth-footer">Kết nối trực tiếp với máy chủ TourFlow</p>
+    </section>
+  </main>
+
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="TourFlow, trang tổng quan">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span><strong>TourFlow</strong><small>QUẢN LÝ DU LỊCH</small></span>
+      </a>
+
+      <div class="workspace-label">KHÔNG GIAN LÀM VIỆC</div>
+      <div class="role-summary"><span class="role-summary-dot"></span><span id="roleSummary">Đang tải vai trò...</span></div>
+
+      <nav class="nav-list" id="navigation" aria-label="Điều hướng chính"></nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-icon" aria-hidden="true">?</span>
+          <div><strong>Cần trợ giúp?</strong><p>Tra cứu hướng dẫn sử dụng</p></div>
+          <span class="help-arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="profile-row">
+          <div class="avatar avatar-purple">NB</div>
+          <div class="profile-text"><strong id="profileName">Ngọc Bảo</strong><small id="profileRole">Quản trị viên</small></div>
+          <button class="icon-button profile-menu" id="logoutButton" type="button" aria-label="Đăng xuất" title="Đăng xuất">↪</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="mobileMenu" type="button" aria-label="Mở menu">☰</button>
+        <div class="breadcrumb"><span>Không gian làm việc</span><span class="crumb-separator">/</span><strong id="breadcrumbCurrent">Tổng quan</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box" for="globalSearch">
+            <span aria-hidden="true">⌕</span>
+            <input id="globalSearch" type="search" placeholder="Tìm kiếm..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="icon-button notification-button" id="notificationButton" type="button" aria-label="Thông báo">
+            <span aria-hidden="true">♧</span><i></i>
+          </button>
+          <div class="avatar avatar-purple top-avatar" aria-label="Ngọc Bảo">NB</div>
+        </div>
+      </header>
+
+      <section class="page-wrap">
+        <div class="demo-banner live-banner"><span class="demo-dot"></span> ĐÃ KẾT NỐI BACKEND <span class="demo-divider">·</span> Dữ liệu lấy từ máy chủ TourFlow</div>
+        <div id="pageContent" aria-live="polite"></div>
+        <footer class="page-footer"><span>TourFlow <span id="currentYear"></span></span><span>Hệ thống Quản lý Du lịch và Điều hành Tour</span></footer>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="form-dialog" id="bookingDialog">
+    <form id="bookingForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">ĐẶT CHỖ</span><h2>Thông tin hành khách</h2><p id="bookingTourName"></p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Chuyến khởi hành<select name="departureId" id="bookingDeparture" required></select></label>
+      <div class="passenger-list-heading"><strong>Hành khách</strong><button class="text-link" id="addPassenger" type="button">+ Thêm hành khách</button></div>
+      <div class="passenger-fields" id="passengerFields"></div>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Tạo đặt chỗ</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="departureDialog">
+    <form id="departureForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">ĐIỀU HÀNH</span><h2>Tạo chuyến khởi hành</h2><p>Thông tin chuyến được lưu vào hệ thống.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Tour<select name="tourId" id="departureTour" required></select></label>
+      <div class="auth-fields-two"><label>Ngày khởi hành<input type="date" name="startDate" required></label><label>Ngày kết thúc<input type="date" name="endDate" required></label></div>
+      <div class="auth-fields-two"><label>Sức chứa<input type="number" name="capacity" min="1" value="20" required></label><label>Số khách tối thiểu<input type="number" name="minParticipants" min="1" value="1" required></label></div>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu chuyến</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="assignmentDialog">
+    <form id="assignmentForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">PHÂN CÔNG NGUỒN LỰC</span><h2 id="assignmentTitle">Phân công cho chuyến</h2><p id="assignmentDepartureLabel"></p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <input type="hidden" name="departureId" id="assignmentDepartureId">
+      <label>Loại nguồn lực<select name="assignmentType" id="assignmentType"><option value="guide">Hướng dẫn viên</option><option value="vehicle">Phương tiện</option></select></label>
+      <label id="guideChoiceLabel">Hướng dẫn viên<select name="guideId" id="assignmentGuide"></select></label>
+      <label id="vehicleChoiceLabel" hidden>Phương tiện<select name="vehicleId" id="assignmentVehicle"></select></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu phân công</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="tourDialog">
+    <form id="tourForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">DANH MỤC</span><h2>Thêm tour du lịch</h2><p>Tour mới sẽ được lưu trong kho dữ liệu JSON.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Mã tour<input name="code" required></label>
+      <label>Tên tour<input name="name" required></label>
+      <label>Mô tả<textarea name="description" rows="3"></textarea></label>
+      <div class="auth-fields-two"><label>Số ngày<input type="number" name="durationDays" min="1" value="1" required></label><label>Giá cơ bản (₫)<input type="number" name="basePrice" min="1" required></label></div>
+      <label>Sức chứa tối đa<input type="number" name="maxCapacity" min="1" value="20" required></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu tour</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="destinationDialog">
+    <form id="destinationForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">DANH MỤC</span><h2>Thêm điểm đến</h2><p>Điểm đến sẽ được lưu vào hệ thống.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Tên điểm đến<input name="name" required></label>
+      <div class="auth-fields-two"><label>Quốc gia<input name="country" required></label><label>Khu vực<input name="region"></label></div>
+      <label>Mô tả<textarea name="description" rows="3"></textarea></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu điểm đến</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="accountDialog">
+    <form id="accountForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">TÀI KHOẢN</span><h2>Tạo tài khoản nhân viên</h2><p>Chọn vai trò và nhập mã nhân sự hoặc hướng dẫn viên nếu đã có.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Tên đăng nhập<input name="username" required minlength="3"></label>
+      <div class="auth-fields-two"><label>Email<input name="email" type="email" required></label><label>Mã nhân sự / hướng dẫn viên<input name="personId"></label></div>
+      <label>Mật khẩu<input name="password" type="password" required></label>
+      <label>Vai trò<select name="roleId" id="accountRole" required></select></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Tạo tài khoản</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="accountRoleDialog">
+    <form id="accountRoleForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">PHÂN QUYỀN</span><h2>Gán vai trò tài khoản</h2><p id="accountRoleDescription">Chọn vai trò truy cập và hồ sơ nhân sự liên kết.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <input type="hidden" name="accountId" id="accountRoleAccountId">
+      <label>Vai trò<select name="roleId" id="accountRoleSelection" required><option value="">Chọn vai trò</option></select></label>
+      <label>Mã nhân sự / hướng dẫn viên<input name="personId" id="accountRolePersonId"></label>
+      <p class="auth-hint" id="accountRoleHint">Vai trò hướng dẫn viên cần mã hồ sơ hướng dẫn viên đang có trong hệ thống.</p>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu vai trò</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="progressDialog">
+    <form id="progressForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">NHẬT KÝ HÀNH TRÌNH</span><h2>Cập nhật tiến độ</h2><p>Chỉ hướng dẫn viên được phân công mới có thể cập nhật chuyến.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Chuyến<select name="departureId" id="progressDeparture" required></select></label>
+      <label>Nội dung cập nhật<textarea name="note" rows="4" required minlength="3" placeholder="Mô tả tình hình chuyến đi"></textarea></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Lưu cập nhật</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="form-dialog" id="incidentDialog">
+    <form id="incidentForm" method="dialog">
+      <div class="dialog-heading"><div><span class="dialog-kicker">BÁO CÁO</span><h2>Ghi nhận sự cố</h2><p>Báo cáo sẽ được gắn với chuyến đang diễn ra.</p></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng">×</button></div>
+      <label>Chuyến<select name="departureId" id="incidentDeparture" required></select></label>
+      <label>Mức độ<select name="severity" required><option value="LOW">Thấp</option><option value="MEDIUM">Trung bình</option><option value="HIGH">Cao</option><option value="CRITICAL">Khẩn cấp</option></select></label>
+      <label>Mô tả<textarea name="description" rows="4" required minlength="3" placeholder="Mô tả sự cố cần xử lý"></textarea></label>
+      <div class="dialog-actions"><button class="button" type="button" data-close-dialog>Đóng</button><button class="button button-primary" type="submit">Gửi báo cáo</button></div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

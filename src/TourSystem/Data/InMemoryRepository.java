@@ -16,7 +16,7 @@ public class InMemoryRepository<T extends BaseEntity> implements IRepository<T>{
     protected final Map<String, T> items = new LinkedHashMap<>();
     
     @Override 
-    public void Add(T entity){
+    public synchronized void Add(T entity){
         if (entity == null) throw new IllegalArgumentException("Thực thể không được null");
         String id = entity.getId();
         if (items.containsKey(id)){
@@ -32,7 +32,7 @@ public class InMemoryRepository<T extends BaseEntity> implements IRepository<T>{
     }
 
     @Override 
-    public void Update(T entity){
+    public synchronized void Update(T entity){
         if (entity == null || !items.containsKey(entity.getId())) throw new NotFoundException("Không tìm thấy thực thể để cập nhật");
         String id = entity.getId();
         T previous = items.get(id);
@@ -46,7 +46,7 @@ public class InMemoryRepository<T extends BaseEntity> implements IRepository<T>{
     }
     
     @Override 
-    public void Delete(String id){
+    public synchronized void Delete(String id){
         T removed = items.remove(id);
         if (removed == null) throw new NotFoundException("Không tìm thấy id: " + id);
         try {
@@ -58,19 +58,19 @@ public class InMemoryRepository<T extends BaseEntity> implements IRepository<T>{
     }
 
     @Override 
-    public T GetById(String id){
+    public synchronized T GetById(String id){
         T entity = items.get(id);
         if (entity == null ) throw new NotFoundException("Không tìm thấy id: " + id);
         return entity;
     }
 
     @Override 
-    public List<T> GetAll(){
+    public synchronized List<T> GetAll(){
         return new ArrayList<>(items.values());
     }
     
     @Override 
-    public  List<T> Find(Predicate<T> condition){
+    public synchronized List<T> Find(Predicate<T> condition){
         if (condition == null) throw new IllegalArgumentException("Điều kiện tìm kiếm không được null");
         return items.values().stream().filter(condition).collect(Collectors.toList());
     }

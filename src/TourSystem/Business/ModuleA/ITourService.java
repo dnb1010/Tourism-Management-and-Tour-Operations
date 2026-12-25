@@ -8,6 +8,7 @@ import TourSystem.Domain.ModuleA.Tour;
 
 public interface ITourService {
     Tour AddTour(Tour tour);
+    Tour GetTourById(String id);
     Tour UpdateTour(Tour tour);
     Tour DiscontinueTour(String id);
     List<Tour> SearchTours(String criteria);

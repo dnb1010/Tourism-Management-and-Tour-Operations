@@ -68,5 +68,65 @@
     "Id": "e116cb26-102e-46c9-b02d-9e0e4a1b74cf",
     "CreatedAt": "2026-12-14T02:06:52.698179200",
     "UpDatedAt": "2026-12-14T02:06:52.698179200"
+  },
+  {
+    "AccountId": "UNKNOWN",
+    "Action": "LOGIN",
+    "Resource": "authentication",
+    "Success": false,
+    "Timestamp": "2026-12-19T18:22:27.021857500",
+    "Id": "bb7b61b6-7ea2-4717-b3c7-e25089a1a084",
+    "CreatedAt": "2026-12-19T18:22:27.022855",
+    "UpDatedAt": "2026-12-19T18:22:27.022855"
+  },
+  {
+    "AccountId": "a8ef807a-79a0-45d0-b7f4-ece9fe44b559",
+    "Action": "LOGIN",
+    "Resource": "authentication",
+    "Success": true,
+    "Timestamp": "2026-12-19T18:35:12.955887500",
+    "Id": "53844f2d-ab4f-43f5-be2e-0492b3b23a70",
+    "CreatedAt": "2026-12-19T18:35:12.955887500",
+    "UpDatedAt": "2026-12-19T18:35:12.955887500"
+  },
+  {
+    "AccountId": "a8ef807a-79a0-45d0-b7f4-ece9fe44b559",
+    "Action": "LOGOUT",
+    "Resource": "authentication",
+    "Success": true,
+    "Timestamp": "2026-12-19T18:36:15.401525800",
+    "Id": "de00454e-7a0a-4f03-a3f4-cde634c19803",
+    "CreatedAt": "2026-12-19T18:36:15.401525800",
+    "UpDatedAt": "2026-12-19T18:36:15.401525800"
+  },
+  {
+    "AccountId": "a8ef807a-79a0-45d0-b7f4-ece9fe44b559",
+    "Action": "LOGIN",
+    "Resource": "authentication",
+    "Success": true,
+    "Timestamp": "2026-12-19T18:36:22.477718300",
+    "Id": "30aaa087-8e65-4f3d-a35b-bee6fa0883ff",
+    "CreatedAt": "2026-12-19T18:36:22.477718300",
+    "UpDatedAt": "2026-12-19T18:36:22.477718300"
+  },
+  {
+    "AccountId": "a8ef807a-79a0-45d0-b7f4-ece9fe44b559",
+    "Action": "LOGOUT",
+    "Resource": "authentication",
+    "Success": true,
+    "Timestamp": "2026-12-19T18:39:01.189206900",
+    "Id": "1078877e-bff6-4776-afb2-b94d1a672cbc",
+    "CreatedAt": "2026-12-19T18:39:01.189206900",
+    "UpDatedAt": "2026-12-19T18:39:01.189206900"
+  },
+  {
+    "AccountId": "a8ef807a-79a0-45d0-b7f4-ece9fe44b559",
+    "Action": "LOGIN",
+    "Resource": "authentication",
+    "Success": true,
+    "Timestamp": "2026-12-19T18:45:34.746732300",
+    "Id": "318305e2-a853-4fea-b567-76904baa57d8",
+    "CreatedAt": "2026-12-19T18:45:34.746732300",
+    "UpDatedAt": "2026-12-19T18:45:34.746732300"
   }
 ]

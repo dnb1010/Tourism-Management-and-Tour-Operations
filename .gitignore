@@ -5,3 +5,20 @@
 # Visual Studio cache
 .vs/
 **/.vs/
+# Local server settings, private stores, snapshots and generated build output
+/appsettings.local.json
+/data/
+/data-*/
+/data - */
+/outbox/
+/target/
+/MANIFEST.MF
+/TourSystem.jar
+*.p12
+*.pfx
+*.key
+*.pass
+*.jks
+*.pem
+*.cer
+.tourflow.lock

@@ -4,34 +4,41 @@ import TourSystem.Domain.ModuleC.UserAccount;
 import TourSystem.Domain.ModuleC.Role;
 
 public class SessionContext {
-    private static SessionContext instance;
-    private UserAccount currentAccount;
-    private Role currentRole;
+    private static final SessionContext INSTANCE = new SessionContext();
+    private final ThreadLocal<SessionState> current = new ThreadLocal<>();
 
     private SessionContext() {}
 
     public static synchronized SessionContext getInstance() {
-        if (instance == null) {
-            instance = new SessionContext();
-        }
-        return instance;
+        return INSTANCE;
     }
 
     public void signIn(UserAccount account, Role role) {
-        this.currentAccount = account;
-        this.currentRole = role;
+        if (account == null || role == null) throw new IllegalArgumentException("Tài khoản và vai trò không được null");
+        current.set(new SessionState(account, role));
     }
 
     public void signOut() {
-        this.currentAccount = null;
-        this.currentRole = null;
+        current.remove();
     }
 
     public UserAccount getCurrentAccount() {
-        return currentAccount;
+        SessionState state = current.get();
+        return state == null ? null : state.account;
     }
 
     public Role getCurrentRole() {
-        return currentRole;
+        SessionState state = current.get();
+        return state == null ? null : state.role;
+    }
+
+    private static final class SessionState {
+        private final UserAccount account;
+        private final Role role;
+
+        private SessionState(UserAccount account, Role role) {
+            this.account = account;
+            this.role = role;
+        }
     }
 }

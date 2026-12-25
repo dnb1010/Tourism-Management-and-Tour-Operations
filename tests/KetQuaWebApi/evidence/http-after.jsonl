@@ -1,0 +1,831 @@
+{"lab":"A2","at":"2026-12-24T16:52:20.829Z","cid":"API-S01","r":"-","method":"GET","route":"/health","status":200,"state":"ok"}
+{"lab":"A2","at":"2026-12-24T16:52:20.836Z","cid":"API-S01","r":"-","method":"GET","route":"/setup/status","status":200,"requiresAdminSetup":true}
+{"lab":"A2","at":"2026-12-24T16:52:21.317Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:21.334Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:21.374Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:21.899Z","cid":"WEB-S01","r":"WEB","method":"POST","route":"/setup/admin","status":201}
+{"lab":"A2","at":"2026-12-24T16:52:21.963Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:22.545Z","cid":"WEB-S01","r":"WEB","method":"POST","route":"/auth/logout","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:22.801Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:22.807Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:22.813Z","cid":"WEB-S01","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"A2","at":"2026-12-24T16:52:22.900Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"A2","at":"2026-12-24T16:52:22.906Z","cid":"PREP","r":"A","method":"GET","route":"/admin/roles","status":200,"rows":3}
+{"lab":"A2","at":"2026-12-24T16:52:22.956Z","cid":"PREP","r":"A","method":"POST","route":"/admin/accounts","status":201,"id":"a3a0d17f-6a21-40cc-aedf-c22d5b6be688","role":"OPERATOR"}
+{"lab":"A2","at":"2026-12-24T16:52:23.099Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:23.126Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:23.135Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"A2","at":"2026-12-24T16:52:23.302Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:23.376Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:23.582Z","cid":"WEB-T02","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:23.716Z","cid":"WEB-T02","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:24.104Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-HL","id":"bbbed5b1-dfa0-45dc-b04b-87c20056ba45"}
+{"lab":"A2","at":"2026-12-24T16:52:24.153Z","cid":"PREP","r":"A","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"2a7f9286-6ae4-49fa-9f95-d5034f5fab25","availableSeats":4,"openForBooking":true,"tourId":"bbbed5b1-dfa0-45dc-b04b-87c20056ba45"}
+{"lab":"A2","at":"2026-12-24T16:52:24.184Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:24.624Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:24.766Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:46.425Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:46.452Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:46.479Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"A2","at":"2026-12-24T16:52:47.006Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:47.073Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:47.232Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:47.691Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"A2","at":"2026-12-24T16:52:47.831Z","cid":"WEB-O03","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:53:14.272Z","cid":"API-S02","r":"-","method":"GET","route":"/setup/status","status":200,"requiresAdminSetup":true}
+{"lab":"B2","at":"2026-12-24T16:53:14.363Z","cid":"API-S02","r":"A","method":"POST","route":"/setup/admin","status":201,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:14.369Z","cid":"API-S02","r":"-","method":"GET","route":"/setup/status","status":200,"requiresAdminSetup":false}
+{"lab":"B2","at":"2026-12-24T16:53:14.434Z","cid":"API-S02","r":"-","method":"POST","route":"/setup/admin","status":409,"message":"Hệ thống đã có tài khoản quản trị viên hoạt động."}
+{"lab":"B2","at":"2026-12-24T16:53:14.520Z","cid":"API-S03","r":"K","method":"POST","route":"/auth/register","status":201,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:14.529Z","cid":"API-S03","r":"K","method":"GET","route":"/session","status":200,"id":"871b45ff-8030-42e2-b244-1d95b1ddfb6b","role":"CUSTOMER"}
+{"lab":"B2","at":"2026-12-24T16:53:14.583Z","cid":"API-S04","r":"-","method":"POST","route":"/auth/register","status":409,"message":"Tên đăng nhập đã được sử dụng"}
+{"lab":"B2","at":"2026-12-24T16:53:14.643Z","cid":"API-S04","r":"-","method":"POST","route":"/auth/register","status":409,"message":"Email đã được sử dụng"}
+{"lab":"B2","at":"2026-12-24T16:53:14.701Z","cid":"API-S04","r":"-","method":"POST","route":"/auth/register","status":400,"message":"Email không hợp lệ abc"}
+{"lab":"B2","at":"2026-12-24T16:53:14.760Z","cid":"API-S04","r":"-","method":"POST","route":"/auth/register","status":400,"message":"Mật khẩu phải có ít nhất 8 ký tự"}
+{"lab":"B2","at":"2026-12-24T16:53:14.814Z","cid":"API-S04","r":"-","method":"POST","route":"/auth/register","status":400,"message":"Mật khẩu phải có ít nhất một chữ cái và một chữ số"}
+{"lab":"B2","at":"2026-12-24T16:53:14.869Z","cid":"API-S05","r":"short","method":"POST","route":"/auth/register","status":400,"message":"Tên đăng nhập phải có ít nhất 3 ký tự"}
+{"lab":"B2","at":"2026-12-24T16:53:14.933Z","cid":"PREP","r":"K2","method":"POST","route":"/auth/register","status":201,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:14.939Z","cid":"API-A01","r":"A","method":"GET","route":"/admin/roles","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:53:14.945Z","cid":"API-A01","r":"A","method":"GET","route":"/admin/accounts?q=QAKH1","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:14.999Z","cid":"API-A02","r":"A","method":"POST","route":"/admin/accounts","status":201,"id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:15.049Z","cid":"API-A02","r":"A","method":"POST","route":"/admin/accounts","status":409,"message":"Tên đăng nhập đã tồn tại"}
+{"lab":"B2","at":"2026-12-24T16:53:15.097Z","cid":"API-A03","r":"A","method":"POST","route":"/admin/accounts","status":400,"message":"Trường personId không được để trống."}
+{"lab":"B2","at":"2026-12-24T16:53:15.141Z","cid":"API-A03","r":"A","method":"POST","route":"/admin/accounts","status":400,"message":"Trường personId không được để trống."}
+{"lab":"B2","at":"2026-12-24T16:53:15.195Z","cid":"API-A03","r":"A","method":"POST","route":"/admin/accounts","status":404,"message":"Không tìm thấy id: NONE"}
+{"lab":"B2","at":"2026-12-24T16:53:15.247Z","cid":"API-A03","r":"A","method":"POST","route":"/admin/accounts","status":400,"message":"Vai trò được chọn không tồn tại."}
+{"lab":"B2","at":"2026-12-24T16:53:15.301Z","cid":"API-A03","r":"A","method":"POST","route":"/admin/accounts","status":400,"message":"Tài khoản khách hàng cần được đăng ký qua biểu mẫu khách hàng."}
+{"lab":"B2","at":"2026-12-24T16:53:15.304Z","cid":"API-A03","r":"A","method":"GET","route":"/admin/accounts?q=newstaff","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:53:15.413Z","cid":"API-A04","r":"A","method":"POST","route":"/admin/accounts","status":201,"id":"0ecfffa6-7471-46f2-949d-7b76b9197e5e","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:15.534Z","cid":"API-A04","r":"qaextra","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:15.627Z","cid":"API-A04","r":"A","method":"PATCH","route":"/admin/accounts/0ecfffa6-7471-46f2-949d-7b76b9197e5e/role","status":200,"state":"ACTIVE","id":"0ecfffa6-7471-46f2-949d-7b76b9197e5e","role":"GUIDE"}
+{"lab":"B2","at":"2026-12-24T16:53:15.633Z","cid":"API-A04","r":"qaextra","method":"GET","route":"/session","status":200,"id":"0ecfffa6-7471-46f2-949d-7b76b9197e5e","role":"GUIDE"}
+{"lab":"B2","at":"2026-12-24T16:53:15.637Z","cid":"API-A04","r":"qaextra","method":"GET","route":"/operation/resources","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:15.695Z","cid":"API-A04","r":"A","method":"PATCH","route":"/admin/accounts/0ecfffa6-7471-46f2-949d-7b76b9197e5e/role","status":200,"state":"ACTIVE","id":"0ecfffa6-7471-46f2-949d-7b76b9197e5e","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:15.750Z","cid":"API-A05","r":"A","method":"PATCH","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/role","status":409,"message":"Không thể thay đổi vai trò của tài khoản đang đăng nhập."}
+{"lab":"B2","at":"2026-12-24T16:53:15.802Z","cid":"API-A05","r":"A","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/lock","status":409,"message":"Không thể khóa tài khoản đang đăng nhập."}
+{"lab":"B2","at":"2026-12-24T16:53:15.804Z","cid":"API-A05","r":"A","method":"GET","route":"/session","status":200,"id":"e7527743-d236-4bdf-aadd-c6622f30a019","role":"ADMIN"}
+{"lab":"B2","at":"2026-12-24T16:53:15.919Z","cid":"API-S06","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:15.929Z","cid":"API-S06","r":"O","method":"GET","route":"/session","status":200,"id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:16.051Z","cid":"PREP","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/lock","status":200,"state":"LOCKED","id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:16.146Z","cid":"API-S07","r":"-","method":"POST","route":"/auth/login","status":401,"message":"Tên đăng nhập hoặc mật khẩu không đúng.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.246Z","cid":"API-S07","r":"-","method":"POST","route":"/auth/login","status":401,"message":"Tên đăng nhập hoặc mật khẩu không đúng.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.362Z","cid":"API-S07","r":"-","method":"POST","route":"/auth/login","status":401,"message":"Tên đăng nhập hoặc mật khẩu không đúng.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.452Z","cid":"PREP","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/unlock","status":200,"state":"ACTIVE","id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:16.507Z","cid":"API-A06","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/lock","status":200,"state":"LOCKED","id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:16.559Z","cid":"API-A06","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/lock","status":409,"message":"Tài khoản đã bị khóa qaops"}
+{"lab":"B2","at":"2026-12-24T16:53:16.562Z","cid":"API-A06","r":"O","method":"GET","route":"/session","status":401,"message":"Tài khoản đã bị khóa.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.612Z","cid":"API-A06","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/unlock","status":200,"state":"ACTIVE","id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:16.671Z","cid":"API-A06","r":"A","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/unlock","status":409,"message":"Tài khoản đang hoạt động qaops"}
+{"lab":"B2","at":"2026-12-24T16:53:16.676Z","cid":"API-A06","r":"old","method":"GET","route":"/session","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.735Z","cid":"API-A06","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.785Z","cid":"PREP","r":"A","method":"POST","route":"/admin/accounts","status":201,"id":"cd2bccc2-69cd-45ce-8371-094706a521f4","role":"GUIDE"}
+{"lab":"B2","at":"2026-12-24T16:53:16.836Z","cid":"PREP","r":"G","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.889Z","cid":"PREP","r":"A","method":"POST","route":"/admin/accounts","status":201,"id":"1b81d99c-2827-4423-961a-eb09d006a01e","role":"GUIDE"}
+{"lab":"B2","at":"2026-12-24T16:53:16.950Z","cid":"PREP","r":"G2","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:16.956Z","cid":"API-A07","r":"O","method":"GET","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:16.961Z","cid":"API-A07","r":"O","method":"GET","route":"/admin/roles","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.030Z","cid":"API-A07","r":"O","method":"POST","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.101Z","cid":"API-A07","r":"O","method":"PATCH","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/role","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.167Z","cid":"API-A07","r":"O","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/lock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.239Z","cid":"API-A07","r":"O","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/unlock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.244Z","cid":"API-A07","r":"G","method":"GET","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.246Z","cid":"API-A07","r":"G","method":"GET","route":"/admin/roles","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.322Z","cid":"API-A07","r":"G","method":"POST","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.383Z","cid":"API-A07","r":"G","method":"PATCH","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/role","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.442Z","cid":"API-A07","r":"G","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/lock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.495Z","cid":"API-A07","r":"G","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/unlock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.498Z","cid":"API-A07","r":"K","method":"GET","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.502Z","cid":"API-A07","r":"K","method":"GET","route":"/admin/roles","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.555Z","cid":"API-A07","r":"K","method":"POST","route":"/admin/accounts","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.611Z","cid":"API-A07","r":"K","method":"PATCH","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/role","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.659Z","cid":"API-A07","r":"K","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/lock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.703Z","cid":"API-A07","r":"K","method":"POST","route":"/admin/accounts/e7527743-d236-4bdf-aadd-c6622f30a019/unlock","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:17.706Z","cid":"API-A07","r":"A","method":"GET","route":"/admin/accounts?q=qatemp","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:53:17.762Z","cid":"API-S08","r":"K2","method":"POST","route":"/auth/logout","status":200,"ok":true,"cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:17.764Z","cid":"API-S08","r":"stale","method":"GET","route":"/session","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:17.766Z","cid":"API-S08","r":"-","method":"GET","route":"/session","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:17.767Z","cid":"API-S08","r":"unknown","method":"GET","route":"/session","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:17.814Z","cid":"API-S10","r":"K","method":"POST","route":"/auth/change-password","status":403,"message":"Mật khẩu cũ không đúng"}
+{"lab":"B2","at":"2026-12-24T16:53:17.861Z","cid":"API-S10","r":"K","method":"POST","route":"/auth/change-password","status":400,"message":"Mật khẩu mới không được trùng với mật khẩu cũ"}
+{"lab":"B2","at":"2026-12-24T16:53:17.905Z","cid":"API-S10","r":"K","method":"POST","route":"/auth/change-password","status":400,"message":"Mật khẩu phải có ít nhất một chữ cái và một chữ số"}
+{"lab":"B2","at":"2026-12-24T16:53:17.953Z","cid":"API-S10","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:17.998Z","cid":"API-S09","r":"K","method":"POST","route":"/auth/change-password","status":200,"ok":true}
+{"lab":"B2","at":"2026-12-24T16:53:18.041Z","cid":"API-S09","r":"-","method":"POST","route":"/auth/login","status":401,"message":"Tên đăng nhập hoặc mật khẩu không đúng.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:18.088Z","cid":"API-S09","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:18.135Z","cid":"API-S09","r":"K","method":"POST","route":"/auth/change-password","status":200,"ok":true}
+{"lab":"B2","at":"2026-12-24T16:53:18.182Z","cid":"API-S11","r":"-","method":"POST","route":"/auth/login","status":400,"message":"Nội dung gửi lên phải là JSON object."}
+{"lab":"B2","at":"2026-12-24T16:53:18.223Z","cid":"API-S11","r":"-","method":"POST","route":"/auth/login","status":400,"message":"java.io.EOFException: End of input at line 1 column 6 path $.x"}
+{"lab":"B2","at":"2026-12-24T16:53:18.299Z","cid":"API-S11","r":"-","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:18.349Z","cid":"API-S11","r":"-","method":"POST","route":"/auth/login","status":413,"message":"Dữ liệu gửi lên quá lớn."}
+{"lab":"B2","at":"2026-12-24T16:53:18.353Z","cid":"API-T02","r":"O","method":"GET","route":"/session","status":200,"id":"d85ed4b2-4018-46a8-ad9b-d8110541105f","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:53:18.397Z","cid":"API-T02","r":"O","method":"POST","route":"/tours","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:18.403Z","cid":"API-T02","r":"A","method":"GET","route":"/tours?q=QA-OP","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:53:18.467Z","cid":"API-T03","r":"-","method":"POST","route":"/tours","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:18.545Z","cid":"API-T03","r":"K","method":"POST","route":"/tours","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:18.611Z","cid":"API-T03","r":"G","method":"POST","route":"/tours","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:18.613Z","cid":"API-T03","r":"A","method":"GET","route":"/tours?q=QA-HL","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:53:18.684Z","cid":"API-T01","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-HL","id":"c4ecf847-c556-4b8c-bc62-83ff3dbd3948"}
+{"lab":"B2","at":"2026-12-24T16:53:18.687Z","cid":"API-T01","r":"A","method":"GET","route":"/tours?q=QA-HL","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.689Z","cid":"API-T04","r":"O","method":"GET","route":"/tours","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.749Z","cid":"API-T04","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"0aa9004d-ce77-4a18-bc6b-3d6bacfdb71d","availableSeats":4,"openForBooking":true,"tourId":"c4ecf847-c556-4b8c-bc62-83ff3dbd3948"}
+{"lab":"B2","at":"2026-12-24T16:53:18.752Z","cid":"API-T04","r":"O","method":"GET","route":"/departures","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.753Z","cid":"API-T04","r":"A","method":"GET","route":"/tours","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:53:18.803Z","cid":"API-T04","r":"A","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"646e8228-f21e-49e7-9c01-4ee4289de5cd","availableSeats":4,"openForBooking":true,"tourId":"c4ecf847-c556-4b8c-bc62-83ff3dbd3948"}
+{"lab":"B2","at":"2026-12-24T16:53:18.806Z","cid":"API-T04","r":"A","method":"GET","route":"/departures","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:53:18.808Z","cid":"API-T04","r":"A","method":"GET","route":"/tours","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:53:18.810Z","cid":"API-T05","r":"-","method":"GET","route":"/tours","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.812Z","cid":"API-T05","r":"-","method":"GET","route":"/tours?q=xanh","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.814Z","cid":"API-T05","r":"K","method":"GET","route":"/tours","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.816Z","cid":"API-T05","r":"K","method":"GET","route":"/tours?q=xanh","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.819Z","cid":"API-T05","r":"O","method":"GET","route":"/tours","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.820Z","cid":"API-T05","r":"O","method":"GET","route":"/tours?q=xanh","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.822Z","cid":"API-T05","r":"G","method":"GET","route":"/tours","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.824Z","cid":"API-T05","r":"G","method":"GET","route":"/tours?q=xanh","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.825Z","cid":"API-T05","r":"A","method":"GET","route":"/tours","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:53:18.827Z","cid":"API-T05","r":"A","method":"GET","route":"/tours?q=xanh","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:18.873Z","cid":"API-T06","r":"A","method":"POST","route":"/tours","status":409,"message":"Mã tour đã được sử dụng: qa-hl"}
+{"lab":"B2","at":"2026-12-24T16:53:18.921Z","cid":"API-T06","r":"A","method":"POST","route":"/tours","status":400,"message":"Trường name không được để trống."}
+{"lab":"B2","at":"2026-12-24T16:53:18.967Z","cid":"API-T06","r":"A","method":"POST","route":"/tours","status":400,"message":"Số ngày của tour phải lớn hơn 0"}
+{"lab":"B2","at":"2026-12-24T16:53:19.013Z","cid":"API-T06","r":"A","method":"POST","route":"/tours","status":400,"message":"Giá tour phải lớn hơn 0"}
+{"lab":"B2","at":"2026-12-24T16:53:19.059Z","cid":"API-T06","r":"A","method":"POST","route":"/tours","status":400,"message":"Trường maxCapacity phải là số nguyên."}
+{"lab":"B2","at":"2026-12-24T16:53:19.061Z","cid":"API-T06","r":"A","method":"GET","route":"/tours?q=QA-NEW","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:53:19.108Z","cid":"API-T07","r":"A","method":"POST","route":"/destinations","status":201,"id":"04648237-41b0-4ddf-b4ac-8a4aceda8ad8","active":true}
+{"lab":"B2","at":"2026-12-24T16:53:19.150Z","cid":"API-T07","r":"A","method":"POST","route":"/destinations","status":409,"message":"Điểm đến này đã tồn tại: hạ long"}
+{"lab":"B2","at":"2026-12-24T16:53:19.154Z","cid":"API-T07","r":"A","method":"GET","route":"/destinations?q=Qu%E1%BA%A3ng","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:53:19.155Z","cid":"API-T07","r":"A","method":"GET","route":"/tours","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:53:19.157Z","cid":"API-T08","r":"O","method":"GET","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.201Z","cid":"API-T08","r":"O","method":"POST","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.203Z","cid":"API-T08","r":"K","method":"GET","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.245Z","cid":"API-T08","r":"K","method":"POST","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.247Z","cid":"API-T08","r":"G","method":"GET","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.287Z","cid":"API-T08","r":"G","method":"POST","route":"/destinations","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.331Z","cid":"API-D01","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"4de79e39-202f-418f-bc98-834a733f47ab","availableSeats":1,"openForBooking":true,"tourId":"c4ecf847-c556-4b8c-bc62-83ff3dbd3948"}
+{"lab":"B2","at":"2026-12-24T16:53:19.334Z","cid":"API-D01","r":"-","method":"GET","route":"/departures","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:53:19.375Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":400,"message":"Khoảng ngày khởi hành không hợp lệ"}
+{"lab":"B2","at":"2026-12-24T16:53:19.416Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":400,"message":"Sức chứa phải lớn hơn 0"}
+{"lab":"B2","at":"2026-12-24T16:53:19.456Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":400,"message":"Số khách tối thiểu không hợp lệ"}
+{"lab":"B2","at":"2026-12-24T16:53:19.496Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":400,"message":"Số khách tối thiểu không hợp lệ"}
+{"lab":"B2","at":"2026-12-24T16:53:19.541Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":400,"message":"Trường tourId không được để trống."}
+{"lab":"B2","at":"2026-12-24T16:53:19.635Z","cid":"API-D02","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"f9979657-3d5d-4295-b6d4-874842f31755","availableSeats":4,"openForBooking":true,"tourId":"c4ecf847-c556-4b8c-bc62-83ff3dbd3948"}
+{"lab":"B2","at":"2026-12-24T16:53:19.704Z","cid":"API-D03","r":"O","method":"POST","route":"/departures","status":400,"message":"Ngày không hợp lệ. Hãy nhập ngày theo định dạng yyyy-MM-dd."}
+{"lab":"B2","at":"2026-12-24T16:53:19.708Z","cid":"API-D04","r":"A","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:53:19.770Z","cid":"API-D04","r":"O","method":"POST","route":"/departures","status":404,"message":"Không tìm thấy id: missing"}
+{"lab":"B2","at":"2026-12-24T16:53:19.834Z","cid":"API-D04","r":"O","method":"POST","route":"/departures","status":409,"message":"Tour đã ngừng kinh doanh."}
+{"lab":"B2","at":"2026-12-24T16:53:19.895Z","cid":"API-D04","r":"O","method":"POST","route":"/departures","status":400,"message":"Sức chứa chuyến vượt quá giới hạn của tour (20)."}
+{"lab":"B2","at":"2026-12-24T16:53:19.897Z","cid":"API-D04","r":"A","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:53:19.900Z","cid":"API-D06","r":"A","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:53:19.946Z","cid":"API-D06","r":"K","method":"POST","route":"/departures","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:19.994Z","cid":"API-D06","r":"G","method":"POST","route":"/departures","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:53:20.051Z","cid":"API-D06","r":"-","method":"POST","route":"/departures","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:53:20.054Z","cid":"API-D06","r":"A","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:55:13.859Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:55:16.413Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:16.441Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:16.452Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:18.040Z","cid":"WEB-S03","r":"WEB","method":"POST","route":"/auth/register","status":400}
+{"lab":"B2","at":"2026-12-24T16:55:18.396Z","cid":"WEB-S03","r":"WEB","method":"POST","route":"/auth/register","status":409}
+{"lab":"B2","at":"2026-12-24T16:55:19.661Z","cid":"WEB-S02","r":"WEB","method":"POST","route":"/auth/register","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:19.859Z","cid":"WEB-S02","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:20.271Z","cid":"WEB-S02","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:20.297Z","cid":"WEB-S02","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:20.327Z","cid":"WEB-S02","r":"WEB","method":"GET","route":"/session","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:20.354Z","cid":"WEB-S02","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:20.835Z","cid":"WEB-S02","r":"WEB","method":"POST","route":"/auth/logout","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:21.471Z","cid":"WEB-S04","r":"WEB","method":"POST","route":"/auth/login","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:22.175Z","cid":"WEB-S04","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:22.191Z","cid":"WEB-S04","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:22.846Z","cid":"WEB-S04","r":"WEB","method":"POST","route":"/auth/logout","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:23.205Z","cid":"WEB-S04","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:23.217Z","cid":"WEB-S04","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:23.227Z","cid":"WEB-S04","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:23.854Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:23.886Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:23.892Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:24.428Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:24.654Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:25.539Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:25.632Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:25.730Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:26.346Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:26.488Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.111Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.163Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.184Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:27.548Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.628Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.938Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.975Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:27.987Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:28.258Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:28.355Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:28.701Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:28.726Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:28.731Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:28.948Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:29.028Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:29.660Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:30.128Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:30.737Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/destinations","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:31.205Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:31.654Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:32.136Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:32.707Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/reports/summary","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:32.907Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:33.653Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:34.267Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:34.850Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/operation/plans","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:35.452Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:36.034Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:36.344Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:36.931Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:37.391Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:37.900Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:38.394Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:38.881Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:39.035Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:39.806Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:40.387Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:40.802Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:40.962Z","cid":"WEB-S05","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:41.580Z","cid":"WEB-S06","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:41.620Z","cid":"WEB-S06","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:41.648Z","cid":"WEB-S06","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:41.911Z","cid":"WEB-S06","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:41.977Z","cid":"WEB-S06","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:42.127Z","cid":"WEB-S06","r":"WEB","method":"GET","route":"/bookings","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:42.472Z","cid":"WEB-T01","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:42.616Z","cid":"WEB-T01","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:43.007Z","cid":"WEB-T03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:43.694Z","cid":"WEB-T03","r":"WEB","method":"POST","route":"/tours","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:43.715Z","cid":"WEB-T03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:43.922Z","cid":"WEB-T03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:44.406Z","cid":"WEB-T09","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:44.555Z","cid":"WEB-T09","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:44.557Z","cid":"WEB-T09","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:44.903Z","cid":"WEB-T04","r":"A","method":"GET","route":"/tours","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:55:44.927Z","cid":"WEB-T04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:45.148Z","cid":"WEB-T04","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:45.575Z","cid":"WEB-T04","r":"WEB","method":"POST","route":"/departures","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:45.597Z","cid":"WEB-T04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:45.782Z","cid":"WEB-T04","r":"A","method":"GET","route":"/tours","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:55:46.257Z","cid":"WEB-T05","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:47.373Z","cid":"WEB-T05","r":"WEB","method":"POST","route":"/tours","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:47.409Z","cid":"WEB-T05","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:47.976Z","cid":"WEB-T06","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:48.645Z","cid":"WEB-T06","r":"WEB","method":"POST","route":"/tours","status":409}
+{"lab":"B2","at":"2026-12-24T16:55:49.330Z","cid":"WEB-T06","r":"WEB","method":"POST","route":"/tours","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:49.349Z","cid":"WEB-T06","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:49.529Z","cid":"WEB-T06","r":"A","method":"GET","route":"/tours","status":200,"rows":5}
+{"lab":"B2","at":"2026-12-24T16:55:49.861Z","cid":"WEB-T07","r":"WEB","method":"GET","route":"/destinations","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:50.249Z","cid":"WEB-T07","r":"WEB","method":"POST","route":"/destinations","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:50.288Z","cid":"WEB-T07","r":"WEB","method":"GET","route":"/destinations","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:50.853Z","cid":"WEB-T07","r":"WEB","method":"POST","route":"/destinations","status":409}
+{"lab":"B2","at":"2026-12-24T16:55:51.854Z","cid":"WEB-T07","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:52.093Z","cid":"WEB-T08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:52.253Z","cid":"WEB-T08","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:52.641Z","cid":"WEB-T08","r":"WEB","method":"POST","route":"/departures","status":400}
+{"lab":"B2","at":"2026-12-24T16:55:52.998Z","cid":"WEB-T08","r":"WEB","method":"POST","route":"/departures","status":400}
+{"lab":"B2","at":"2026-12-24T16:55:54.003Z","cid":"WEB-T08","r":"WEB","method":"POST","route":"/departures","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:54.042Z","cid":"WEB-T08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:54.728Z","cid":"WEB-S07","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:55.582Z","cid":"WEB-S08","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:55.932Z","cid":"PREP","r":"A","method":"GET","route":"/admin/roles","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:55:55.957Z","cid":"WEB-A01","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:56.096Z","cid":"WEB-A01","r":"WEB","method":"GET","route":"/admin/roles","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:56.520Z","cid":"WEB-A01","r":"WEB","method":"POST","route":"/admin/accounts","status":400}
+{"lab":"B2","at":"2026-12-24T16:55:56.971Z","cid":"WEB-A01","r":"WEB","method":"POST","route":"/admin/accounts","status":201}
+{"lab":"B2","at":"2026-12-24T16:55:57.014Z","cid":"WEB-A01","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:57.552Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:57.711Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:57.712Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/admin/roles","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:58.213Z","cid":"WEB-A02","r":"WEB","method":"PATCH","route":"/admin/accounts/3f89a99b-5e30-4f51-bce3-8a71545e6372/role","status":404}
+{"lab":"B2","at":"2026-12-24T16:55:58.661Z","cid":"WEB-A02","r":"WEB","method":"PATCH","route":"/admin/accounts/3f89a99b-5e30-4f51-bce3-8a71545e6372/role","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:58.682Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:59.105Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:59.128Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:59.133Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:55:59.331Z","cid":"WEB-A02","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:55:59.437Z","cid":"WEB-A02","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:00.103Z","cid":"WEB-A02","r":"WEB","method":"POST","route":"/auth/logout","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:00.424Z","cid":"WEB-A02","r":"A","method":"PATCH","route":"/admin/accounts/3f89a99b-5e30-4f51-bce3-8a71545e6372/role","status":200,"state":"ACTIVE","id":"3f89a99b-5e30-4f51-bce3-8a71545e6372","role":"OPERATOR"}
+{"lab":"B2","at":"2026-12-24T16:56:00.486Z","cid":"WEB-A03","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:00.610Z","cid":"WEB-A03","r":"A","method":"GET","route":"/session","status":200,"id":"e7527743-d236-4bdf-aadd-c6622f30a019","role":"ADMIN"}
+{"lab":"B2","at":"2026-12-24T16:56:00.613Z","cid":"WEB-A03","r":"A","method":"GET","route":"/admin/accounts?q=qaops","status":200,"rows":1}
+{"lab":"B2","at":"2026-12-24T16:56:00.721Z","cid":"WEB-A03","r":"WEB","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/lock","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:00.741Z","cid":"WEB-A03","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:01.361Z","cid":"WEB-A03","r":"WEB","method":"GET","route":"/operation/plans","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:01.497Z","cid":"WEB-A03","r":"WEB","method":"POST","route":"/admin/accounts/d85ed4b2-4018-46a8-ad9b-d8110541105f/unlock","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:01.504Z","cid":"WEB-A03","r":"WEB","method":"GET","route":"/admin/accounts","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:01.945Z","cid":"WEB-A03","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:01.952Z","cid":"WEB-A03","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:04.342Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:04.443Z","cid":"PREP","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:04.652Z","cid":"PREP","r":"K2","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:04.782Z","cid":"PREP","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:05.754Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:05.797Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:05.813Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:06.165Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:06.178Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:06.541Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:06.562Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:06.573Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:07.055Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:07.166Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:07.949Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:07.967Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:07.977Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:08.224Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:08.293Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:08.663Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:08.688Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:08.696Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:08.871Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:08.944Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:09.291Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:09.308Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:09.313Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:09.526Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:09.595Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:09.838Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-WB","id":"27702796-0438-4f20-95fa-d86e7370363a"}
+{"lab":"B2","at":"2026-12-24T16:56:09.879Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"cfc4996f-c785-4566-b093-488740a7d475","availableSeats":4,"openForBooking":true,"tourId":"27702796-0438-4f20-95fa-d86e7370363a"}
+{"lab":"B2","at":"2026-12-24T16:56:09.928Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-RACE","id":"e0c1bffc-a012-464e-a0aa-7ccd13a3cdb2"}
+{"lab":"B2","at":"2026-12-24T16:56:09.974Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"49999720-9132-4c0b-b6ed-d7e958346903","availableSeats":1,"openForBooking":true,"tourId":"e0c1bffc-a012-464e-a0aa-7ccd13a3cdb2"}
+{"lab":"B2","at":"2026-12-24T16:56:09.994Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:10.123Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:10.124Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:10.744Z","cid":"WEB-B01","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:56:10.808Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:11.553Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:11.695Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:11.698Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:12.173Z","cid":"WEB-B02","r":"WEB","method":"POST","route":"/bookings","status":400}
+{"lab":"B2","at":"2026-12-24T16:56:12.923Z","cid":"WEB-B02","r":"O","method":"GET","route":"/departures","status":200,"rows":8}
+{"lab":"B2","at":"2026-12-24T16:56:13.209Z","cid":"WEB-B02","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:56:13.263Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:13.451Z","cid":"WEB-B02","r":"O","method":"GET","route":"/departures","status":200,"rows":8}
+{"lab":"B2","at":"2026-12-24T16:56:13.993Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:14.134Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:14.585Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:15.180Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:15.430Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:16.203Z","cid":"WEB-B04","r":"WEB","method":"POST","route":"/bookings/3452bae1-2b83-4461-9393-4b0221f466da/payments","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:16.207Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:16.285Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:16.298Z","cid":"WEB-B04","r":"WEB","method":"POST","route":"/bookings/3452bae1-2b83-4461-9393-4b0221f466da/payments","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:16.306Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:50.773Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:50.834Z","cid":"PREP","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:50.900Z","cid":"PREP","r":"K2","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:50.962Z","cid":"PREP","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:56:51.533Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:51.561Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:51.592Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:51.943Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:51.954Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:52.545Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:52.565Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:52.577Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:52.820Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:52.900Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.261Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.274Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.289Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:53.526Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.603Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.889Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.915Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:53.930Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:54.137Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.223Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.506Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.533Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.543Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"B2","at":"2026-12-24T16:56:54.736Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.812Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:54.983Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-WB2","id":"268f767a-aeca-4c64-b049-4d70cdcefffd"}
+{"lab":"B2","at":"2026-12-24T16:56:55.033Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"09343a47-5d16-422b-9b39-259f0b0660c2","availableSeats":4,"openForBooking":true,"tourId":"268f767a-aeca-4c64-b049-4d70cdcefffd"}
+{"lab":"B2","at":"2026-12-24T16:56:55.082Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-RACE2","id":"c11863e0-fd27-4d79-af29-2936b041fa7a"}
+{"lab":"B2","at":"2026-12-24T16:56:55.132Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"6bc27142-4d3d-41cc-94a1-bcd25064791d","availableSeats":1,"openForBooking":true,"tourId":"c11863e0-fd27-4d79-af29-2936b041fa7a"}
+{"lab":"B2","at":"2026-12-24T16:56:55.160Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:55.304Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:55.307Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:56.038Z","cid":"WEB-B01","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:56:56.082Z","cid":"WEB-B01","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:56.714Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:56.856Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:56.856Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:57.004Z","cid":"WEB-B02","r":"WEB","method":"POST","route":"/bookings","status":400}
+{"lab":"B2","at":"2026-12-24T16:56:57.533Z","cid":"WEB-B02","r":"O","method":"GET","route":"/departures","status":200,"rows":10}
+{"lab":"B2","at":"2026-12-24T16:56:57.689Z","cid":"WEB-B02","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:56:57.715Z","cid":"WEB-B02","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:57.905Z","cid":"WEB-B02","r":"O","method":"GET","route":"/departures","status":200,"rows":10}
+{"lab":"B2","at":"2026-12-24T16:56:58.352Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:58.480Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:58.939Z","cid":"WEB-B06","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:59.528Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:56:59.769Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.200Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.261Z","cid":"WEB-B04","r":"WEB","method":"POST","route":"/bookings/2fe15698-65bf-48e8-9b22-413ab1fcde45/payments","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.269Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.769Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.825Z","cid":"WEB-B04","r":"WEB","method":"POST","route":"/bookings/2fe15698-65bf-48e8-9b22-413ab1fcde45/payments","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:00.833Z","cid":"WEB-B04","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:01.366Z","cid":"WEB-B05","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK3717B93E","id":"85987acc-4b1e-4c29-a14f-8da9f5202979","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"09343a47-5d16-422b-9b39-259f0b0660c2"}
+{"lab":"B2","at":"2026-12-24T16:57:01.414Z","cid":"WEB-B05","r":"K","method":"POST","route":"/bookings/85987acc-4b1e-4c29-a14f-8da9f5202979/payments","status":200,"state":"CONFIRMED","code":"BK3717B93E","id":"85987acc-4b1e-4c29-a14f-8da9f5202979","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"09343a47-5d16-422b-9b39-259f0b0660c2"}
+{"lab":"B2","at":"2026-12-24T16:57:01.436Z","cid":"WEB-B05","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.001Z","cid":"WEB-B05","r":"K","method":"GET","route":"/bookings","status":200,"rows":5}
+{"lab":"B2","at":"2026-12-24T16:57:02.115Z","cid":"WEB-B05","r":"WEB","method":"POST","route":"/bookings/85987acc-4b1e-4c29-a14f-8da9f5202979/cancel","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.129Z","cid":"WEB-B05","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.312Z","cid":"WEB-B05","r":"O","method":"GET","route":"/departures","status":200,"rows":10}
+{"lab":"B2","at":"2026-12-24T16:57:02.644Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.776Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.777Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.857Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.998Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:02.999Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:03.156Z","cid":"WEB-B03","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:03.184Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:03.468Z","cid":"WEB-B03","r":"WEB","method":"POST","route":"/bookings","status":409}
+{"lab":"B2","at":"2026-12-24T16:57:04.046Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:04.047Z","cid":"WEB-B03","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:04.080Z","cid":"WEB-B03","r":"A","method":"GET","route":"/bookings","status":200,"rows":6}
+{"lab":"B2","at":"2026-12-24T16:57:04.132Z","cid":"WEB-O02","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"0444298b-6a69-463d-b479-e6725dff296a","availableSeats":4,"openForBooking":true,"tourId":"268f767a-aeca-4c64-b049-4d70cdcefffd"}
+{"lab":"B2","at":"2026-12-24T16:57:04.179Z","cid":"WEB-O02","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BKFF9F3C8A","id":"030a7210-b9fc-4fc1-977d-99c90917ecd5","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"0444298b-6a69-463d-b479-e6725dff296a"}
+{"lab":"B2","at":"2026-12-24T16:57:04.205Z","cid":"WEB-O02","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:04.403Z","cid":"WEB-O02","r":"WEB","method":"POST","route":"/operation/plans","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:04.409Z","cid":"WEB-O02","r":"WEB","method":"GET","route":"/operation/plans","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:04.776Z","cid":"WEB-O02","r":"WEB","method":"POST","route":"/operation/plans/1fe6df2e-57fa-45d7-958e-94d8a88e2746/finalize","status":409}
+{"lab":"B2","at":"2026-12-24T16:57:05.309Z","cid":"WEB-O02","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:05.493Z","cid":"WEB-O02","r":"WEB","method":"POST","route":"/operation/plans","status":409}
+{"lab":"B2","at":"2026-12-24T16:57:05.734Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-OPS","id":"d99ddfbe-8d48-4555-8ec6-8ac60060cd4e"}
+{"lab":"B2","at":"2026-12-24T16:57:05.751Z","cid":"PREP","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:05.866Z","cid":"PREP","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.107Z","cid":"PREP","r":"WEB","method":"POST","route":"/departures","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:06.127Z","cid":"PREP","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.335Z","cid":"PREP","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.464Z","cid":"PREP","r":"WEB","method":"GET","route":"/tours","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.465Z","cid":"PREP","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.625Z","cid":"PREP","r":"WEB","method":"POST","route":"/bookings","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:06.647Z","cid":"PREP","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.845Z","cid":"PREP","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.906Z","cid":"PREP","r":"WEB","method":"POST","route":"/bookings/8005891b-7618-432b-8895-d2b6803caaf0/payments","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:06.914Z","cid":"PREP","r":"WEB","method":"GET","route":"/bookings","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:07.131Z","cid":"WEB-O01","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:07.317Z","cid":"WEB-O01","r":"WEB","method":"POST","route":"/operation/plans","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:07.324Z","cid":"WEB-O01","r":"WEB","method":"GET","route":"/operation/plans","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:08.020Z","cid":"WEB-O01","r":"WEB","method":"POST","route":"/operation/plans/4e6589cd-4e37-47b5-92e1-19942df98a0e/finalize","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:08.033Z","cid":"WEB-O01","r":"WEB","method":"GET","route":"/operation/plans","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:08.528Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:08.672Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:09.204Z","cid":"WEB-O04","r":"WEB","method":"POST","route":"/operation/guide-assignments","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:09.221Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:09.415Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:09.555Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:10.062Z","cid":"WEB-O04","r":"WEB","method":"POST","route":"/operation/vehicle-assignments","status":201}
+{"lab":"B2","at":"2026-12-24T16:57:10.086Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:10.307Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:10.865Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:11.001Z","cid":"WEB-O04","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:11.069Z","cid":"WEB-O05","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:11.389Z","cid":"WEB-O05","r":"WEB","method":"POST","route":"/departures/96a1d503-78fa-4ea2-8727-592fbf61447a/workflow","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:11.398Z","cid":"WEB-O05","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:12.011Z","cid":"WEB-O05","r":"O","method":"GET","route":"/departures","status":200,"rows":12}
+{"lab":"B2","at":"2026-12-24T16:57:13.186Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.236Z","cid":"PREP","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.297Z","cid":"PREP","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.349Z","cid":"PREP","r":"G","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.401Z","cid":"PREP","r":"G2","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.450Z","cid":"PREP","r":"K2","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.506Z","cid":"PREP","r":"A","method":"POST","route":"/tours","status":201,"state":"ACTIVE","code":"QA-CAP","id":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:13.570Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:13.630Z","cid":"PREP","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK74FFC89A","id":"d73e8a02-0960-4a6c-be6b-afb723c25514","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:13.635Z","cid":"API-S12","r":"K","method":"GET","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":405,"message":"Phương thức HTTP không được hỗ trợ."}
+{"lab":"B2","at":"2026-12-24T16:57:13.637Z","cid":"API-S12","r":"K","method":"GET","route":"/khong-ton-tai","status":404,"message":"Không tìm thấy API được yêu cầu."}
+{"lab":"B2","at":"2026-12-24T16:57:13.639Z","cid":"API-S12","r":"-","method":"GET","route":"/khong-ton-tai","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"B2","at":"2026-12-24T16:57:13.705Z","cid":"API-B01","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"14ae00f5-ec94-490e-8713-56699200c822","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:13.707Z","cid":"API-B01","r":"K2","method":"GET","route":"/session","status":200,"id":"37fdd756-8f7f-4c2f-9bce-1652e43803e1","role":"CUSTOMER"}
+{"lab":"B2","at":"2026-12-24T16:57:13.767Z","cid":"API-B01","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BKAD33C7F3","id":"70c75fbd-56ab-4678-82b4-463054b5fca0","amountPaid":0,"amountDue":2000000,"depositRequired":600000,"passengerCount":2,"totalAmount":2000000,"departureId":"14ae00f5-ec94-490e-8713-56699200c822"}
+{"lab":"B2","at":"2026-12-24T16:57:13.769Z","cid":"API-B01","r":"K","method":"GET","route":"/session","status":200,"id":"871b45ff-8030-42e2-b244-1d95b1ddfb6b","role":"CUSTOMER"}
+{"lab":"B2","at":"2026-12-24T16:57:13.777Z","cid":"API-B01","r":"K","method":"GET","route":"/bookings","status":200,"rows":10}
+{"lab":"B2","at":"2026-12-24T16:57:13.779Z","cid":"API-B01","r":"K2","method":"GET","route":"/bookings","status":200,"rows":0}
+{"lab":"B2","at":"2026-12-24T16:57:13.781Z","cid":"API-B01","r":"O","method":"GET","route":"/departures","status":200,"rows":14}
+{"lab":"B2","at":"2026-12-24T16:57:13.849Z","cid":"API-B02","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"549faf76-b5a7-4f7b-a5a2-cd23c2f6fd98","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:13.924Z","cid":"API-B02","r":"K","method":"POST","route":"/bookings","status":400,"message":"Booking phải có ít nhất một hành khách"}
+{"lab":"B2","at":"2026-12-24T16:57:13.998Z","cid":"API-B02","r":"K","method":"POST","route":"/bookings","status":400,"message":"Mỗi hành khách phải là một đối tượng JSON."}
+{"lab":"B2","at":"2026-12-24T16:57:14.056Z","cid":"API-B02","r":"K","method":"POST","route":"/bookings","status":400,"message":"Ngày sinh không được ở tương lai"}
+{"lab":"B2","at":"2026-12-24T16:57:14.118Z","cid":"API-B02","r":"K","method":"POST","route":"/bookings","status":400,"message":"No enum constant TourSystem.Domain.Enums.PassengerType.OTHER"}
+{"lab":"B2","at":"2026-12-24T16:57:14.172Z","cid":"API-B02","r":"K","method":"POST","route":"/bookings","status":400,"message":"Trường passengers phải là danh sách."}
+{"lab":"B2","at":"2026-12-24T16:57:14.174Z","cid":"API-B02","r":"O","method":"GET","route":"/departures","status":200,"rows":15}
+{"lab":"B2","at":"2026-12-24T16:57:14.232Z","cid":"API-B03","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"546d2e64-cb02-4379-8161-40ab9e877dd4","availableSeats":1,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:14.293Z","cid":"API-B03","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK2AA536BD","id":"7869d4c4-0f17-4051-8cf7-24bb772ab752","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"546d2e64-cb02-4379-8161-40ab9e877dd4"}
+{"lab":"B2","at":"2026-12-24T16:57:14.354Z","cid":"API-B03","r":"K","method":"POST","route":"/bookings","status":409,"message":"Lịch khởi hành không còn nhận booking"}
+{"lab":"B2","at":"2026-12-24T16:57:14.356Z","cid":"API-B03","r":"O","method":"GET","route":"/departures","status":200,"rows":16}
+{"lab":"B2","at":"2026-12-24T16:57:14.360Z","cid":"API-B03","r":"-","method":"GET","route":"/departures","status":200,"rows":13}
+{"lab":"B2","at":"2026-12-24T16:57:14.425Z","cid":"API-B04","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"eae8fd8b-4325-4c88-a5ba-b13e5bd197d8","availableSeats":1,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:14.475Z","cid":"API-B04","r":"K","method":"POST","route":"/bookings","status":409,"message":"Chỉ còn 1 chỗ, cần 2"}
+{"lab":"B2","at":"2026-12-24T16:57:14.477Z","cid":"API-B04","r":"O","method":"GET","route":"/departures","status":200,"rows":17}
+{"lab":"B2","at":"2026-12-24T16:57:14.485Z","cid":"API-B06","r":"A","method":"GET","route":"/bookings","status":200,"rows":11}
+{"lab":"B2","at":"2026-12-24T16:57:14.542Z","cid":"API-B06","r":"A","method":"POST","route":"/bookings","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:14.543Z","cid":"API-B06","r":"O","method":"GET","route":"/bookings","status":403,"message":"Vai trò hiện tại không được xem danh sách đặt chỗ."}
+{"lab":"B2","at":"2026-12-24T16:57:14.592Z","cid":"API-B06","r":"O","method":"POST","route":"/bookings","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:14.595Z","cid":"API-B06","r":"G","method":"GET","route":"/bookings","status":403,"message":"Vai trò hiện tại không được xem danh sách đặt chỗ."}
+{"lab":"B2","at":"2026-12-24T16:57:14.641Z","cid":"API-B06","r":"G","method":"POST","route":"/bookings","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:14.687Z","cid":"API-B07","r":"K2","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/deposit","status":403,"message":"Bạn không được phép thao tác trên đặt chỗ này."}
+{"lab":"B2","at":"2026-12-24T16:57:14.731Z","cid":"API-B07","r":"K2","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":403,"message":"Bạn không được phép thao tác trên đặt chỗ này."}
+{"lab":"B2","at":"2026-12-24T16:57:14.775Z","cid":"API-B07","r":"K2","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/cancel","status":403,"message":"Bạn không được phép thao tác trên đặt chỗ này."}
+{"lab":"B2","at":"2026-12-24T16:57:14.777Z","cid":"API-B07","r":"K","method":"GET","route":"/bookings","status":200,"rows":11}
+{"lab":"B2","at":"2026-12-24T16:57:14.779Z","cid":"API-B07","r":"O","method":"GET","route":"/departures","status":200,"rows":17}
+{"lab":"B2","at":"2026-12-24T16:57:14.827Z","cid":"API-B09","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":400,"message":"Số tiền đặt cọc phải lớn hơn 0"}
+{"lab":"B2","at":"2026-12-24T16:57:14.880Z","cid":"API-B09","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":400,"message":"Số tiền đặt cọc phải lớn hơn 0"}
+{"lab":"B2","at":"2026-12-24T16:57:14.944Z","cid":"API-B09","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":409,"message":"Số tiền đặt cọc vượt quá số tiền đặt cọc còn phải trả: 300000"}
+{"lab":"B2","at":"2026-12-24T16:57:14.996Z","cid":"API-B09","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":400,"message":"No enum constant TourSystem.Domain.Enums.PaymentMethod.CASH"}
+{"lab":"B2","at":"2026-12-24T16:57:14.998Z","cid":"API-B09","r":"K","method":"GET","route":"/bookings","status":200,"rows":11}
+{"lab":"B2","at":"2026-12-24T16:57:15.062Z","cid":"API-B08","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/deposit","status":200,"state":"PENDING","code":"BK74FFC89A","id":"d73e8a02-0960-4a6c-be6b-afb723c25514","amountPaid":100000,"amountDue":900000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:15.131Z","cid":"API-B08","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":200,"state":"CONFIRMED","code":"BK74FFC89A","id":"d73e8a02-0960-4a6c-be6b-afb723c25514","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:15.187Z","cid":"API-B08","r":"K","method":"POST","route":"/bookings/d73e8a02-0960-4a6c-be6b-afb723c25514/payments","status":200,"state":"CONFIRMED","code":"BK74FFC89A","id":"d73e8a02-0960-4a6c-be6b-afb723c25514","amountPaid":1000000,"amountDue":0,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:15.190Z","cid":"API-B08","r":"O","method":"GET","route":"/departures","status":200,"rows":17}
+{"lab":"B2","at":"2026-12-24T16:57:15.247Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"b601de99-cef8-4dd0-915f-98d706b18bbf","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:15.302Z","cid":"PREP","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK4F45175F","id":"c7df4ce2-f889-4961-a5a3-aca1ae02ba98","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"b601de99-cef8-4dd0-915f-98d706b18bbf"}
+{"lab":"B2","at":"2026-12-24T16:57:15.358Z","cid":"PREP","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/payments","status":200,"state":"CONFIRMED","code":"BK4F45175F","id":"c7df4ce2-f889-4961-a5a3-aca1ae02ba98","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"b601de99-cef8-4dd0-915f-98d706b18bbf"}
+{"lab":"B2","at":"2026-12-24T16:57:15.405Z","cid":"API-B10","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/deposit","status":409,"message":"Số tiền đặt cọc vượt quá số tiền đặt cọc còn phải trả: 0"}
+{"lab":"B2","at":"2026-12-24T16:57:15.456Z","cid":"API-B10","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/payments","status":409,"message":"Số tiền thanh toán vượt quá số tiền còn phải trả: 700000"}
+{"lab":"B2","at":"2026-12-24T16:57:15.458Z","cid":"API-B10","r":"K","method":"GET","route":"/bookings","status":200,"rows":12}
+{"lab":"B2","at":"2026-12-24T16:57:15.526Z","cid":"API-B11","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/cancel","status":200,"refundedAmount":300000}
+{"lab":"B2","at":"2026-12-24T16:57:15.528Z","cid":"API-B11","r":"K","method":"GET","route":"/bookings","status":200,"rows":12}
+{"lab":"B2","at":"2026-12-24T16:57:15.534Z","cid":"API-B11","r":"O","method":"GET","route":"/departures","status":200,"rows":18}
+{"lab":"B2","at":"2026-12-24T16:57:15.602Z","cid":"API-B11","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/cancel","status":409,"message":"Chỉ có thể hủy đặt chỗ đang chờ hoặc đã xác nhận."}
+{"lab":"B2","at":"2026-12-24T16:57:15.664Z","cid":"API-B11","r":"K","method":"POST","route":"/bookings/c7df4ce2-f889-4961-a5a3-aca1ae02ba98/payments","status":409,"message":"Không thể nhận thanh toán cho booking đã hủy"}
+{"lab":"B2","at":"2026-12-24T16:57:15.739Z","cid":"API-B12","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"97fc35f8-a4e7-489a-8f3d-84a104047b3b","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:15.816Z","cid":"API-B12","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK910DD10A","id":"04e2acae-70a4-4731-9bef-232d8acfa3d8","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"97fc35f8-a4e7-489a-8f3d-84a104047b3b"}
+{"lab":"B2","at":"2026-12-24T16:57:15.885Z","cid":"API-B12","r":"K","method":"POST","route":"/bookings/04e2acae-70a4-4731-9bef-232d8acfa3d8/cancel","status":200,"refundedAmount":0}
+{"lab":"B2","at":"2026-12-24T16:57:15.888Z","cid":"API-B12","r":"O","method":"GET","route":"/departures","status":200,"rows":19}
+{"lab":"B2","at":"2026-12-24T16:57:15.971Z","cid":"API-B14","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"821d2704-c2ff-4a78-b81c-23515e260b45","availableSeats":1,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:16.130Z","cid":"API-B14","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BKCF9FB8C1","id":"82e4be79-a377-49a9-9a61-4b84c1a5bfd6","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"821d2704-c2ff-4a78-b81c-23515e260b45"}
+{"lab":"B2","at":"2026-12-24T16:57:16.134Z","cid":"API-B14","r":"K2","method":"POST","route":"/bookings","status":409,"message":"Lịch khởi hành không còn nhận booking"}
+{"lab":"B2","at":"2026-12-24T16:57:16.142Z","cid":"API-B14","r":"O","method":"GET","route":"/departures","status":200,"rows":20}
+{"lab":"B2","at":"2026-12-24T16:57:16.147Z","cid":"API-B14","r":"A","method":"GET","route":"/bookings","status":200,"rows":14}
+{"lab":"B2","at":"2026-12-24T16:57:16.161Z","cid":"API-O01","r":"A","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:16.170Z","cid":"API-O01","r":"O","method":"GET","route":"/operation/resources","status":200}
+{"lab":"B2","at":"2026-12-24T16:57:16.179Z","cid":"API-O01","r":"G2","method":"GET","route":"/operation/resources","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:16.182Z","cid":"API-O01","r":"K","method":"GET","route":"/operation/resources","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:16.263Z","cid":"PREP","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK59493ABA","id":"0ac8cd30-a8a4-407a-8b91-e792a4c23b65","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:16.342Z","cid":"API-O02","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"f00d875d-3572-4a2b-965e-979458112b56","totalTravelers":1,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:16.350Z","cid":"API-O02","r":"O","method":"GET","route":"/operation/plans","status":200,"rows":3}
+{"lab":"B2","at":"2026-12-24T16:57:16.427Z","cid":"API-O02","r":"O","method":"POST","route":"/operation/plans","status":409,"message":"Chuyến khởi hành đã có kế hoạch điều hành"}
+{"lab":"B2","at":"2026-12-24T16:57:16.506Z","cid":"API-O03","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"9d6547e9-f907-447f-89d4-b240828a0a44","availableSeats":45,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:16.589Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK76B81BF9","id":"d06af571-7529-4475-a31b-83236370e34b","amountPaid":0,"amountDue":15000000,"depositRequired":4500000,"passengerCount":15,"totalAmount":15000000,"departureId":"9d6547e9-f907-447f-89d4-b240828a0a44"}
+{"lab":"B2","at":"2026-12-24T16:57:16.660Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings/d06af571-7529-4475-a31b-83236370e34b/payments","status":200,"state":"CONFIRMED","code":"BK76B81BF9","id":"d06af571-7529-4475-a31b-83236370e34b","amountPaid":4500000,"amountDue":10500000,"depositRequired":4500000,"passengerCount":15,"totalAmount":15000000,"departureId":"9d6547e9-f907-447f-89d4-b240828a0a44"}
+{"lab":"B2","at":"2026-12-24T16:57:16.725Z","cid":"API-O03","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"b1c5fe92-03ea-46d8-b968-45fb47bef653","totalTravelers":15,"departureId":"9d6547e9-f907-447f-89d4-b240828a0a44"}
+{"lab":"B2","at":"2026-12-24T16:57:16.804Z","cid":"API-O03","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"a1858696-088b-44d6-a653-48ef6c67c9cb","availableSeats":45,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:16.875Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK7B466FE7","id":"79021490-7b97-4fb9-80e9-dc7bb2d1b447","amountPaid":0,"amountDue":16000000,"depositRequired":4800000,"passengerCount":16,"totalAmount":16000000,"departureId":"a1858696-088b-44d6-a653-48ef6c67c9cb"}
+{"lab":"B2","at":"2026-12-24T16:57:16.944Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings/79021490-7b97-4fb9-80e9-dc7bb2d1b447/payments","status":200,"state":"CONFIRMED","code":"BK7B466FE7","id":"79021490-7b97-4fb9-80e9-dc7bb2d1b447","amountPaid":4800000,"amountDue":11200000,"depositRequired":4800000,"passengerCount":16,"totalAmount":16000000,"departureId":"a1858696-088b-44d6-a653-48ef6c67c9cb"}
+{"lab":"B2","at":"2026-12-24T16:57:17.005Z","cid":"API-O03","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"4468f3cd-699d-46bb-8490-dd1317c78a0f","totalTravelers":16,"departureId":"a1858696-088b-44d6-a653-48ef6c67c9cb"}
+{"lab":"B2","at":"2026-12-24T16:57:17.069Z","cid":"API-O03","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"c29010fe-5e86-4b32-9df3-43a90cc6bc76","availableSeats":45,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:17.140Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BKB8DCA2B7","id":"78e8874e-0cf9-46c5-a0e6-ba16e7f9d710","amountPaid":0,"amountDue":40000000,"depositRequired":12000000,"passengerCount":40,"totalAmount":40000000,"departureId":"c29010fe-5e86-4b32-9df3-43a90cc6bc76"}
+{"lab":"B2","at":"2026-12-24T16:57:17.211Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings/78e8874e-0cf9-46c5-a0e6-ba16e7f9d710/payments","status":200,"state":"CONFIRMED","code":"BKB8DCA2B7","id":"78e8874e-0cf9-46c5-a0e6-ba16e7f9d710","amountPaid":12000000,"amountDue":28000000,"depositRequired":12000000,"passengerCount":40,"totalAmount":40000000,"departureId":"c29010fe-5e86-4b32-9df3-43a90cc6bc76"}
+{"lab":"B2","at":"2026-12-24T16:57:17.269Z","cid":"API-O03","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"3d8ac3dc-6e92-4c6a-964a-cdf4020e0696","totalTravelers":40,"departureId":"c29010fe-5e86-4b32-9df3-43a90cc6bc76"}
+{"lab":"B2","at":"2026-12-24T16:57:17.341Z","cid":"API-O03","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"6beee757-ea22-4021-9ff9-4f75913c1fbb","availableSeats":45,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:17.431Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK80594BF9","id":"bddc0760-6992-444a-a373-53f4de0ff4b0","amountPaid":0,"amountDue":41000000,"depositRequired":12300000,"passengerCount":41,"totalAmount":41000000,"departureId":"6beee757-ea22-4021-9ff9-4f75913c1fbb"}
+{"lab":"B2","at":"2026-12-24T16:57:17.510Z","cid":"API-O03","r":"K","method":"POST","route":"/bookings/bddc0760-6992-444a-a373-53f4de0ff4b0/payments","status":200,"state":"CONFIRMED","code":"BK80594BF9","id":"bddc0760-6992-444a-a373-53f4de0ff4b0","amountPaid":12300000,"amountDue":28700000,"depositRequired":12300000,"passengerCount":41,"totalAmount":41000000,"departureId":"6beee757-ea22-4021-9ff9-4f75913c1fbb"}
+{"lab":"B2","at":"2026-12-24T16:57:17.580Z","cid":"API-O03","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"86e0074a-5b3e-4ca8-a02e-a78d75573b0b","totalTravelers":41,"departureId":"6beee757-ea22-4021-9ff9-4f75913c1fbb"}
+{"lab":"B2","at":"2026-12-24T16:57:17.658Z","cid":"API-O04","r":"A","method":"POST","route":"/operation/plans/f00d875d-3572-4a2b-965e-979458112b56/finalize","status":200,"state":"FINAL","id":"f00d875d-3572-4a2b-965e-979458112b56","totalTravelers":1,"departureId":"e0dbd5aa-d36a-4643-833b-fdc27d1a83a9"}
+{"lab":"B2","at":"2026-12-24T16:57:17.725Z","cid":"API-O04","r":"A","method":"POST","route":"/operation/plans/f00d875d-3572-4a2b-965e-979458112b56/finalize","status":409,"message":"Kế hoạch FINAL không được chỉnh sửa"}
+{"lab":"B2","at":"2026-12-24T16:57:17.727Z","cid":"API-O04","r":"A","method":"GET","route":"/operation/plans","status":200,"rows":7}
+{"lab":"B2","at":"2026-12-24T16:57:17.779Z","cid":"API-O05","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"59129332-b8f4-419f-a13b-9998558419a3","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:17.872Z","cid":"API-O05","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK40BCFEDD","id":"d0e2c455-563b-44ef-a000-d19be8855899","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"59129332-b8f4-419f-a13b-9998558419a3"}
+{"lab":"B2","at":"2026-12-24T16:57:17.951Z","cid":"API-O05","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"9625ad11-0ed8-4d54-a8f7-e5b801feb603","totalTravelers":0,"departureId":"59129332-b8f4-419f-a13b-9998558419a3"}
+{"lab":"B2","at":"2026-12-24T16:57:18.006Z","cid":"API-O05","r":"A","method":"POST","route":"/operation/plans/9625ad11-0ed8-4d54-a8f7-e5b801feb603/finalize","status":409,"message":"Kế hoạch phải có ít nhất một nhu cầu tài nguyên"}
+{"lab":"B2","at":"2026-12-24T16:57:18.065Z","cid":"API-O05","r":"K","method":"POST","route":"/bookings/d0e2c455-563b-44ef-a000-d19be8855899/payments","status":200,"state":"CONFIRMED","code":"BK40BCFEDD","id":"d0e2c455-563b-44ef-a000-d19be8855899","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"59129332-b8f4-419f-a13b-9998558419a3"}
+{"lab":"B2","at":"2026-12-24T16:57:18.067Z","cid":"API-O05","r":"O","method":"GET","route":"/operation/plans","status":200,"rows":8}
+{"lab":"B2","at":"2026-12-24T16:57:18.142Z","cid":"API-O05","r":"O","method":"POST","route":"/operation/plans","status":409,"message":"Chuyến khởi hành đã có kế hoạch điều hành"}
+{"lab":"B2","at":"2026-12-24T16:57:18.196Z","cid":"PREP","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"5ed49e99-0bd2-43ad-9786-393f365ef069","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:18.250Z","cid":"API-O06","r":"O","method":"POST","route":"/operation/guide-assignments","status":201,"state":"ACTIVE","id":"29e2a4d3-962b-4120-b8a3-00e9890e626c","resourceId":"QA-G1","departureId":"5ed49e99-0bd2-43ad-9786-393f365ef069"}
+{"lab":"B2","at":"2026-12-24T16:57:18.302Z","cid":"API-O06","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":201,"state":"ACTIVE","id":"9463b6c6-cca3-4001-b474-bafb9b6bc70d","resourceId":"QA-V1","departureId":"5ed49e99-0bd2-43ad-9786-393f365ef069"}
+{"lab":"B2","at":"2026-12-24T16:57:18.304Z","cid":"API-O06","r":"G","method":"GET","route":"/departures","status":200,"rows":2}
+{"lab":"B2","at":"2026-12-24T16:57:18.364Z","cid":"API-O07","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"16717824-4180-489a-8675-659b895f909e","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:18.444Z","cid":"API-O07","r":"O","method":"POST","route":"/operation/guide-assignments","status":409,"message":"Hướng dẫn viên không có chuyên môn yêu cầu: Núi"}
+{"lab":"B2","at":"2026-12-24T16:57:18.492Z","cid":"API-O07","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":409,"message":"Phương tiện không ở trạng thái ACTIVE"}
+{"lab":"B2","at":"2026-12-24T16:57:18.541Z","cid":"API-O07","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":404,"message":"Không tìm thấy id: none"}
+{"lab":"B2","at":"2026-12-24T16:57:18.593Z","cid":"API-O08","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"d803dd3b-9461-484a-be83-0a4882eb587f","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:18.641Z","cid":"API-O08","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"12eb979b-e6ac-4a71-9299-29a7a2ef1fef","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:18.689Z","cid":"API-O08","r":"O","method":"POST","route":"/operation/guide-assignments","status":409,"message":"Hướng dẫn viên đã có lịch phân công trùng"}
+{"lab":"B2","at":"2026-12-24T16:57:18.736Z","cid":"API-O08","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":409,"message":"Phương tiện bị trùng lịch"}
+{"lab":"B2","at":"2026-12-24T16:57:18.789Z","cid":"API-O08","r":"O","method":"POST","route":"/operation/guide-assignments","status":201,"state":"ACTIVE","id":"f4e55fde-a6ff-47ab-9e90-524d358f8c49","resourceId":"QA-G1","departureId":"12eb979b-e6ac-4a71-9299-29a7a2ef1fef"}
+{"lab":"B2","at":"2026-12-24T16:57:18.836Z","cid":"API-O08","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":201,"state":"ACTIVE","id":"6493362c-fe83-4dbd-b6e2-ceda2968d64d","resourceId":"QA-V1","departureId":"12eb979b-e6ac-4a71-9299-29a7a2ef1fef"}
+{"lab":"B2","at":"2026-12-24T16:57:18.838Z","cid":"API-O09","r":"K","method":"GET","route":"/operation/plans","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:18.901Z","cid":"API-O09","r":"K","method":"POST","route":"/operation/plans","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:18.964Z","cid":"API-O09","r":"K","method":"POST","route":"/operation/plans/f00d875d-3572-4a2b-965e-979458112b56/finalize","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.011Z","cid":"API-O09","r":"K","method":"POST","route":"/operation/guide-assignments","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.059Z","cid":"API-O09","r":"K","method":"POST","route":"/operation/vehicle-assignments","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.061Z","cid":"API-O09","r":"G2","method":"GET","route":"/operation/plans","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.110Z","cid":"API-O09","r":"G2","method":"POST","route":"/operation/plans","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.157Z","cid":"API-O09","r":"G2","method":"POST","route":"/operation/plans/f00d875d-3572-4a2b-965e-979458112b56/finalize","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.200Z","cid":"API-O09","r":"G2","method":"POST","route":"/operation/guide-assignments","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.243Z","cid":"API-O09","r":"G2","method":"POST","route":"/operation/vehicle-assignments","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:19.292Z","cid":"API-F01","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"405f1c78-b1c6-4db6-9211-5815fb81123f","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:19.334Z","cid":"API-F01","r":"O","method":"POST","route":"/departures/405f1c78-b1c6-4db6-9211-5815fb81123f/workflow","status":409,"message":"Chưa đạt số khách tối thiểu 1; Chưa có kế hoạch điều hành"}
+{"lab":"B2","at":"2026-12-24T16:57:19.337Z","cid":"API-F01","r":"O","method":"GET","route":"/departures","status":200,"rows":30}
+{"lab":"B2","at":"2026-12-24T16:57:19.383Z","cid":"API-F02","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"b12db600-0b42-4d7b-977d-bc89f7263666","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:19.432Z","cid":"API-F02","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK180D8137","id":"2aeb4b12-eb09-466c-8d3c-b7ecab2bee45","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.483Z","cid":"API-F02","r":"K","method":"POST","route":"/bookings/2aeb4b12-eb09-466c-8d3c-b7ecab2bee45/payments","status":200,"state":"CONFIRMED","code":"BK180D8137","id":"2aeb4b12-eb09-466c-8d3c-b7ecab2bee45","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.549Z","cid":"API-F02","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"c6873950-fac2-40fb-b6fa-33f33862c291","totalTravelers":1,"departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.633Z","cid":"API-F02","r":"A","method":"POST","route":"/operation/plans/c6873950-fac2-40fb-b6fa-33f33862c291/finalize","status":200,"state":"FINAL","id":"c6873950-fac2-40fb-b6fa-33f33862c291","totalTravelers":1,"departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.705Z","cid":"API-F02","r":"O","method":"POST","route":"/operation/guide-assignments","status":201,"state":"ACTIVE","id":"ff00c1a6-34f7-42ed-87e3-d2fcee889102","resourceId":"QA-G1","departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.764Z","cid":"API-F02","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":201,"state":"ACTIVE","id":"b545b3f6-ff63-4480-9525-8b2a34ed7d5b","resourceId":"QA-V1","departureId":"b12db600-0b42-4d7b-977d-bc89f7263666"}
+{"lab":"B2","at":"2026-12-24T16:57:19.767Z","cid":"API-F02","r":"O","method":"GET","route":"/departures","status":200,"rows":31}
+{"lab":"B2","at":"2026-12-24T16:57:19.846Z","cid":"API-F02","r":"O","method":"POST","route":"/departures/b12db600-0b42-4d7b-977d-bc89f7263666/workflow","status":200,"state":"READY","id":"b12db600-0b42-4d7b-977d-bc89f7263666","availableSeats":3,"openForBooking":false,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:19.850Z","cid":"API-F02","r":"O","method":"GET","route":"/departures","status":200,"rows":31}
+{"lab":"B2","at":"2026-12-24T16:57:19.906Z","cid":"API-F06","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:19.960Z","cid":"API-F06","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK4DAB109C","id":"e456ec40-d4b6-403e-aa85-d99a9505d63a","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.025Z","cid":"API-F06","r":"K","method":"POST","route":"/bookings/e456ec40-d4b6-403e-aa85-d99a9505d63a/payments","status":200,"state":"CONFIRMED","code":"BK4DAB109C","id":"e456ec40-d4b6-403e-aa85-d99a9505d63a","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.089Z","cid":"API-F06","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"dd1593cf-794e-4952-b74d-0675d2dfad75","totalTravelers":1,"departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.167Z","cid":"API-F06","r":"A","method":"POST","route":"/operation/plans/dd1593cf-794e-4952-b74d-0675d2dfad75/finalize","status":200,"state":"FINAL","id":"dd1593cf-794e-4952-b74d-0675d2dfad75","totalTravelers":1,"departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.264Z","cid":"API-F06","r":"O","method":"POST","route":"/operation/guide-assignments","status":201,"state":"ACTIVE","id":"cbbbb383-b7fb-4801-9ac0-cef5cd70f772","resourceId":"QA-G1","departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.362Z","cid":"API-F06","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":201,"state":"ACTIVE","id":"f08c6ef9-4933-440d-8531-e12ae8322657","resourceId":"QA-V1","departureId":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf"}
+{"lab":"B2","at":"2026-12-24T16:57:20.492Z","cid":"API-F06","r":"O","method":"POST","route":"/departures/a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf/workflow","status":200,"state":"CANCELLED","id":"a49dd95e-7d8b-4688-ac3f-c97a1b4b7daf","availableSeats":4,"openForBooking":false,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:20.499Z","cid":"API-F06","r":"G","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:57:20.505Z","cid":"API-F06","r":"K","method":"GET","route":"/bookings","status":200,"rows":22}
+{"lab":"B2","at":"2026-12-24T16:57:20.512Z","cid":"API-F06","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":22,"paidAmount":37500000,"confirmedBookingCount":10,"departureCount":32}
+{"lab":"B2","at":"2026-12-24T16:57:20.590Z","cid":"API-F07","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:20.661Z","cid":"API-F07","r":"K","method":"POST","route":"/bookings","status":201,"state":"PENDING","code":"BK4CA46573","id":"2d5c2f05-3d3d-4fd1-94f2-6c25959f528a","amountPaid":0,"amountDue":1000000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:20.752Z","cid":"API-F07","r":"K","method":"POST","route":"/bookings/2d5c2f05-3d3d-4fd1-94f2-6c25959f528a/payments","status":200,"state":"CONFIRMED","code":"BK4CA46573","id":"2d5c2f05-3d3d-4fd1-94f2-6c25959f528a","amountPaid":300000,"amountDue":700000,"depositRequired":300000,"passengerCount":1,"totalAmount":1000000,"departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:20.844Z","cid":"API-F07","r":"O","method":"POST","route":"/operation/plans","status":201,"state":"DRAFT","id":"fa65cbd9-10ea-443a-93c6-065439d17a3a","totalTravelers":1,"departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:20.916Z","cid":"API-F07","r":"A","method":"POST","route":"/operation/plans/fa65cbd9-10ea-443a-93c6-065439d17a3a/finalize","status":200,"state":"FINAL","id":"fa65cbd9-10ea-443a-93c6-065439d17a3a","totalTravelers":1,"departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:20.985Z","cid":"API-F07","r":"O","method":"POST","route":"/operation/guide-assignments","status":201,"state":"ACTIVE","id":"30826d6b-0544-44ec-a864-795bb558b160","resourceId":"QA-G1","departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:21.057Z","cid":"API-F07","r":"O","method":"POST","route":"/operation/vehicle-assignments","status":201,"state":"ACTIVE","id":"841993b1-f15f-446a-b4d9-097a3a2e6188","resourceId":"QA-V1","departureId":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9"}
+{"lab":"B2","at":"2026-12-24T16:57:21.157Z","cid":"API-F07","r":"O","method":"POST","route":"/departures/a7bc2622-d597-433e-94ae-ca9ceca7e4d9/workflow","status":200,"state":"SCHEDULED","id":"a7bc2622-d597-433e-94ae-ca9ceca7e4d9","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:21.159Z","cid":"API-F07","r":"G","method":"GET","route":"/departures","status":200,"rows":4}
+{"lab":"B2","at":"2026-12-24T16:57:21.162Z","cid":"API-F07","r":"K","method":"GET","route":"/bookings","status":200,"rows":23}
+{"lab":"B2","at":"2026-12-24T16:57:21.245Z","cid":"API-F07","r":"O","method":"POST","route":"/departures/a7bc2622-d597-433e-94ae-ca9ceca7e4d9/workflow","status":409,"message":"Chuyến đi không ở trạng thái POSTPONED"}
+{"lab":"B2","at":"2026-12-24T16:57:21.315Z","cid":"API-F10","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"31f9c049-64e5-4c35-9b82-0b78e2f16bea","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:21.374Z","cid":"API-F10","r":"O","method":"POST","route":"/departures/31f9c049-64e5-4c35-9b82-0b78e2f16bea/workflow","status":400,"message":"Thao tác chuyến đi không hợp lệ."}
+{"lab":"B2","at":"2026-12-24T16:57:21.441Z","cid":"API-F10","r":"O","method":"POST","route":"/departures/31f9c049-64e5-4c35-9b82-0b78e2f16bea/workflow","status":409,"message":"Chuyến đi chỉ được bắt đầu khi READY"}
+{"lab":"B2","at":"2026-12-24T16:57:21.510Z","cid":"API-F10","r":"O","method":"POST","route":"/departures/31f9c049-64e5-4c35-9b82-0b78e2f16bea/workflow","status":400,"message":"Trường reason không được để trống."}
+{"lab":"B2","at":"2026-12-24T16:57:21.586Z","cid":"API-F10","r":"O","method":"POST","route":"/departures/31f9c049-64e5-4c35-9b82-0b78e2f16bea/workflow","status":400,"message":"Ngày hoãn mới phải hợp lệ và không nằm trong quá khứ"}
+{"lab":"B2","at":"2026-12-24T16:57:21.592Z","cid":"API-F10","r":"O","method":"GET","route":"/departures","status":200,"rows":34}
+{"lab":"B2","at":"2026-12-24T16:57:21.682Z","cid":"API-F11","r":"O","method":"POST","route":"/departures","status":201,"state":"SCHEDULED","id":"27601709-12c8-40d9-a84c-ea8d127f0010","availableSeats":4,"openForBooking":true,"tourId":"bf19a741-82d1-4616-bc81-06a79a52ac53"}
+{"lab":"B2","at":"2026-12-24T16:57:21.779Z","cid":"API-F11","r":"G","method":"POST","route":"/departures/27601709-12c8-40d9-a84c-ea8d127f0010/workflow","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:21.867Z","cid":"API-F11","r":"K","method":"POST","route":"/departures/27601709-12c8-40d9-a84c-ea8d127f0010/workflow","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"B2","at":"2026-12-24T16:57:21.873Z","cid":"API-F11","r":"O","method":"GET","route":"/departures","status":200,"rows":35}
+{"lab":"C2","at":"2026-12-24T16:58:00.123Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:00.204Z","cid":"PREP","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:00.295Z","cid":"PREP","r":"K2","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:00.373Z","cid":"PREP","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:00.451Z","cid":"PREP","r":"G","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:00.531Z","cid":"PREP","r":"G2","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:01.504Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:01.554Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:01.584Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C2","at":"2026-12-24T16:58:01.881Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:01.936Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:02.385Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:02.419Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:02.432Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C2","at":"2026-12-24T16:58:02.715Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:02.817Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:03.346Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:03.386Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:03.397Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C2","at":"2026-12-24T16:58:03.683Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:03.785Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.163Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.204Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.213Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C2","at":"2026-12-24T16:58:04.520Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.606Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.737Z","cid":"API-A08","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":3,"paidAmount":300000,"confirmedBookingCount":1,"departureCount":2}
+{"lab":"C2","at":"2026-12-24T16:58:04.745Z","cid":"API-A08","r":"O","method":"GET","route":"/reports/summary","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C2","at":"2026-12-24T16:58:04.748Z","cid":"API-A08","r":"G","method":"GET","route":"/reports/summary","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C2","at":"2026-12-24T16:58:04.751Z","cid":"API-A08","r":"K","method":"GET","route":"/reports/summary","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C2","at":"2026-12-24T16:58:04.756Z","cid":"API-A08","r":"-","method":"GET","route":"/reports/summary","status":401,"message":"Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.","cookieFlags":" Path=/; Max-Age=0; HttpOnly; SameSite=Strict"}
+{"lab":"C2","at":"2026-12-24T16:58:04.760Z","cid":"API-A09","r":"A","method":"GET","route":"/dashboard","status":200,"bookingCount":3,"paidAmount":300000,"departureCount":2,"userRole":"ADMIN"}
+{"lab":"C2","at":"2026-12-24T16:58:04.767Z","cid":"API-A09","r":"O","method":"GET","route":"/dashboard","status":200,"bookingCount":3,"paidAmount":300000,"departureCount":2,"userRole":"OPERATOR"}
+{"lab":"C2","at":"2026-12-24T16:58:04.771Z","cid":"API-A09","r":"G","method":"GET","route":"/dashboard","status":200,"bookingCount":1,"paidAmount":300000,"departureCount":1,"userRole":"GUIDE"}
+{"lab":"C2","at":"2026-12-24T16:58:04.778Z","cid":"API-A09","r":"K","method":"GET","route":"/dashboard","status":200,"bookingCount":1,"paidAmount":300000,"departureCount":1,"userRole":"CUSTOMER"}
+{"lab":"C2","at":"2026-12-24T16:58:04.785Z","cid":"API-A09","r":"K2","method":"GET","route":"/dashboard","status":200,"bookingCount":2,"paidAmount":0,"departureCount":1,"userRole":"CUSTOMER"}
+{"lab":"C2","at":"2026-12-24T16:58:04.820Z","cid":"WEB-A04","r":"WEB","method":"GET","route":"/reports/summary","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:04.957Z","cid":"WEB-A04","r":"A","method":"GET","route":"/bookings","status":200,"rows":3}
+{"lab":"C2","at":"2026-12-24T16:58:05.356Z","cid":"WEB-O09","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:05.513Z","cid":"WEB-O09","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:05.991Z","cid":"WEB-O09","r":"WEB","method":"POST","route":"/progress","status":201}
+{"lab":"C2","at":"2026-12-24T16:58:06.016Z","cid":"WEB-O09","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:06.198Z","cid":"WEB-O09","r":"G","method":"GET","route":"/progress","status":200,"rows":1}
+{"lab":"C2","at":"2026-12-24T16:58:06.597Z","cid":"WEB-O09","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:07.123Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:07.268Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:07.555Z","cid":"WEB-O08","r":"WEB","method":"POST","route":"/incidents","status":201}
+{"lab":"C2","at":"2026-12-24T16:58:07.583Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:08.131Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:08.279Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:08.442Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:08.691Z","cid":"WEB-O08","r":"WEB","method":"POST","route":"/departures/CI/workflow","status":409}
+{"lab":"C2","at":"2026-12-24T16:58:09.263Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:09.477Z","cid":"WEB-O08","r":"WEB","method":"PATCH","route":"/incidents/bde35095-2b68-485c-b96e-b7dc26fd66db","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:09.493Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:10.057Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:10.340Z","cid":"WEB-O08","r":"WEB","method":"POST","route":"/departures/CI/workflow","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:10.356Z","cid":"WEB-O08","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C2","at":"2026-12-24T16:58:10.877Z","cid":"API-G07","r":"G","method":"GET","route":"/progress","status":200,"rows":0}
+{"lab":"C4","at":"2026-12-24T16:58:53.826Z","cid":"PREP","r":"A","method":"POST","route":"/auth/login","status":200,"userRole":"ADMIN","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C4","at":"2026-12-24T16:58:53.902Z","cid":"PREP","r":"K","method":"POST","route":"/auth/login","status":200,"userRole":"CUSTOMER","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C4","at":"2026-12-24T16:58:53.976Z","cid":"PREP","r":"G","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C4","at":"2026-12-24T16:58:54.064Z","cid":"PREP","r":"G2","method":"POST","route":"/auth/login","status":200,"userRole":"GUIDE","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C4","at":"2026-12-24T16:58:54.151Z","cid":"PREP","r":"O","method":"POST","route":"/auth/login","status":200,"userRole":"OPERATOR","cookieFlags":" Path=/; Max-Age=28800; HttpOnly; SameSite=Strict"}
+{"lab":"C4","at":"2026-12-24T16:58:55.065Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:55.115Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:55.141Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C4","at":"2026-12-24T16:58:55.753Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:55.908Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:56.307Z","cid":"PREP","r":"WEB","method":"GET","route":"/health","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:56.350Z","cid":"PREP","r":"WEB","method":"GET","route":"/setup/status","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:56.381Z","cid":"PREP","r":"WEB","method":"GET","route":"/session","status":401}
+{"lab":"C4","at":"2026-12-24T16:58:56.689Z","cid":"PREP","r":"WEB","method":"POST","route":"/auth/login","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:56.791Z","cid":"PREP","r":"WEB","method":"GET","route":"/dashboard","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:56.901Z","cid":"API-B13","r":"K","method":"GET","route":"/bookings","status":200,"rows":9}
+{"lab":"C4","at":"2026-12-24T16:58:56.920Z","cid":"API-B13","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":9,"paidAmount":2400000,"confirmedBookingCount":8,"departureCount":11}
+{"lab":"C4","at":"2026-12-24T16:58:56.926Z","cid":"API-B13","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.000Z","cid":"API-B13","r":"K","method":"POST","route":"/bookings/082f74bb-2fc3-4a73-9b11-fbc449f02c0b/payments","status":409,"message":"Đã hết hạn giữ chỗ, vui lòng đặt lại trước khi thanh toán."}
+{"lab":"C4","at":"2026-12-24T16:58:57.007Z","cid":"API-B13","r":"K","method":"GET","route":"/bookings","status":200,"rows":9}
+{"lab":"C4","at":"2026-12-24T16:58:57.014Z","cid":"API-B13","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":9,"paidAmount":2400000,"confirmedBookingCount":8,"departureCount":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.048Z","cid":"API-O01","r":"A","method":"GET","route":"/operation/resources","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:57.055Z","cid":"API-O01","r":"O","method":"GET","route":"/operation/resources","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:57.064Z","cid":"API-O01","r":"K","method":"GET","route":"/operation/resources","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:57.069Z","cid":"API-O01","r":"G2","method":"GET","route":"/operation/resources","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:57.170Z","cid":"API-B05","r":"K","method":"POST","route":"/bookings","status":404,"message":"Không tìm thấy id: NONE"}
+{"lab":"C4","at":"2026-12-24T16:58:57.241Z","cid":"API-B05","r":"K","method":"POST","route":"/bookings","status":409,"message":"Lịch khởi hành không còn nhận booking"}
+{"lab":"C4","at":"2026-12-24T16:58:57.316Z","cid":"API-B05","r":"K","method":"POST","route":"/bookings","status":409,"message":"Lịch khởi hành không còn nhận booking"}
+{"lab":"C4","at":"2026-12-24T16:58:57.325Z","cid":"API-D05","r":"-","method":"GET","route":"/departures","status":200,"rows":6}
+{"lab":"C4","at":"2026-12-24T16:58:57.331Z","cid":"API-D05","r":"K","method":"GET","route":"/departures","status":200,"rows":6}
+{"lab":"C4","at":"2026-12-24T16:58:57.341Z","cid":"API-D05","r":"G","method":"GET","route":"/departures","status":200,"rows":6}
+{"lab":"C4","at":"2026-12-24T16:58:57.347Z","cid":"API-D05","r":"A","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.352Z","cid":"API-D05","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.359Z","cid":"API-F09","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.446Z","cid":"API-F09","r":"O","method":"POST","route":"/departures/CP/workflow","status":200,"state":"SCHEDULED","id":"CP","availableSeats":4,"openForBooking":true,"tourId":"8d4c60d7-b59d-4162-8f45-8c0cc35157a9"}
+{"lab":"C4","at":"2026-12-24T16:58:57.529Z","cid":"API-F12","r":"O","method":"POST","route":"/departures/CV/workflow","status":409,"message":"Tổng sức chứa xe 0 nhỏ hơn số khách 1"}
+{"lab":"C4","at":"2026-12-24T16:58:57.535Z","cid":"API-F12","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.600Z","cid":"API-F12","r":"O","method":"POST","route":"/departures/CB/workflow","status":409,"message":"Danh sách khách đã thay đổi; cần cập nhật lại kế hoạch điều hành"}
+{"lab":"C4","at":"2026-12-24T16:58:57.606Z","cid":"API-F12","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.681Z","cid":"API-F12","r":"O","method":"POST","route":"/departures/CL/workflow","status":409,"message":"Dịch vụ bắt buộc chưa đủ số lượng: Yêu cầu LODGING"}
+{"lab":"C4","at":"2026-12-24T16:58:57.684Z","cid":"API-F12","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:58:57.768Z","cid":"API-G01","r":"G","method":"POST","route":"/progress","status":201,"state":"IN_PROGRESS","id":"c51a1197-0a64-4c7f-92e8-8a1edeb640d6","guideId":"QA-G1","departureId":"CI"}
+{"lab":"C4","at":"2026-12-24T16:58:57.773Z","cid":"API-G01","r":"G","method":"GET","route":"/progress","status":200,"rows":1}
+{"lab":"C4","at":"2026-12-24T16:58:57.775Z","cid":"API-G01","r":"G2","method":"GET","route":"/progress","status":200,"rows":0}
+{"lab":"C4","at":"2026-12-24T16:58:57.842Z","cid":"API-G02","r":"G2","method":"POST","route":"/progress","status":409,"message":"Hướng dẫn viên không được phân công cho chuyến này"}
+{"lab":"C4","at":"2026-12-24T16:58:57.912Z","cid":"API-G02","r":"G2","method":"POST","route":"/incidents","status":409,"message":"Chỉ hướng dẫn viên đang được phân công mới được báo cáo sự cố"}
+{"lab":"C4","at":"2026-12-24T16:58:57.986Z","cid":"API-G02","r":"G","method":"POST","route":"/progress","status":409,"message":"Chỉ cập nhật tiến độ khi chuyến đang IN_PROGRESS"}
+{"lab":"C4","at":"2026-12-24T16:58:58.068Z","cid":"API-G02","r":"G","method":"POST","route":"/incidents","status":409,"message":"Chỉ báo cáo sự cố khi chuyến đang IN_PROGRESS"}
+{"lab":"C4","at":"2026-12-24T16:58:58.157Z","cid":"API-G03","r":"G","method":"POST","route":"/incidents","status":201,"state":"OPEN","id":"c2b5aaea-ba7b-4d52-8402-ea8c8249b719","guideId":"QA-G1","departureId":"CI"}
+{"lab":"C4","at":"2026-12-24T16:58:58.162Z","cid":"API-G03","r":"G","method":"GET","route":"/incidents","status":200,"rows":2}
+{"lab":"C4","at":"2026-12-24T16:58:58.168Z","cid":"API-G03","r":"G2","method":"GET","route":"/incidents","status":200,"rows":0}
+{"lab":"C4","at":"2026-12-24T16:58:58.174Z","cid":"API-G03","r":"O","method":"GET","route":"/incidents","status":200,"rows":2}
+{"lab":"C4","at":"2026-12-24T16:58:58.179Z","cid":"API-G03","r":"A","method":"GET","route":"/incidents","status":200,"rows":2}
+{"lab":"C4","at":"2026-12-24T16:58:58.182Z","cid":"API-G03","r":"K","method":"GET","route":"/incidents","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.252Z","cid":"API-G05","r":"G","method":"POST","route":"/incidents","status":400,"message":"No enum constant TourSystem.Domain.Enums.IncidentSeverity.URGENT"}
+{"lab":"C4","at":"2026-12-24T16:58:58.320Z","cid":"API-G05","r":"G","method":"POST","route":"/progress","status":400,"message":"Trường note không được để trống."}
+{"lab":"C4","at":"2026-12-24T16:58:58.387Z","cid":"API-G05","r":"O","method":"PATCH","route":"/incidents/c2b5aaea-ba7b-4d52-8402-ea8c8249b719","status":400,"message":"No enum constant TourSystem.Domain.Enums.IncidentStatus.UNKNOWN"}
+{"lab":"C4","at":"2026-12-24T16:58:58.453Z","cid":"API-G06","r":"G","method":"PATCH","route":"/incidents/c2b5aaea-ba7b-4d52-8402-ea8c8249b719","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.454Z","cid":"API-G06","r":"O","method":"GET","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.527Z","cid":"API-G06","r":"O","method":"POST","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.600Z","cid":"API-G06","r":"O","method":"POST","route":"/incidents","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.603Z","cid":"API-G06","r":"A","method":"GET","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.675Z","cid":"API-G06","r":"A","method":"POST","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.743Z","cid":"API-G06","r":"A","method":"POST","route":"/incidents","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.749Z","cid":"API-G06","r":"K","method":"GET","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.822Z","cid":"API-G06","r":"K","method":"POST","route":"/progress","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.890Z","cid":"API-G06","r":"K","method":"POST","route":"/incidents","status":403,"message":"Chức năng này không dành cho vai trò hiện tại."}
+{"lab":"C4","at":"2026-12-24T16:58:58.950Z","cid":"WEB-O10","r":"WEB","method":"GET","route":"/incidents","status":200}
+{"lab":"C4","at":"2026-12-24T16:58:59.464Z","cid":"API-F05","r":"O","method":"POST","route":"/departures/CI/workflow","status":409,"message":"Còn sự cố CRITICAL chưa xử lý hoặc bàn giao"}
+{"lab":"C4","at":"2026-12-24T16:58:59.467Z","cid":"API-F05","r":"G","method":"GET","route":"/departures","status":200,"rows":6}
+{"lab":"C4","at":"2026-12-24T16:58:59.525Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/c2b5aaea-ba7b-4d52-8402-ea8c8249b719","status":200,"ok":true}
+{"lab":"C4","at":"2026-12-24T16:58:59.527Z","cid":"API-G04","r":"O","method":"GET","route":"/incidents","status":200,"rows":2}
+{"lab":"C4","at":"2026-12-24T16:58:59.589Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/c2b5aaea-ba7b-4d52-8402-ea8c8249b719","status":200,"ok":true}
+{"lab":"C4","at":"2026-12-24T16:58:59.592Z","cid":"API-G04","r":"O","method":"GET","route":"/incidents","status":200,"rows":2}
+{"lab":"C4","at":"2026-12-24T16:58:59.647Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/c2b5aaea-ba7b-4d52-8402-ea8c8249b719","status":409,"message":"Sự cố đã xử lý không được chuyển trạng thái tiếp"}
+{"lab":"C4","at":"2026-12-24T16:58:59.706Z","cid":"API-G04","r":"G","method":"POST","route":"/incidents","status":201,"state":"OPEN","id":"b4d472a8-967c-4d07-ade7-b334572c617d","guideId":"QA-G1","departureId":"CI"}
+{"lab":"C4","at":"2026-12-24T16:58:59.772Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/b4d472a8-967c-4d07-ade7-b334572c617d","status":200,"ok":true}
+{"lab":"C4","at":"2026-12-24T16:58:59.778Z","cid":"API-G04","r":"O","method":"GET","route":"/incidents","status":200,"rows":3}
+{"lab":"C4","at":"2026-12-24T16:58:59.839Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/b4d472a8-967c-4d07-ade7-b334572c617d","status":200,"ok":true}
+{"lab":"C4","at":"2026-12-24T16:58:59.843Z","cid":"API-G04","r":"O","method":"GET","route":"/incidents","status":200,"rows":3}
+{"lab":"C4","at":"2026-12-24T16:58:59.897Z","cid":"API-G04","r":"O","method":"PATCH","route":"/incidents/b4d472a8-967c-4d07-ade7-b334572c617d","status":409,"message":"Sự cố đã xử lý không được chuyển trạng thái tiếp"}
+{"lab":"C4","at":"2026-12-24T16:58:59.904Z","cid":"API-F08","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":9,"paidAmount":2400000,"confirmedBookingCount":8,"departureCount":11}
+{"lab":"C4","at":"2026-12-24T16:58:59.980Z","cid":"API-F08","r":"O","method":"POST","route":"/departures/CI/workflow","status":200,"state":"COMPLETED","id":"CI","availableSeats":3,"openForBooking":false,"tourId":"c5e4e938-d14e-4ef2-bcd8-50210fdf5392"}
+{"lab":"C4","at":"2026-12-24T16:58:59.986Z","cid":"API-F08","r":"G","method":"GET","route":"/departures","status":200,"rows":5}
+{"lab":"C4","at":"2026-12-24T16:58:59.989Z","cid":"API-F08","r":"K","method":"GET","route":"/bookings","status":200,"rows":9}
+{"lab":"C4","at":"2026-12-24T16:58:59.991Z","cid":"API-F08","r":"A","method":"GET","route":"/reports/summary","status":200,"bookingCount":9,"paidAmount":2400000,"confirmedBookingCount":7,"departureCount":11}
+{"lab":"C4","at":"2026-12-24T16:59:00.050Z","cid":"WEB-O06","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:00.240Z","cid":"WEB-O06","r":"WEB","method":"POST","route":"/departures/CK/workflow","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:00.247Z","cid":"WEB-O06","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:00.565Z","cid":"WEB-O06","r":"WEB","method":"POST","route":"/departures/CK/workflow","status":409}
+{"lab":"C4","at":"2026-12-24T16:59:01.083Z","cid":"WEB-O06","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:59:01.149Z","cid":"API-F03","r":"O","method":"POST","route":"/departures/CB/workflow","status":409,"message":"Danh sách khách đã thay đổi; cần cập nhật lại kế hoạch điều hành"}
+{"lab":"C4","at":"2026-12-24T16:59:01.158Z","cid":"API-F03","r":"O","method":"GET","route":"/departures","status":200,"rows":11}
+{"lab":"C4","at":"2026-12-24T16:59:01.209Z","cid":"WEB-O07","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:01.461Z","cid":"WEB-O07","r":"WEB","method":"POST","route":"/departures/CR/workflow","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:01.486Z","cid":"WEB-O07","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:01.723Z","cid":"WEB-O07","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:01.879Z","cid":"WEB-O07","r":"WEB","method":"GET","route":"/departures","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:02.529Z","cid":"WEB-O07","r":"WEB","method":"POST","route":"/progress","status":201}
+{"lab":"C4","at":"2026-12-24T16:59:02.559Z","cid":"WEB-O07","r":"WEB","method":"GET","route":"/progress","status":200}
+{"lab":"C4","at":"2026-12-24T16:59:03.146Z","cid":"API-F04","r":"O","method":"POST","route":"/departures/CR/workflow","status":409,"message":"Chuyến đi chỉ được bắt đầu khi READY"}
+{"lab":"C4","at":"2026-12-24T16:59:03.153Z","cid":"API-F04","r":"G","method":"GET","route":"/departures","status":200,"rows":5}

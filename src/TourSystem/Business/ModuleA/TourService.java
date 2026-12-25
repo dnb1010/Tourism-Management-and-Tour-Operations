@@ -34,6 +34,11 @@ public class TourService implements ITourService {
     }
 
     @Override
+    public Tour GetTourById(String id) {
+        return tourRepo.GetById(Validators.requireText(id, "Mã tour"));
+    }
+
+    @Override
     public Tour UpdateTour(Tour tour) {
         Objects.requireNonNull(tour, "tour");
         tourRepo.GetById(tour.getId());

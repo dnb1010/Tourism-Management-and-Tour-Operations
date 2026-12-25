@@ -3,6 +3,7 @@ package TourSystem.Business.ModuleB;
 import TourSystem.Business.Contracts.IBookingQueryService;
 import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Business.Contracts.IDepartureQueryService;
+import TourSystem.Domain.Enums.DepartureStatus;
 import TourSystem.Domain.Enums.PlanStatus;
 import TourSystem.Domain.Enums.RequirementType;
 import TourSystem.Domain.Enums.ReservationStatus;
@@ -62,6 +63,11 @@ public class ReadinessService {
         authorization.ensurePermission("DEPARTURE_MANAGE");
         ReadinessResult result = checkReadiness(departureId);
         if (!result.isReady()) throw new IllegalStateException(result.summary());
-        departureQuery.getDeparture(departureId).transitionTo(TourSystem.Domain.Enums.DepartureStatus.READY);
+        TourDeparture departure = departureQuery.getDeparture(departureId);
+        // Chỉ chuyển trạng thái sau khi mọi điều kiện đã đạt, kể cả với chuyến mới lập kế hoạch.
+        if (departure.getStatus() == DepartureStatus.SCHEDULED) {
+            departure.transitionTo(DepartureStatus.PLANNING);
+        }
+        departure.transitionTo(DepartureStatus.READY);
     }
 }

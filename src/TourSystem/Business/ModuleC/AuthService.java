@@ -10,6 +10,7 @@ import TourSystem.Domain.ModuleC.Role;
 import TourSystem.Domain.ModuleC.UserAccount;
 import TourSystem.Exceptions.AuthorizationException;
 import TourSystem.Exceptions.BusinessRuleException;
+import TourSystem.Exceptions.ValidationException;
 
 public class AuthService implements IAuthService {
     private final IRepository<UserAccount> accountRepo;
@@ -40,6 +41,8 @@ public class AuthService implements IAuthService {
         String accountIdForLog = "UNKNOWN";
         try {
             String username = Validators.requireText(dto.getUsername(), "Tên đăng nhập");
+            if (username.length() < AccountService.MIN_USERNAME_LENGTH)
+                throw new ValidationException("Tên đăng nhập phải có ít nhất " + AccountService.MIN_USERNAME_LENGTH + " ký tự");
             String email = Validators.requireEmail(dto.getEmail());
             String fullName = Validators.requireText(dto.getFullName(), "Họ tên");
             String phone = Validators.requireText(dto.getPhone(), "Số điện thoại");

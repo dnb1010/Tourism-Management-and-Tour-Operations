@@ -6,6 +6,7 @@ import java.io.UncheckedIOException;
 import java.io.Writer;
 import java.lang.reflect.Type;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
@@ -81,7 +82,11 @@ public class JsonFileRepository<T extends BaseEntity> extends InMemoryRepository
             try (Writer writer = Files.newBufferedWriter(temp, StandardCharsets.UTF_8)) {
                 gson.toJson(new ArrayList<>(items.values()), listType, writer);
             }
-            Files.move(temp, absolute, StandardCopyOption.REPLACE_EXISTING);
+            try {
+                Files.move(temp, absolute, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
+            } catch (AtomicMoveNotSupportedException unsupported) {
+                Files.move(temp, absolute, StandardCopyOption.REPLACE_EXISTING);
+            }
         } catch (IOException ex) {
             throw new UncheckedIOException("Không ghi được " + file, ex);
         }

@@ -1,0 +1,119 @@
+{"lab":"A2","id":"API-S01","at":"2026-12-24T16:52:20.837Z","automated":"PASS","notes":[]}
+{"lab":"A2","id":"WEB-S01","at":"2026-12-24T16:52:22.845Z","automated":"PASS","notes":[]}
+{"lab":"A2","id":"WEB-T02","at":"2026-12-24T16:52:24.055Z","automated":"PASS","notes":[]}
+{"lab":"A2","id":"WEB-O03","at":"2026-12-24T16:52:25.078Z","automated":"FAIL","notes":[],"err":"The expression evaluated to a falsy value:\n\n  assert((await textOf(o,'#toast')).includes('ACTIVE'))\n"}
+{"lab":"A2","id":"WEB-O03","at":"2026-12-24T16:52:48.168Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S02","at":"2026-12-24T16:53:14.435Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S03","at":"2026-12-24T16:53:14.530Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S04","at":"2026-12-24T16:53:14.816Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S05","at":"2026-12-24T16:53:14.869Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A01","at":"2026-12-24T16:53:14.946Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A02","at":"2026-12-24T16:53:15.049Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A03","at":"2026-12-24T16:53:15.305Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A04","at":"2026-12-24T16:53:15.696Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A05","at":"2026-12-24T16:53:15.805Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S06","at":"2026-12-24T16:53:15.930Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S07","at":"2026-12-24T16:53:16.365Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A06","at":"2026-12-24T16:53:16.735Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-A07","at":"2026-12-24T16:53:17.706Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S08","at":"2026-12-24T16:53:17.768Z","automated":"PASS","notes":["Cookie đã thu hồi, trống và không hợp lệ. Chưa đợi đủ 8 giờ."]}
+{"lab":"B2","id":"API-S10","at":"2026-12-24T16:53:17.953Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S09","at":"2026-12-24T16:53:18.135Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-S11","at":"2026-12-24T16:53:18.349Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T02","at":"2026-12-24T16:53:18.403Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T03","at":"2026-12-24T16:53:18.614Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T01","at":"2026-12-24T16:53:18.687Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T04","at":"2026-12-24T16:53:18.808Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T05","at":"2026-12-24T16:53:18.827Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T06","at":"2026-12-24T16:53:19.061Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T07","at":"2026-12-24T16:53:19.156Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-T08","at":"2026-12-24T16:53:19.287Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-D01","at":"2026-12-24T16:53:19.334Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-D02","at":"2026-12-24T16:53:19.636Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-D03","at":"2026-12-24T16:53:19.704Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-D04","at":"2026-12-24T16:53:19.898Z","automated":"PASS","notes":["Không tìm thấy id: missing Tour đã ngừng kinh doanh. Sức chứa chuyến vượt quá giới hạn của tour (20)."]}
+{"lab":"B2","id":"API-D06","at":"2026-12-24T16:53:20.055Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S03","at":"2026-12-24T16:55:19.043Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S02","at":"2026-12-24T16:55:21.042Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S04","at":"2026-12-24T16:55:23.261Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S05","at":"2026-12-24T16:55:41.082Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S06","at":"2026-12-24T16:55:42.456Z","automated":"PASS","notes":["Đặt ngày hết hạn cookie ở trình duyệt về quá khứ, không chờ 8 giờ."]}
+{"lab":"B2","id":"WEB-T01","at":"2026-12-24T16:55:42.987Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T03","at":"2026-12-24T16:55:44.378Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T09","at":"2026-12-24T16:55:44.897Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T04","at":"2026-12-24T16:55:46.181Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T05","at":"2026-12-24T16:55:47.890Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T06","at":"2026-12-24T16:55:49.841Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T07","at":"2026-12-24T16:55:51.990Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-T08","at":"2026-12-24T16:55:54.633Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S07","at":"2026-12-24T16:55:55.238Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-S08","at":"2026-12-24T16:55:55.927Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-A01","at":"2026-12-24T16:55:57.502Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-A02","at":"2026-12-24T16:56:00.425Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-A03","at":"2026-12-24T16:56:02.141Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B01","at":"2026-12-24T16:56:11.492Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B02","at":"2026-12-24T16:56:13.946Z","automated":"PASS","notes":["Bắt đầu còn 2 ghế, sau lần hợp lệ còn 1."]}
+{"lab":"B2","id":"WEB-B06","at":"2026-12-24T16:56:15.160Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B01","at":"2026-12-24T16:56:56.695Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B02","at":"2026-12-24T16:56:58.326Z","automated":"PASS","notes":["Bắt đầu còn 2 ghế, sau lần hợp lệ còn 1."]}
+{"lab":"B2","id":"WEB-B06","at":"2026-12-24T16:56:59.505Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B04","at":"2026-12-24T16:57:01.321Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B05","at":"2026-12-24T16:57:02.627Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-B03","at":"2026-12-24T16:57:04.080Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-O02","at":"2026-12-24T16:57:05.689Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-O01","at":"2026-12-24T16:57:08.508Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-O04","at":"2026-12-24T16:57:11.039Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"WEB-O05","at":"2026-12-24T16:57:12.014Z","automated":"PASS","notes":["200 READY"]}
+{"lab":"B2","id":"API-S12","at":"2026-12-24T16:57:13.639Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B01","at":"2026-12-24T16:57:13.781Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B02","at":"2026-12-24T16:57:14.175Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B03","at":"2026-12-24T16:57:14.361Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B04","at":"2026-12-24T16:57:14.478Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B06","at":"2026-12-24T16:57:14.641Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B07","at":"2026-12-24T16:57:14.780Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B09","at":"2026-12-24T16:57:14.999Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B08","at":"2026-12-24T16:57:15.191Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B10","at":"2026-12-24T16:57:15.458Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B11","at":"2026-12-24T16:57:15.665Z","automated":"PASS","notes":["amountDue=0"]}
+{"lab":"B2","id":"API-B12","at":"2026-12-24T16:57:15.889Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-B14","at":"2026-12-24T16:57:16.150Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O01","at":"2026-12-24T16:57:16.182Z","automated":"PASS","notes":["Đọc bốn mảng. B chưa có đối tác, dịch vụ."]}
+{"lab":"B2","id":"API-O02","at":"2026-12-24T16:57:16.428Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O03","at":"2026-12-24T16:57:17.580Z","automated":"PASS","notes":["15=1/1","16=2/1","40=3/1","41=3/2"]}
+{"lab":"B2","id":"API-O04","at":"2026-12-24T16:57:17.728Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O05","at":"2026-12-24T16:57:18.143Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O06","at":"2026-12-24T16:57:18.305Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O07","at":"2026-12-24T16:57:18.541Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O08","at":"2026-12-24T16:57:18.836Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-O09","at":"2026-12-24T16:57:19.243Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-F01","at":"2026-12-24T16:57:19.337Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-F02","at":"2026-12-24T16:57:19.851Z","automated":"PASS","notes":["Sau chốt SCHEDULED","Sau ready READY"]}
+{"lab":"B2","id":"API-F06","at":"2026-12-24T16:57:20.513Z","automated":"PASS","notes":["CANCELLED 0"]}
+{"lab":"B2","id":"API-F07","at":"2026-12-24T16:57:21.246Z","automated":"PASS","notes":["CANCELLED 0"]}
+{"lab":"B2","id":"API-F10","at":"2026-12-24T16:57:21.592Z","automated":"PASS","notes":[]}
+{"lab":"B2","id":"API-F11","at":"2026-12-24T16:57:21.875Z","automated":"PASS","notes":[]}
+{"lab":"C2","id":"API-A08","at":"2026-12-24T16:58:04.756Z","automated":"PASS","notes":[]}
+{"lab":"C2","id":"API-A09","at":"2026-12-24T16:58:04.786Z","automated":"PASS","notes":[]}
+{"lab":"C2","id":"WEB-A04","at":"2026-12-24T16:58:05.303Z","automated":"PASS","notes":[]}
+{"lab":"C2","id":"WEB-O09","at":"2026-12-24T16:58:07.070Z","automated":"PASS","notes":["1 log, dashboard=1"]}
+{"lab":"C2","id":"WEB-O08","at":"2026-12-24T16:58:10.867Z","automated":"PASS","notes":[]}
+{"lab":"C2","id":"API-G07","at":"2026-12-24T16:58:10.890Z","automated":"PASS","notes":["Sau khi kết thúc, GET còn 0 log."]}
+{"lab":"C4","id":"API-B13","at":"2026-12-24T16:58:57.016Z","automated":"PASS","notes":["PENDING paid=0 delta=0"]}
+{"lab":"C4","id":"API-O01","at":"2026-12-24T16:58:57.072Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-B05","at":"2026-12-24T16:58:57.316Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-D05","at":"2026-12-24T16:58:57.353Z","automated":"PASS","notes":["-=CK,CS","K=CK,CS","G=CK,CR","A=CF,CK,CR,CS,CT","O=CF,CK,CR,CS,CT"]}
+{"lab":"C4","id":"API-F09","at":"2026-12-24T16:58:57.447Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-F12","at":"2026-12-24T16:58:57.687Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G01","at":"2026-12-24T16:58:57.776Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G02","at":"2026-12-24T16:58:58.068Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G03","at":"2026-12-24T16:58:58.182Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G05","at":"2026-12-24T16:58:58.387Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G06","at":"2026-12-24T16:58:58.891Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"WEB-O10","at":"2026-12-24T16:58:59.403Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-F05","at":"2026-12-24T16:58:59.467Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-G04","at":"2026-12-24T16:58:59.897Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-F08","at":"2026-12-24T16:58:59.991Z","automated":"PASS","notes":["COMPLETED 8→7"]}
+{"lab":"C4","id":"WEB-O06","at":"2026-12-24T16:59:01.083Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-F03","at":"2026-12-24T16:59:01.159Z","automated":"PASS","notes":["Dùng hai HTTP thực từ WEB-O06 và đọc lại CK."]}
+{"lab":"C4","id":"WEB-O07","at":"2026-12-24T16:59:03.065Z","automated":"PASS","notes":[]}
+{"lab":"C4","id":"API-F04","at":"2026-12-24T16:59:03.154Z","automated":"PASS","notes":["Lệnh start 200 trước đó từ WEB-O07."]}

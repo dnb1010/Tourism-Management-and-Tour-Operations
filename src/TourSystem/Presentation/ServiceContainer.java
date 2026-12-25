@@ -8,6 +8,7 @@ import TourSystem.Business.Contracts.IAuthorizationService;
 import TourSystem.Business.Contracts.IBookingQueryService;
 import TourSystem.Business.Contracts.IDepartureQueryService;
 import TourSystem.Business.Contracts.IPaymentQueryService;
+import TourSystem.Business.ModuleA.BookingDepartureListener;
 import TourSystem.Business.ModuleA.BookingQueryService;
 import TourSystem.Business.ModuleA.BookingService;
 import TourSystem.Business.ModuleA.CustomerService;
@@ -220,6 +221,7 @@ public class ServiceContainer {
         this.bookingService = new BookingService(
                 bookingRepo, tourRepo, departureQueryService, paymentQueryService,
                 pricingStrategy, config);
+        eventPublisher.subscribe(new BookingDepartureListener(bookingService, paymentService, departureQueryService));
         this.customerService = new CustomerService(customerRepo, bookingQueryService);
 
         this.revenueReportService = new RevenueReportService(
