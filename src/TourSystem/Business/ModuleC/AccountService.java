@@ -13,7 +13,7 @@ import TourSystem.Exceptions.ValidationException;
 public class AccountService {
     private final IRepository<UserAccount> accountRepo;
     
-    private static final int MIN_USERNAME_LENGTH = 3;
+    static final int MIN_USERNAME_LENGTH = 3;
 
     public AccountService(IRepository<UserAccount> accountRepo){
         this.accountRepo = Validators.requireNotNull(accountRepo, "Account Repository");

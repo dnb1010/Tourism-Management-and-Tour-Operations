@@ -187,6 +187,8 @@ td:first-child { color: #35445e; font-weight: 700; }
 .page-footer { display: flex; justify-content: space-between; margin-top: 24px; color: #a2aab6; font-size: 8px; }
 .toast { position: fixed; right: 24px; bottom: 22px; z-index: 10; max-width: min(420px, calc(100vw - 32px)); padding: 11px 15px; border: 1px solid #dfe5ef; border-radius: 8px; background: #243650; color: #fff; box-shadow: 0 8px 30px #14233d30; font-size: 11px; opacity: 0; pointer-events: none; transform: translateY(8px); transition: .2s; }
 .toast.show { opacity: 1; transform: translateY(0); }
+.form-dialog .toast { position: sticky; bottom: 0; width: 100%; max-width: none; border-radius: 0; }
+.form-dialog .toast:not(.show) { display: none; }
 
 @media (max-width: 1050px) {
   .sidebar { width: 220px; }

@@ -4,6 +4,8 @@ import TourSystem.Business.ModuleA.BookingService;
 import TourSystem.Business.ModuleC.AccountDto;
 import TourSystem.Business.ModuleC.RegisterDto;
 import TourSystem.Business.ModuleC.SessionContext;
+import TourSystem.Data.AppConfig;
+import TourSystem.Data.StoreLease;
 import TourSystem.Data.LocalDateAdapter;
 import TourSystem.Data.LocalDateTimeAdapter;
 import TourSystem.Domain.Enums.DepartureStatus;
@@ -33,7 +35,10 @@ import TourSystem.Domain.ModuleC.Role;
 import TourSystem.Domain.ModuleC.UserAccount;
 import TourSystem.Exceptions.AuthorizationException;
 import TourSystem.Exceptions.BusinessRuleException;
+import TourSystem.Exceptions.InsufficientCapacityException;
+import TourSystem.Exceptions.InvalidStateTransitionException;
 import TourSystem.Exceptions.NotFoundException;
+import TourSystem.Exceptions.ScheduleConflictException;
 import TourSystem.Exceptions.ValidationException;
 
 import com.google.gson.Gson;
@@ -46,6 +51,8 @@ import com.google.gson.JsonParseException;
 import com.sun.net.httpserver.Headers;
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
+import com.sun.net.httpserver.HttpsServer;
+import com.sun.net.httpserver.HttpsExchange;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -60,6 +67,7 @@ import java.time.Duration;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.Base64;
 import java.util.LinkedHashMap;
@@ -81,6 +89,8 @@ public final class WebAppServer implements AutoCloseable {
     private final ServiceContainer services;
     private final Path webRoot;
     private final HttpServer server;
+    private final HttpsServer lan;
+    private final StoreLease lease;
     private final ExecutorService executor;
     private final Gson gson;
     private final SessionRegistry sessions = new SessionRegistry();
@@ -89,12 +99,40 @@ public final class WebAppServer implements AutoCloseable {
     private final ReentrantReadWriteLock requestLock = new ReentrantReadWriteLock(true);
 
     public WebAppServer(String host, int port, Path webRoot) throws IOException {
-        this.services = new ServiceContainer();
+        this(host, port, webRoot, AppConfig.loadServerConfig());
+    }
+
+    public WebAppServer(String host, int port, Path webRoot, AppConfig config) throws IOException {
         this.webRoot = webRoot.toAbsolutePath().normalize();
-        this.server = HttpServer.create(new InetSocketAddress(host, port), 0);
+        AppConfig.Lan settings = config.getLan();
+        InetSocketAddress http = new InetSocketAddress(host, port);
+        if ((settings != null || Files.exists(Path.of("appsettings.local.json")))
+                && (http.isUnresolved() || !http.getAddress().isLoopbackAddress())) {
+            throw new IOException("Máy chủ dùng chung chỉ cho phép HTTP ở loopback. Dùng HTTPS trên LAN.");
+        }
+        this.lease = new StoreLease(Path.of(config.getDataDirectory()));
         this.executor = Executors.newFixedThreadPool(Math.max(4, Runtime.getRuntime().availableProcessors()));
-        this.server.setExecutor(executor);
-        this.server.createContext("/", this::handle);
+        HttpServer local = null;
+        HttpsServer shared = null;
+        try {
+            local = HttpServer.create(http, 0);
+            local.setExecutor(executor);
+            local.createContext("/", this::handle);
+            this.services = new ServiceContainer(config);
+            if (settings != null) {
+                if (needsInitialAdmin()) throw new IOException("Cần tạo quản trị viên trước khi chia sẻ.");
+                shared = LanEndpoint.create(settings.address(), settings.port(), settings.prefixLength(),
+                        Path.of(settings.keyStore()), Path.of(settings.passwordFile()), executor, this::handle);
+            }
+            this.server = local;
+            this.lan = shared;
+        } catch (IOException | RuntimeException error) {
+            if (shared != null) shared.stop(0);
+            if (local != null) local.stop(0);
+            executor.shutdownNow();
+            lease.close();
+            throw error;
+        }
         this.gson = new GsonBuilder()
                 .registerTypeAdapter(LocalDate.class, new LocalDateAdapter())
                 .registerTypeAdapter(LocalDateTime.class, new LocalDateTimeAdapter())
@@ -114,12 +152,26 @@ public final class WebAppServer implements AutoCloseable {
 
     public void start() {
         server.start();
+        if (lan != null) {
+            lan.start();
+            System.out.println("TourFlow LAN: https://" + lan.getAddress().getHostString()
+                    + ":" + lan.getAddress().getPort());
+        }
     }
 
     @Override
     public void close() {
+        if (lan != null) lan.stop(1);
         server.stop(1);
         executor.shutdown();
+        requestLock.writeLock().lock();
+        try {
+            lease.close();
+        } catch (IOException error) {
+            throw new java.io.UncheckedIOException(error);
+        } finally {
+            requestLock.writeLock().unlock();
+        }
     }
 
     private void handle(HttpExchange exchange) {
@@ -138,9 +190,12 @@ public final class WebAppServer implements AutoCloseable {
             sendJson(exchange, 403, new ErrorDto(safeMessage(failure)));
         } catch (NotFoundException failure) {
             sendJson(exchange, 404, new ErrorDto(safeMessage(failure)));
+        } catch (DateTimeParseException failure) {
+            sendJson(exchange, 400, new ErrorDto("Ngày không hợp lệ. Hãy nhập ngày theo định dạng yyyy-MM-dd."));
         } catch (ValidationException | IllegalArgumentException | JsonParseException failure) {
             sendJson(exchange, 400, new ErrorDto(safeMessage(failure)));
-        } catch (BusinessRuleException | IllegalStateException failure) {
+        } catch (BusinessRuleException | IllegalStateException | InsufficientCapacityException
+                | ScheduleConflictException | InvalidStateTransitionException failure) {
             sendJson(exchange, 409, new ErrorDto(safeMessage(failure)));
         } catch (Exception failure) {
             failure.printStackTrace(System.err);
@@ -173,6 +228,9 @@ public final class WebAppServer implements AutoCloseable {
             return;
         }
         if ("POST".equals(method) && "/api/setup/admin".equals(path)) {
+            if (!exchange.getRemoteAddress().getAddress().isLoopbackAddress()) {
+                throw new ApiFailure(403, "Chỉ thiết lập quản trị viên tại máy chủ.");
+            }
             setupInitialAdmin(exchange);
             return;
         }
@@ -272,6 +330,10 @@ public final class WebAppServer implements AutoCloseable {
                     LocalDate.parse(requiredString(body, "endDate")),
                     requiredInt(body, "capacity"), optionalInt(body, "minParticipants", 1));
             synchronized (mutationLock) {
+                Tour tour = services.tours().GetTourById(departure.getTourId());
+                if (!tour.IsBookable()) throw new BusinessRuleException("Tour đã ngừng kinh doanh.");
+                if (departure.getCapacity() > tour.getMaxCapacity())
+                    throw new ValidationException("Sức chứa chuyến vượt quá giới hạn của tour (" + tour.getMaxCapacity() + ").");
                 services.departures().createDeparture(departure);
             }
             sendJson(exchange, 201, departureView(departure));
@@ -470,7 +532,7 @@ public final class WebAppServer implements AutoCloseable {
         }
         Role role = SessionContext.getInstance().getCurrentRole();
         String token = sessions.create(account.getId());
-        setSessionCookie(exchange.getResponseHeaders(), token);
+        setSessionCookie(exchange, token);
         sendJson(exchange, 200, new AuthResponse(accountView(account, role)));
     }
 
@@ -483,7 +545,7 @@ public final class WebAppServer implements AutoCloseable {
         Role role = services.getRole(RoleType.CUSTOMER);
         services.auth().Login(account.getUsername(), requiredString(body, "password"));
         String token = sessions.create(account.getId());
-        setSessionCookie(exchange.getResponseHeaders(), token);
+        setSessionCookie(exchange, token);
         sendJson(exchange, 201, new AuthResponse(accountView(account, role)));
     }
 
@@ -502,7 +564,7 @@ public final class WebAppServer implements AutoCloseable {
         }
         services.auth().Login(admin.getUsername(), requiredString(body, "password"));
         String token = sessions.create(admin.getId());
-        setSessionCookie(exchange.getResponseHeaders(), token);
+        setSessionCookie(exchange, token);
         sendJson(exchange, 201, new AuthResponse(accountView(admin, role)));
     }
 
@@ -773,6 +835,7 @@ public final class WebAppServer implements AutoCloseable {
         List<Booking> bookings;
         List<Booking> aggregateBookings;
         int bookingCount;
+        int progressCount = 0;
         if (principal.role.getName() == RoleType.CUSTOMER) {
             departures = services.getDepartureQueryService().getOpenDepartures();
             bookings = services.bookings().GetBookingsByCustomer(principal.account.getPersonId());
@@ -786,6 +849,8 @@ public final class WebAppServer implements AutoCloseable {
             aggregateBookings = services.getBookingQueryService().getBookings(null).stream()
                     .filter(booking -> assignedDepartureIds.contains(booking.getDepartureId())).toList();
             bookingCount = aggregateBookings.size();
+            progressCount = assignedDepartureIds.stream()
+                    .mapToInt(id -> services.tourProgress().getProgressLogs(id).size()).sum();
         } else {
             departures = services.departures().getDepartures();
             List<Booking> allBookings = services.getBookingQueryService().getBookings(null);
@@ -800,7 +865,7 @@ public final class WebAppServer implements AutoCloseable {
         java.math.BigDecimal revenue = aggregateBookings.stream()
                 .map(booking -> services.getPaymentQueryService().getPaidAmount(booking.getId()))
                 .reduce(java.math.BigDecimal.ZERO, java.math.BigDecimal::add);
-        return new DashboardView(principal.user, bookableTours.size(), departures.size(), bookingCount,
+        return new DashboardView(principal.user, bookableTours.size(), departures.size(), bookingCount, progressCount,
                 revenue, upcoming, bookings.stream().sorted(java.util.Comparator.comparing(Booking::getCreatedAt).reversed())
                 .limit(6).map(this::bookingView).toList());
     }
@@ -823,7 +888,7 @@ public final class WebAppServer implements AutoCloseable {
                 booking.getDepartureId(), tour == null ? "Tour đã lưu trữ" : tour.getName(),
                 departure.getStartDate(), departure.getEndDate(), booking.getPassengers().size(),
                 booking.getTotalAmount(), booking.getDepositRequired(), paid,
-                booking.getTotalAmount().subtract(paid).max(java.math.BigDecimal.ZERO),
+                services.payments().GetAmountDue(booking.getId()),
                 booking.getStatus().name(), booking.getSeatHoldExpiresAt(),
                 booking.getPassengers().stream().map(this::passengerView).toList());
     }
@@ -1027,8 +1092,9 @@ public final class WebAppServer implements AutoCloseable {
         return null;
     }
 
-    private static void setSessionCookie(Headers headers, String token) {
-        String secure = Boolean.getBoolean("tour.web.secureCookies") ? "; Secure" : "";
+    private static void setSessionCookie(HttpExchange exchange, String token) {
+        Headers headers = exchange.getResponseHeaders();
+        String secure = exchange instanceof HttpsExchange || Boolean.getBoolean("tour.web.secureCookies") ? "; Secure" : "";
         headers.add("Set-Cookie", SESSION_COOKIE + "=" + token + "; Path=/; Max-Age=28800; HttpOnly; SameSite=Strict" + secure);
     }
 
@@ -1135,7 +1201,7 @@ public final class WebAppServer implements AutoCloseable {
                                 String description, LocalDateTime createdAt) {}
     private record ProgressView(String id, String departureId, String guideId, String note, String status,
                                 LocalDateTime createdAt) {}
-    private record DashboardView(UserView user, int activeTourCount, int departureCount, int bookingCount,
+    private record DashboardView(UserView user, int activeTourCount, int departureCount, int bookingCount, int progressCount,
                                  java.math.BigDecimal paidAmount, List<DepartureView> upcomingDepartures,
                                  List<BookingView> recentBookings) {}
     private record ReportSummary(long bookingCount, java.math.BigDecimal paidAmount, int departureCount,

@@ -1,0 +1,395 @@
+{"lab":"A","at":"2026-12-24T16:43:00.852Z","cid":"PREP","action":"initial","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:02.922Z","cid":"WEB-S01","action":"WEB POST /api/setup/admin","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:03.795Z","cid":"WEB-S01","action":"WEB POST /api/auth/logout","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:04.249Z","cid":"PREP","action":"POST /auth/login","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:04.358Z","cid":"PREP","action":"POST /admin/accounts","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:05.054Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:06.012Z","cid":"PREP","action":"POST /tours","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"A","at":"2026-12-24T16:43:06.093Z","cid":"PREP","action":"POST /departures","pid":1516,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.357Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.528Z","cid":"API-S02","action":"POST /setup/admin","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.664Z","cid":"API-S02","action":"POST /setup/admin","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.748Z","cid":"API-S03","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.857Z","cid":"API-S04","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:32.933Z","cid":"API-S04","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.004Z","cid":"API-S04","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.080Z","cid":"API-S04","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.155Z","cid":"API-S04","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.234Z","cid":"API-S05","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.361Z","cid":"PREP","action":"POST /auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.512Z","cid":"API-A02","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.602Z","cid":"API-A02","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.677Z","cid":"API-A03","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.748Z","cid":"API-A03","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.824Z","cid":"API-A03","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.910Z","cid":"API-A03","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:33.979Z","cid":"API-A03","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.054Z","cid":"API-A04","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.134Z","cid":"API-A04","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.221Z","cid":"API-A04","action":"PATCH /admin/accounts/c62c606b-307e-440a-93cb-8ff1520bdc7c/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.316Z","cid":"API-A04","action":"PATCH /admin/accounts/c62c606b-307e-440a-93cb-8ff1520bdc7c/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.383Z","cid":"API-A05","action":"PATCH /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.450Z","cid":"API-A05","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.530Z","cid":"API-S06","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.613Z","cid":"PREP","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.685Z","cid":"API-S07","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.751Z","cid":"API-S07","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.823Z","cid":"API-S07","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.895Z","cid":"PREP","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:34.968Z","cid":"API-A06","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.048Z","cid":"API-A06","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.128Z","cid":"API-A06","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.207Z","cid":"API-A06","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.311Z","cid":"API-A06","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.396Z","cid":"PREP","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.469Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.553Z","cid":"PREP","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.629Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.718Z","cid":"API-A07","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.792Z","cid":"API-A07","action":"PATCH /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.866Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:35.934Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.006Z","cid":"API-A07","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.079Z","cid":"API-A07","action":"PATCH /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.150Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.214Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.315Z","cid":"API-A07","action":"POST /admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.384Z","cid":"API-A07","action":"PATCH /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.450Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.519Z","cid":"API-A07","action":"POST /admin/accounts/cebb43dd-e526-4e92-a9b4-668174f46385/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.597Z","cid":"API-S08","action":"POST /auth/logout","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.689Z","cid":"API-S10","action":"POST /auth/change-password","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.767Z","cid":"API-S10","action":"POST /auth/change-password","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.850Z","cid":"API-S10","action":"POST /auth/change-password","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:36.940Z","cid":"API-S10","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.022Z","cid":"API-S09","action":"POST /auth/change-password","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.117Z","cid":"API-S09","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.193Z","cid":"API-S09","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.291Z","cid":"API-S09","action":"POST /auth/change-password","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.371Z","cid":"API-S11","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.449Z","cid":"API-S11","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.523Z","cid":"API-S11","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.637Z","cid":"API-S11","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.717Z","cid":"API-T02","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.790Z","cid":"API-T03","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.850Z","cid":"API-T03","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.914Z","cid":"API-T03","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:37.983Z","cid":"API-T01","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.071Z","cid":"API-T04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.161Z","cid":"API-T04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.303Z","cid":"API-T06","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.371Z","cid":"API-T06","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.441Z","cid":"API-T06","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.535Z","cid":"API-T06","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.614Z","cid":"API-T06","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.699Z","cid":"API-T07","action":"POST /destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.783Z","cid":"API-T07","action":"POST /destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.886Z","cid":"API-T08","action":"POST /destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:38.980Z","cid":"API-T08","action":"POST /destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.059Z","cid":"API-T08","action":"POST /destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.136Z","cid":"API-D01","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.237Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.337Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.446Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.533Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.631Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.722Z","cid":"API-D02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.816Z","cid":"API-D03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:39.993Z","cid":"API-D04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:40.136Z","cid":"API-D04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:40.237Z","cid":"API-D04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:40.381Z","cid":"API-D06","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:40.482Z","cid":"API-D06","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:44:40.574Z","cid":"API-D06","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:38.957Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:39.019Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:41.960Z","cid":"WEB-S03","action":"WEB POST /api/auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:42.380Z","cid":"WEB-S03","action":"WEB POST /api/auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:43.141Z","cid":"WEB-S02","action":"WEB POST /api/auth/register","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:44.133Z","cid":"WEB-S02","action":"WEB POST /api/auth/logout","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:44.520Z","cid":"WEB-S04","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:45.191Z","cid":"WEB-S04","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:45.823Z","cid":"WEB-S04","action":"WEB POST /api/auth/logout","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:47.006Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:47.959Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:48.986Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:49.929Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:45:50.914Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:05.383Z","cid":"WEB-S06","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:07.529Z","cid":"WEB-T03","action":"WEB POST /api/tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:09.428Z","cid":"WEB-T04","action":"WEB POST /api/departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:11.160Z","cid":"WEB-T05","action":"WEB POST /api/tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:12.212Z","cid":"WEB-T06","action":"WEB POST /api/tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:13.008Z","cid":"WEB-T06","action":"WEB POST /api/tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:14.046Z","cid":"WEB-T07","action":"WEB POST /api/destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:14.531Z","cid":"WEB-T07","action":"WEB POST /api/destinations","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:16.099Z","cid":"WEB-T08","action":"WEB POST /api/departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:16.634Z","cid":"WEB-T08","action":"WEB POST /api/departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:17.495Z","cid":"WEB-T08","action":"WEB POST /api/departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:19.985Z","cid":"WEB-A01","action":"WEB POST /api/admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:20.469Z","cid":"WEB-A01","action":"WEB POST /api/admin/accounts","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:21.886Z","cid":"WEB-A02","action":"WEB PATCH /api/admin/accounts/4425880a-97d9-4d3d-978b-bc67b55da0bf/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.113Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.268Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.446Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.558Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.688Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.803Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:32.953Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.103Z","cid":"PREP","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.215Z","cid":"PREP","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.332Z","cid":"PREP","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.530Z","cid":"API-B01","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.621Z","cid":"API-B01","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.748Z","cid":"API-B02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.835Z","cid":"API-B02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:33.928Z","cid":"API-B02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.039Z","cid":"API-B02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.163Z","cid":"API-B02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.274Z","cid":"API-B02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.395Z","cid":"API-B03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.488Z","cid":"API-B03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.615Z","cid":"API-B03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.726Z","cid":"API-B04","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.809Z","cid":"API-B04","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:34.928Z","cid":"API-B06","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.016Z","cid":"API-B06","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.112Z","cid":"API-B06","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.205Z","cid":"API-B07","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/deposit","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.322Z","cid":"API-B07","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.440Z","cid":"API-B07","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/cancel","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.560Z","cid":"API-B09","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.636Z","cid":"API-B09","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.719Z","cid":"API-B09","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.813Z","cid":"API-B09","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:35.956Z","cid":"API-B08","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/deposit","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.130Z","cid":"API-B08","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.259Z","cid":"API-B08","action":"POST /bookings/c0b5443a-1d56-49e5-9f80-dd5dbc6fd11b/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.362Z","cid":"PREP","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.445Z","cid":"PREP","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.524Z","cid":"PREP","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.606Z","cid":"API-B10","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/deposit","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.683Z","cid":"API-B10","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.758Z","cid":"API-B11","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/cancel","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.859Z","cid":"API-B11","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/cancel","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.928Z","cid":"API-B11","action":"POST /bookings/46e6cd65-245f-43b4-9e50-4eedabb7b61c/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:36.998Z","cid":"API-B12","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.095Z","cid":"API-B12","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.172Z","cid":"API-B12","action":"POST /bookings/7085b643-1166-440a-b2af-48fbcf2360d5/cancel","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.275Z","cid":"API-B14","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.420Z","cid":"API-B14","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.422Z","cid":"API-B14","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.527Z","cid":"PREP","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.622Z","cid":"API-O02","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.735Z","cid":"API-O02","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.807Z","cid":"API-O03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.884Z","cid":"API-O03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:37.968Z","cid":"API-O03","action":"POST /bookings/fd3a4073-7c86-4ec2-ac0c-25830e111395/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.049Z","cid":"API-O03","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.122Z","cid":"API-O03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.196Z","cid":"API-O03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.271Z","cid":"API-O03","action":"POST /bookings/b49e5554-dd9f-43a0-bb7e-06cc6e866680/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.346Z","cid":"API-O03","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.415Z","cid":"API-O03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.496Z","cid":"API-O03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.579Z","cid":"API-O03","action":"POST /bookings/7dbe47bf-9ae0-4281-9d63-26efcde0eca5/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.660Z","cid":"API-O03","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.734Z","cid":"API-O03","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.821Z","cid":"API-O03","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:38.908Z","cid":"API-O03","action":"POST /bookings/65edc66a-a323-4788-8204-81c27d0914d5/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.001Z","cid":"API-O03","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.091Z","cid":"API-O04","action":"POST /operation/plans/14c789d3-a29a-4cdd-8463-a503c8aef342/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.172Z","cid":"API-O04","action":"POST /operation/plans/14c789d3-a29a-4cdd-8463-a503c8aef342/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.260Z","cid":"API-O05","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.354Z","cid":"API-O05","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.455Z","cid":"API-O05","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.552Z","cid":"API-O05","action":"POST /operation/plans/2fe53ff0-1147-4b8e-8993-0b516acf8966/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.647Z","cid":"API-O05","action":"POST /bookings/398b271f-8962-4c7f-9bec-9b2d3ea1e54c/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.786Z","cid":"API-O05","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.894Z","cid":"PREP","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:39.991Z","cid":"API-O06","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.086Z","cid":"API-O06","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.186Z","cid":"API-O07","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.281Z","cid":"API-O07","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.371Z","cid":"API-O07","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.455Z","cid":"API-O07","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.542Z","cid":"API-O08","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.632Z","cid":"API-O08","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.730Z","cid":"API-O08","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.821Z","cid":"API-O08","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:40.926Z","cid":"API-O08","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.033Z","cid":"API-O08","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.136Z","cid":"API-O09","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.225Z","cid":"API-O09","action":"POST /operation/plans/14c789d3-a29a-4cdd-8463-a503c8aef342/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.330Z","cid":"API-O09","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.421Z","cid":"API-O09","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.513Z","cid":"API-O09","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.609Z","cid":"API-O09","action":"POST /operation/plans/14c789d3-a29a-4cdd-8463-a503c8aef342/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.751Z","cid":"API-O09","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:41.900Z","cid":"API-O09","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.014Z","cid":"API-F01","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.102Z","cid":"API-F01","action":"POST /departures/77d2dc67-878d-41a7-b198-a9fb0dcffd22/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.190Z","cid":"API-F02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.265Z","cid":"API-F02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.339Z","cid":"API-F02","action":"POST /bookings/cd5ea5f2-3692-4ac1-872b-3ee8237d64e4/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.432Z","cid":"API-F02","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.504Z","cid":"API-F02","action":"POST /operation/plans/ef39ea4c-5ecc-4783-835a-730dc6c20c0c/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.583Z","cid":"API-F02","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.684Z","cid":"API-F02","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.762Z","cid":"API-F02","action":"POST /departures/e2fd4552-f891-4923-9b9f-367f91ad1e25/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.858Z","cid":"API-F06","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:42.955Z","cid":"API-F06","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.048Z","cid":"API-F06","action":"POST /bookings/99515571-cc01-4307-a5f1-8415e6010587/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.139Z","cid":"API-F06","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.224Z","cid":"API-F06","action":"POST /operation/plans/0b2d234e-3ee2-444c-8d38-d9fdbcbd5a21/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.319Z","cid":"API-F06","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.395Z","cid":"API-F06","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.469Z","cid":"API-F06","action":"POST /departures/6d57df5f-f466-40f1-aee9-da3f180c68bb/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.569Z","cid":"API-F07","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.654Z","cid":"API-F07","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.733Z","cid":"API-F07","action":"POST /bookings/ea7b4d32-1b1a-48a3-9527-9da7d0add038/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.815Z","cid":"API-F07","action":"POST /operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.883Z","cid":"API-F07","action":"POST /operation/plans/705819a7-6acf-4f51-8581-a4d18417bc1f/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:43.952Z","cid":"API-F07","action":"POST /operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.022Z","cid":"API-F07","action":"POST /operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.092Z","cid":"API-F07","action":"POST /departures/66687f36-e135-401c-bf66-0943a52d453a/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.185Z","cid":"API-F07","action":"POST /departures/66687f36-e135-401c-bf66-0943a52d453a/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.255Z","cid":"API-F10","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.357Z","cid":"API-F10","action":"POST /departures/23fa25d0-8148-4257-9ec5-02dfb732887d/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.431Z","cid":"API-F10","action":"POST /departures/23fa25d0-8148-4257-9ec5-02dfb732887d/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.510Z","cid":"API-F10","action":"POST /departures/23fa25d0-8148-4257-9ec5-02dfb732887d/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.586Z","cid":"API-F10","action":"POST /departures/23fa25d0-8148-4257-9ec5-02dfb732887d/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.671Z","cid":"API-F11","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.752Z","cid":"API-F11","action":"POST /departures/0e9a3a1d-95ee-4924-8889-3440004089e9/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:46:44.822Z","cid":"API-F11","action":"POST /departures/0e9a3a1d-95ee-4924-8889-3440004089e9/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:00.845Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:00.913Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:03.575Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:04.722Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:05.720Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:06.791Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:07.644Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:19.685Z","cid":"WEB-A02","action":"WEB PATCH /api/admin/accounts/4425880a-97d9-4d3d-978b-bc67b55da0bf/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:20.146Z","cid":"WEB-A02","action":"WEB PATCH /api/admin/accounts/4425880a-97d9-4d3d-978b-bc67b55da0bf/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:21.072Z","cid":"WEB-A02","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:21.726Z","cid":"WEB-A02","action":"WEB POST /api/auth/logout","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:21.982Z","cid":"WEB-A02","action":"PATCH /admin/accounts/4425880a-97d9-4d3d-978b-bc67b55da0bf/role","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:22.291Z","cid":"WEB-A03","action":"WEB POST /api/admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:48.469Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:48.552Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:48.705Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:48.825Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:47:48.971Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:09.198Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:09.268Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:10.568Z","cid":"PREP","action":"POST /admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:11.419Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:12.424Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:13.290Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:14.175Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:15.239Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:15.873Z","cid":"WEB-A03","action":"WEB POST /api/admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/lock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:16.593Z","cid":"WEB-A03","action":"WEB POST /api/admin/accounts/52fcfde4-8b7a-4fba-9133-b23cef800478/unlock","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:16.989Z","cid":"WEB-A03","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:24.939Z","cid":"PREP","action":"initial","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:25.001Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:25.113Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:25.199Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:25.302Z","cid":"PREP","action":"POST /auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:26.818Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:27.790Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:28.978Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:30.192Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:31.251Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:31.654Z","cid":"PREP","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:31.738Z","cid":"PREP","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:31.828Z","cid":"PREP","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:31.924Z","cid":"PREP","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:33.038Z","cid":"WEB-B01","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:34.160Z","cid":"WEB-B02","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:35.020Z","cid":"WEB-B02","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:37.856Z","cid":"WEB-B04","action":"WEB POST /api/bookings/10dcc7f4-fcd5-496b-9b85-00e929b27c07/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:38.572Z","cid":"WEB-B04","action":"WEB POST /api/bookings/10dcc7f4-fcd5-496b-9b85-00e929b27c07/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:39.285Z","cid":"WEB-B05","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:39.396Z","cid":"WEB-B05","action":"POST /bookings/648c00bc-c5d8-4eee-abcd-b21d56533ad1/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:40.250Z","cid":"WEB-B05","action":"WEB POST /api/bookings/648c00bc-c5d8-4eee-abcd-b21d56533ad1/cancel","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:41.722Z","cid":"WEB-B03","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:42.225Z","cid":"WEB-B03","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:43.050Z","cid":"WEB-O02","action":"POST /departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:43.145Z","cid":"WEB-O02","action":"POST /bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:43.447Z","cid":"WEB-O02","action":"WEB POST /api/operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:43.904Z","cid":"WEB-O02","action":"WEB POST /api/operation/plans/d78eb915-ddd5-45dc-b48c-20153206d715/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:44.653Z","cid":"WEB-O02","action":"WEB POST /api/operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:44.911Z","cid":"PREP","action":"POST /tours","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:45.475Z","cid":"PREP","action":"WEB POST /api/departures","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:46.158Z","cid":"PREP","action":"WEB POST /api/bookings","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:46.509Z","cid":"PREP","action":"WEB POST /api/bookings/1c77a574-20d5-42e2-a346-07ea25846509/payments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:47.006Z","cid":"WEB-O01","action":"WEB POST /api/operation/plans","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:47.787Z","cid":"WEB-O01","action":"WEB POST /api/operation/plans/bd69ff9c-875e-4d6c-a53a-2fdd30151151/finalize","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:49.215Z","cid":"WEB-O04","action":"WEB POST /api/operation/guide-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:50.338Z","cid":"WEB-O04","action":"WEB POST /api/operation/vehicle-assignments","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"B","at":"2026-12-24T16:48:52.010Z","cid":"WEB-O05","action":"WEB POST /api/departures/54309af9-1a92-4da7-9599-967116676b51/workflow","pid":13576,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.086Z","cid":"PREP","action":"initial","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.174Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.499Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.637Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.776Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:35.910Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:36.055Z","cid":"PREP","action":"POST /auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:38.009Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:38.996Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:40.175Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:41.592Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:43.270Z","cid":"WEB-O09","action":"WEB POST /api/progress","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:45.458Z","cid":"WEB-O08","action":"WEB POST /api/incidents","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:46.652Z","cid":"WEB-O08","action":"WEB POST /api/departures/CI/workflow","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:47.422Z","cid":"WEB-O08","action":"WEB PATCH /api/incidents/95c79d0f-8b09-492d-9bb4-1fec3772aa0b","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C","at":"2026-12-24T16:49:48.228Z","cid":"WEB-O08","action":"WEB POST /api/departures/CI/workflow","pid":516,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.000Z","cid":"PREP","action":"initial","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.066Z","cid":"PREP","action":"POST /auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.305Z","cid":"PREP","action":"POST /auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.410Z","cid":"PREP","action":"POST /auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.509Z","cid":"PREP","action":"POST /auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:33.598Z","cid":"PREP","action":"POST /auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:35.290Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:36.523Z","cid":"PREP","action":"WEB POST /api/auth/login","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.009Z","cid":"API-B13","action":"POST /bookings/a2b83b68-bc09-4c03-8aaf-fd6400f9fb4a/payments","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.165Z","cid":"API-B05","action":"POST /bookings","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.240Z","cid":"API-B05","action":"POST /bookings","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.323Z","cid":"API-B05","action":"POST /bookings","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.443Z","cid":"API-F09","action":"POST /departures/CP/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.528Z","cid":"API-F12","action":"POST /departures/CV/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.616Z","cid":"API-F12","action":"POST /departures/CB/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.694Z","cid":"API-F12","action":"POST /departures/CL/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.789Z","cid":"API-G01","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:37.937Z","cid":"API-G02","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.035Z","cid":"API-G02","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.122Z","cid":"API-G02","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.200Z","cid":"API-G02","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.287Z","cid":"API-G03","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.422Z","cid":"API-G05","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.524Z","cid":"API-G05","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.601Z","cid":"API-G05","action":"PATCH /incidents/bfe09a78-a713-496f-b2ec-26f0eb825510","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.678Z","cid":"API-G06","action":"PATCH /incidents/bfe09a78-a713-496f-b2ec-26f0eb825510","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.758Z","cid":"API-G06","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.837Z","cid":"API-G06","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.924Z","cid":"API-G06","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:38.994Z","cid":"API-G06","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:39.071Z","cid":"API-G06","action":"POST /progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:39.138Z","cid":"API-G06","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:39.733Z","cid":"WEB-O10","action":"WEB PATCH /api/incidents/handover","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:40.660Z","cid":"API-F05","action":"POST /departures/CI/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:40.741Z","cid":"API-G04","action":"PATCH /incidents/bfe09a78-a713-496f-b2ec-26f0eb825510","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:40.829Z","cid":"API-G04","action":"PATCH /incidents/bfe09a78-a713-496f-b2ec-26f0eb825510","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:40.905Z","cid":"API-G04","action":"PATCH /incidents/bfe09a78-a713-496f-b2ec-26f0eb825510","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:40.978Z","cid":"API-G04","action":"POST /incidents","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:41.059Z","cid":"API-G04","action":"PATCH /incidents/bbb6fa12-cff2-4bed-afc3-be609b73eae0","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:41.159Z","cid":"API-G04","action":"PATCH /incidents/bbb6fa12-cff2-4bed-afc3-be609b73eae0","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:41.285Z","cid":"API-G04","action":"PATCH /incidents/bbb6fa12-cff2-4bed-afc3-be609b73eae0","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:41.388Z","cid":"API-F08","action":"POST /departures/CI/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:41.766Z","cid":"WEB-O06","action":"WEB POST /api/departures/CK/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:42.137Z","cid":"WEB-O06","action":"WEB POST /api/departures/CK/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:42.751Z","cid":"API-F03","action":"POST /departures/CB/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:43.010Z","cid":"WEB-O07","action":"WEB POST /api/departures/CR/workflow","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:44.109Z","cid":"WEB-O07","action":"WEB POST /api/progress","pid":2200,"listen":"127.0.0.1:18081"}
+{"lab":"C3","at":"2026-12-24T16:50:44.753Z","cid":"API-F04","action":"POST /departures/CR/workflow","pid":2200,"listen":"127.0.0.1:18081"}

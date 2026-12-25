@@ -121,6 +121,9 @@ function showApp(user) {
 
 function showToast(message, isError = false) {
   const toast = $('#toast');
+  // Thông báo trong hộp thoại phải nằm trên lớp nền mờ của showModal().
+  const parent = document.querySelector('dialog[open]') || document.body;
+  if (toast.parentElement !== parent) parent.append(toast);
   toast.textContent = message;
   toast.classList.toggle('error', isError);
   toast.classList.add('show');
@@ -188,7 +191,7 @@ async function renderDashboard() {
   } else if (role === 'GUIDE') {
     metrics = [renderMetric('Chuyến được phân công', data.departureCount, 'Theo lịch hướng dẫn viên', '⇢'),
       renderMetric('Tour đang mở bán', data.activeTourCount, 'Danh mục hệ thống', '◇'),
-      renderMetric('Nhật ký gần đây', data.recentBookings.length, 'Chuyến đi của bạn', '▤'),
+      renderMetric('Nhật ký của tôi', data.progressCount, 'Theo lịch phân công', '▤'),
       renderMetric('Đã thanh toán', formatMoney(data.paidAmount), 'Chỉ số hệ thống', '₫')];
   } else {
     metrics = [renderMetric('Tour đang mở bán', data.activeTourCount, 'Danh mục tour hiện tại', '◇'),
@@ -298,7 +301,7 @@ async function renderIncidents() {
   return `${renderHeading(...pageMeta.incidents, state.user.role === 'GUIDE' ? 'Báo cáo sự cố' : '', 'create-incident')}
     ${renderTable('Danh sách sự cố', `${incidents.length} sự cố`, ['Mã', 'Chuyến', 'Mức độ', 'Mô tả', 'Thời gian', 'Trạng thái', ...(manager ? ['Thao tác'] : [])], incidents,
       (item) => row([escapeHtml(item.id), escapeHtml(item.departureId), statusBadge(item.severity), escapeHtml(item.description),
-        formatDate(item.createdAt), statusBadge(item.status), ...(manager ? [item.status === 'RESOLVED' ? '—' : `<button class="inline-action" data-resolve-incident="${escapeHtml(item.id)}">Đánh dấu đã xử lý</button>`] : [])]))}`;
+        formatDate(item.createdAt), statusBadge(item.status), ...(manager ? [['RESOLVED', 'HANDED_OVER'].includes(item.status) ? '—' : `<button class="inline-action" data-resolve-incident="${escapeHtml(item.id)}">Đánh dấu đã xử lý</button>`] : [])]))}`;
 }
 
 async function renderProgress() {

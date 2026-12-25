@@ -25,7 +25,7 @@ try {
     }
 
     $classpath = "$buildDir;$gsonJar"
-    foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'ModuleAServiceTests', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests', 'ModuleCTests')) {
+    foreach ($testClass in @('TourSystemTests', 'BookingTest', 'BookingQueryServiceTest', 'BookingServiceTest', 'PricingStrategyTest', 'ModuleAServiceTests', 'TourTest', 'TourOperationsEntityTest', 'TuanModuleTests', 'ModuleCTests', 'TourSystem.Presentation.SharedStoreTest')) {
         & java --add-modules jdk.httpserver '-Dfile.encoding=UTF-8' -ea -cp $classpath $testClass
         if ($LASTEXITCODE -ne 0) {
             throw "Test suite failed: $testClass"

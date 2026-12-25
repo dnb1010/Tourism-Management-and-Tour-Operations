@@ -286,6 +286,9 @@ public class PaymentService implements IPaymentService, IPaymentQueryService {
     private Booking getPayableBooking(String bookingId) {
         String id = Validators.requireText(bookingId, "Mã booking");
         Booking booking = bookingRepo.GetById(id);
+        if (booking.IsHoldingExpired(LocalDateTime.now())) {
+            throw new BusinessRuleException("Đã hết hạn giữ chỗ, vui lòng đặt lại trước khi thanh toán.");
+        }
         if (booking.getStatus() == BookingStatus.CANCELLED) {
             throw new BusinessRuleException("Không thể nhận thanh toán cho booking đã hủy");
         }

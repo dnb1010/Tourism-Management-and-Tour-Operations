@@ -24,6 +24,10 @@ public class AppConfig {
     }
 
     // giá trị mặc định: dùng khi file thiếu khóa hoặc không có file
+    public record Lan(String address, int port, int prefixLength, String keyStore, String passwordFile) {}
+    private Lan lan;
+    public Lan getLan() { return lan; }
+
     private String dataDirectory = "./data";
     private double depositRate = 0.30;
     private int seatHoldMinutes = 30;
@@ -34,6 +38,23 @@ public class AppConfig {
     private int maxResetAttempts = 5;
     private String outboxPath = "./outbox";
     private List<RefundTier> refundTiers = new ArrayList<>();
+
+    /** The host-only configuration must never silently fall back to an empty local store. */
+    public static AppConfig loadServerConfig() {
+        Path local = Path.of("appsettings.local.json");
+        if (Files.notExists(local)) return load("appsettings.json");
+        AppConfig cfg = load(local.toString());
+        Path directory = Path.of(cfg.dataDirectory);
+        if (!directory.isAbsolute() || !Files.isDirectory(directory)
+                || !Files.isRegularFile(directory.resolve("accounts.json"))) {
+            throw new IllegalStateException("Cấu hình máy chủ phải trỏ tới kho đã khởi tạo có accounts.json.");
+        }
+        if (cfg.lan != null && (cfg.lan.address() == null || cfg.lan.keyStore() == null
+                || cfg.lan.passwordFile() == null)) {
+            throw new IllegalStateException("Thiếu cấu hình HTTPS trong appsettings.local.json.");
+        }
+        return cfg;
+    }
 
     public static AppConfig load(String path) {
         Path file = Paths.get(path);

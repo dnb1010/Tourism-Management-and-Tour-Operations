@@ -1,0 +1,119 @@
+{"lab":"A","id":"API-S01","at":"2026-12-24T16:43:00.897Z","automated":"PASS","notes":[]}
+{"lab":"A","id":"WEB-S01","at":"2026-12-24T16:43:04.166Z","automated":"PASS","notes":[]}
+{"lab":"A","id":"WEB-T02","at":"2026-12-24T16:43:05.942Z","automated":"PASS","notes":[]}
+{"lab":"A","id":"WEB-O03","at":"2026-12-24T16:43:07.225Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S02","at":"2026-12-24T16:44:32.678Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S03","at":"2026-12-24T16:44:32.788Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S04","at":"2026-12-24T16:44:33.165Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S05","at":"2026-12-24T16:44:33.288Z","automated":"FAIL","notes":[],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ {\n+   email: 'ab@example.test',\n+   id: 'fc2a6522-9667-4d59-bcbc-07f868cc582d',\n+   permissions: [\n+     'TOUR_VIEW'\n+   ],\n+   personId: '8ac0e82f-6901-44dc-9bae-ef1670461904',\n+   role: 'CUSTOMER',\n+   roleLabel: 'Khách hàng',\n+   username: 'ab'\n+ }\n- undefined\n"}
+{"lab":"B","id":"API-A01","at":"2026-12-24T16:44:33.429Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A02","at":"2026-12-24T16:44:33.610Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A03","at":"2026-12-24T16:44:33.988Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A04","at":"2026-12-24T16:44:34.323Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A05","at":"2026-12-24T16:44:34.462Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S06","at":"2026-12-24T16:44:34.547Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S07","at":"2026-12-24T16:44:34.831Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A06","at":"2026-12-24T16:44:35.325Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-A07","at":"2026-12-24T16:44:36.530Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S08","at":"2026-12-24T16:44:36.618Z","automated":"PASS","notes":["Cookie đã thu hồi, trống và không hợp lệ. Chưa đợi đủ 8 giờ."]}
+{"lab":"B","id":"API-S10","at":"2026-12-24T16:44:36.952Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S09","at":"2026-12-24T16:44:37.307Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-S11","at":"2026-12-24T16:44:37.650Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T02","at":"2026-12-24T16:44:37.731Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T03","at":"2026-12-24T16:44:37.920Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T01","at":"2026-12-24T16:44:37.999Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T04","at":"2026-12-24T16:44:38.180Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T05","at":"2026-12-24T16:44:38.219Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T06","at":"2026-12-24T16:44:38.623Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T07","at":"2026-12-24T16:44:38.798Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-T08","at":"2026-12-24T16:44:39.065Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-D01","at":"2026-12-24T16:44:39.154Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-D02","at":"2026-12-24T16:44:39.732Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-D03","at":"2026-12-24T16:44:39.829Z","automated":"FAIL","notes":[],"err":"POST /departures HTTP 500 expected 400 Máy chủ không xử lý được yêu cầu.\n\n500 !== 400\n"}
+{"lab":"B","id":"API-D04","at":"2026-12-24T16:44:40.265Z","automated":"FAIL","notes":["SCHEDULED SCHEDULED SCHEDULED"],"err":"Expected values to be strictly deep-equal:\n\n7 !== 4\n"}
+{"lab":"B","id":"API-D06","at":"2026-12-24T16:44:40.587Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S03","at":"2026-12-24T16:45:42.952Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S02","at":"2026-12-24T16:45:44.357Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S04","at":"2026-12-24T16:45:46.186Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S05","at":"2026-12-24T16:46:04.681Z","automated":"BLOCKED","notes":[],"err":"locator.click: Timeout 4300ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#mobileMenu').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"mobileMenu\" aria-label=\"Mở menu\" class=\"icon-button mobile-menu\">☰</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m"}
+{"lab":"B","id":"WEB-S06","at":"2026-12-24T16:46:06.023Z","automated":"PASS","notes":["Mô phỏng mất cookie, không chờ 8 giờ."]}
+{"lab":"B","id":"WEB-T01","at":"2026-12-24T16:46:06.686Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T03","at":"2026-12-24T16:46:08.249Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T09","at":"2026-12-24T16:46:08.829Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T04","at":"2026-12-24T16:46:10.030Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T05","at":"2026-12-24T16:46:11.702Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T06","at":"2026-12-24T16:46:13.584Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T07","at":"2026-12-24T16:46:15.621Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-T08","at":"2026-12-24T16:46:18.046Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S07","at":"2026-12-24T16:46:18.590Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S08","at":"2026-12-24T16:46:19.366Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-A01","at":"2026-12-24T16:46:21.101Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-A02","at":"2026-12-24T16:46:26.224Z","automated":"BLOCKED","notes":[],"err":"page.waitForResponse: Timeout 4300ms exceeded while waiting for event \"response\""}
+{"lab":"B","id":"WEB-A03","at":"2026-12-24T16:46:30.915Z","automated":"BLOCKED","notes":[],"err":"locator.click: Timeout 4300ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#navigation [data-page=\"accounts\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"#accounts\" data-page=\"accounts\" class=\"nav-item active\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m   "}
+{"lab":"B","id":"API-S12","at":"2026-12-24T16:46:33.416Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B01","at":"2026-12-24T16:46:33.662Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B02","at":"2026-12-24T16:46:34.294Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B03","at":"2026-12-24T16:46:34.636Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B04","at":"2026-12-24T16:46:34.831Z","automated":"FAIL","notes":[],"err":"Máy chủ không xử lý được yêu cầu."}
+{"lab":"B","id":"API-B06","at":"2026-12-24T16:46:35.118Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B07","at":"2026-12-24T16:46:35.464Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B09","at":"2026-12-24T16:46:35.826Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B08","at":"2026-12-24T16:46:36.284Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B10","at":"2026-12-24T16:46:36.694Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B11","at":"2026-12-24T16:46:36.935Z","automated":"FAIL","notes":["amountDue=1000000"],"err":"Expected values to be strictly deep-equal:\n\n1000000 !== 0\n"}
+{"lab":"B","id":"API-B12","at":"2026-12-24T16:46:37.195Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-B14","at":"2026-12-24T16:46:37.441Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O01","at":"2026-12-24T16:46:37.461Z","automated":"PASS","notes":["Đọc bốn mảng. B chưa có đối tác, dịch vụ."]}
+{"lab":"B","id":"API-O02","at":"2026-12-24T16:46:37.739Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O03","at":"2026-12-24T16:46:39.012Z","automated":"PASS","notes":["15=1/1","16=2/1","40=3/1","41=3/2"]}
+{"lab":"B","id":"API-O04","at":"2026-12-24T16:46:39.180Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O05","at":"2026-12-24T16:46:39.793Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O06","at":"2026-12-24T16:46:40.105Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O07","at":"2026-12-24T16:46:40.459Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-O08","at":"2026-12-24T16:46:41.050Z","automated":"FAIL","notes":[],"err":"Máy chủ không xử lý được yêu cầu. / Máy chủ không xử lý được yêu cầu."}
+{"lab":"B","id":"API-O09","at":"2026-12-24T16:46:41.908Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-F01","at":"2026-12-24T16:46:42.118Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-F02","at":"2026-12-24T16:46:42.787Z","automated":"FAIL","notes":["Sau chốt SCHEDULED","Sau ready SCHEDULED"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'SCHEDULED'\n- 'READY'\n"}
+{"lab":"B","id":"API-F06","at":"2026-12-24T16:46:43.506Z","automated":"FAIL","notes":["CONFIRMED 300000"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'CONFIRMED',\n+   300000\n-   'CANCELLED',\n-   0\n  ]\n"}
+{"lab":"B","id":"API-F07","at":"2026-12-24T16:46:44.188Z","automated":"FAIL","notes":["CONFIRMED 300000"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'CONFIRMED',\n+   300000\n-   'CANCELLED',\n-   0\n  ]\n"}
+{"lab":"B","id":"API-F10","at":"2026-12-24T16:46:44.596Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"API-F11","at":"2026-12-24T16:46:44.832Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-S05","at":"2026-12-24T16:47:18.926Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-A02","at":"2026-12-24T16:47:21.991Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-A03","at":"2026-12-24T16:47:26.814Z","automated":"BLOCKED","notes":[],"err":"page.waitForResponse: Timeout 4300ms exceeded while waiting for event \"response\""}
+{"lab":"B","id":"WEB-A03","at":"2026-12-24T16:48:17.209Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-B01","at":"2026-12-24T16:48:33.718Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-B02","at":"2026-12-24T16:48:35.731Z","automated":"PASS","notes":["Bắt đầu còn 2 ghế, sau lần hợp lệ còn 1."]}
+{"lab":"B","id":"WEB-B06","at":"2026-12-24T16:48:37.051Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-B04","at":"2026-12-24T16:48:39.172Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-B05","at":"2026-12-24T16:48:40.845Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-B03","at":"2026-12-24T16:48:42.957Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-O02","at":"2026-12-24T16:48:44.854Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-O01","at":"2026-12-24T16:48:48.314Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-O04","at":"2026-12-24T16:48:51.519Z","automated":"PASS","notes":[]}
+{"lab":"B","id":"WEB-O05","at":"2026-12-24T16:48:53.047Z","automated":"FAIL","notes":["500 SCHEDULED"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ 'SCHEDULED'\n- 'READY'\n"}
+{"lab":"C","id":"API-A08","at":"2026-12-24T16:49:42.002Z","automated":"PASS","notes":[]}
+{"lab":"C","id":"API-A09","at":"2026-12-24T16:49:42.062Z","automated":"PASS","notes":[]}
+{"lab":"C","id":"WEB-A04","at":"2026-12-24T16:49:42.611Z","automated":"PASS","notes":[]}
+{"lab":"C","id":"WEB-O09","at":"2026-12-24T16:49:44.846Z","automated":"FAIL","notes":["1 log, dashboard=0"],"err":"Expected values to be strictly deep-equal:\n\n'0' !== '1'\n"}
+{"lab":"C","id":"WEB-O08","at":"2026-12-24T16:49:48.780Z","automated":"PASS","notes":[]}
+{"lab":"C","id":"API-G07","at":"2026-12-24T16:49:48.802Z","automated":"PASS","notes":["Sau khi kết thúc, GET còn 0 log."]}
+{"lab":"C3","id":"API-B13","at":"2026-12-24T16:50:37.051Z","automated":"FAIL","notes":["CANCELLED paid=300000 delta=300000"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   300000,\n+   300000\n-   0,\n-   0\n  ]\n"}
+{"lab":"C3","id":"API-O01","at":"2026-12-24T16:50:37.095Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-B05","at":"2026-12-24T16:50:37.327Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-D05","at":"2026-12-24T16:50:37.370Z","automated":"PASS","notes":["-=CK,CS","K=CK,CS","G=CK,CR","A=CF,CK,CR,CS,CT","O=CF,CK,CR,CS,CT"]}
+{"lab":"C3","id":"API-F09","at":"2026-12-24T16:50:37.462Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-F12","at":"2026-12-24T16:50:37.713Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G01","at":"2026-12-24T16:50:37.838Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G02","at":"2026-12-24T16:50:38.208Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G03","at":"2026-12-24T16:50:38.347Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G05","at":"2026-12-24T16:50:38.607Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G06","at":"2026-12-24T16:50:39.141Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"WEB-O10","at":"2026-12-24T16:50:40.593Z","automated":"FAIL","notes":[],"err":"Expected values to be strictly deep-equal:\n\n1 !== 0\n"}
+{"lab":"C3","id":"API-F05","at":"2026-12-24T16:50:40.671Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-G04","at":"2026-12-24T16:50:41.289Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-F08","at":"2026-12-24T16:50:41.450Z","automated":"FAIL","notes":["CONFIRMED 8→8"],"err":"Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'CONFIRMED',\n+   8\n-   'COMPLETED',\n-   7\n  ]\n"}
+{"lab":"C3","id":"WEB-O06","at":"2026-12-24T16:50:42.691Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-F03","at":"2026-12-24T16:50:42.760Z","automated":"PASS","notes":["Dùng hai HTTP thực từ WEB-O06 và đọc lại CK."]}
+{"lab":"C3","id":"WEB-O07","at":"2026-12-24T16:50:44.691Z","automated":"PASS","notes":[]}
+{"lab":"C3","id":"API-F04","at":"2026-12-24T16:50:44.764Z","automated":"PASS","notes":["Lệnh start 200 trước đó từ WEB-O07."]}
